@@ -16153,42 +16153,40 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795887973.7278252,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=yaz%C4%B1l%C4%B1m+geli%C5%9Ftirici&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1795887073.5415626,
+   "last_run": 1795888926.8069904,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1795888926.8069918,
    "alerted": false,
    "ctx": {
-    "cursor": 10,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 16
    }
   },
   "kariyernet": {
-   "last_run": 1795887117.3267546,
+   "last_run": 1795888969.31255,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795887117.3267567,
+   "last_ok": 1795888969.3125527,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1795885349.9346726,
+   "last_run": 1795888975.3636274,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795885349.934674,
+   "last_ok": 1795888975.363629,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1795885355.9201853,
+   "last_run": 1795888980.3593435,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795885355.9201863,
+   "last_ok": 1795888980.359345,
    "alerted": false,
    "ctx": {}
   },
@@ -16203,7 +16201,7 @@
  },
  "tg_offset": 985447703,
  "paused": false,
- "last_summary": "2026-11-27",
+ "last_summary": "2026-11-28",
  "daily": {
   "2026-11-17": {
    "sent": 19,
