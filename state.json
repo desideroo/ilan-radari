@@ -14490,6 +14490,25 @@
    "score": null,
    "msg": null,
    "why": "alan dışı meslek"
+  },
+  "linkedin:4462885131": {
+   "t": 1795880829.0472832,
+   "title": "Senior IT Specialist",
+   "company": "Magna International",
+   "url": "https://www.linkedin.com/jobs/view/4462885131/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494262125": {
+   "t": 1795880837.670205,
+   "title": "Test Mühendisi",
+   "company": "Piarpi Pool Sauna Co",
+   "url": "https://www.linkedin.com/jobs/view/4494262125/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -16046,19 +16065,19 @@
   "b96d5f67249da2c3": "elemannet:4816511",
   "d3bedde0649d29a4": "linkedin:4495365850",
   "fc8b4320463f282c": "linkedin:4494247665",
-  "1828ad36153206ad": "linkedin:4494204550"
+  "1828ad36153206ad": "linkedin:4494204550",
+  "6196da29ffe3e4b8": "linkedin:4462885131",
+  "b628d362d0894584": "linkedin:4494262125"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795879897.842214,
-   "fails": 5,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data+analyst&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1795875413.8438785,
-   "alerted": true,
+   "last_run": 1795880827.3948638,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1795880829.0464215,
+   "alerted": false,
    "ctx": {
-    "cursor": 16,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 2
    }
   },
   "kariyernet": {
@@ -16217,7 +16236,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 9,
+   "rej_remote": 10,
    "rej_exp": 3
   }
  },
@@ -24900,6 +24919,23 @@
    "track_from": "title",
    "llm": {},
    "description": ""
+  },
+  "linkedin:4494262125": {
+   "t": 1795880837.6702404,
+   "source": "linkedin",
+   "title": "Test Mühendisi",
+   "company": "Piarpi Pool Sauna Co",
+   "location": "İstanbul",
+   "work_mode": "",
+   "posted": "2026-11-28",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "İstanbul Esenyurt Akçaburgaz daki fabrikamızda Üretimini yaptığımız Yüzme Havuzu filtreleri ,pompalarının ,lambalarının ,Çok yollu vanaların testlerini aktif olarak yapacak ,üretimde çalışacak test ve imalat mühendisleri alınacaktır.\nÜniversitelerin mühendislik bölümlerinden mezun\nTercihen çok iyi derecede İngilizce bilen,\nAutocad programını etkin olarak kullanabilen,\nPlanlama, koordinasyon ve takip yeteneği güçlü,\nÖzgüven ve sorumluluk sahibi,\nTakım çalışmasını seven ve etkin iletişim kurabilen,\nDinamik, detaylara özen gösteren, güler yüzlü, gelişime açık,\nKariyerini Üretim ve kalite süreçler"
   }
  },
  "pending": {}
