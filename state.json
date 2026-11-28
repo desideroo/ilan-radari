@@ -14583,6 +14583,25 @@
    "score": null,
    "msg": null,
    "why": "alan dışı meslek"
+  },
+  "linkedin:4493430114": {
+   "t": 1795899677.680755,
+   "title": "Finansal Güvence Danışmanı",
+   "company": "Viennalife",
+   "url": "https://www.linkedin.com/jobs/view/4493430114/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "elemannet:4815272": {
+   "t": 1795899722.9706087,
+   "title": "Ön Muhasebe Sorumlusu Yozgat Sorgun Fabrikamızda",
+   "company": "Beta Group Hazır Beton",
+   "url": "https://www.eleman.net/is-ilani/on-muhasebe-sorumlusu-yozgat-sorgun-fabrikamizda-i4815272",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -16149,44 +16168,46 @@
   "828f935b2182f0e9": "linkedin:4495099067",
   "bb4a2faea8ed53e8": "linkedin:4473790050",
   "a541a07df3e445e8": "linkedin:4495554647",
-  "68dd905379393f78": "linkedin:4495302295"
+  "68dd905379393f78": "linkedin:4495302295",
+  "d474bec3d906e609": "linkedin:4493430114",
+  "831c4fd9f93a8746": "elemannet:4815272"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795898794.0785527,
+   "last_run": 1795899675.3670504,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795898794.0785546,
+   "last_ok": 1795899675.3670523,
    "alerted": false,
    "ctx": {
-    "cursor": 10
+    "cursor": 16
    }
   },
   "kariyernet": {
-   "last_run": 1795897930.2484462,
+   "last_run": 1795899718.1678038,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795897930.2484484,
+   "last_ok": 1795899718.1678057,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1795896158.8279014,
+   "last_run": 1795899722.9699714,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795896158.8279033,
+   "last_ok": 1795899722.969973,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1795896164.6702871,
+   "last_run": 1795899727.9098647,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795896164.6702895,
+   "last_ok": 1795899727.909866,
    "alerted": false,
    "ctx": {}
   },
@@ -25052,6 +25073,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Genel Nitelikler ve İş Tanımı\nYenilikçi ve kullanıcı dostu küçük ev aletleriyle hayatı kolaylaştıran Arzum ailesi olarak, Ürün Departmanımızda görevlendirilmek üzere “\nÜrün Satın Alma Uzmanı\n” arıyoruz.\nGenel Nitelikler\nÜniversitelerin ilgili bölümlerinden mezun,\nÜrün satın alma süreçlerinde\nen az 2-3 yıl\ndeneyimli,\nİyi düzeyde İngilizce bilgisine sahip,\nSAP konusunda deneyimli,\nMS Office programlarını etkin kullanabilen,\nAnalitik düşünme, müzakere ve iletişim becerileri güçlü,\nTakım çalışmasına yatkın ve çözüm odaklı,\nAraç Kullanabilen.\nİş Tanımı\nÜrün satın alma süreçlerinde fiyat ve teknik a"
+  },
+  "linkedin:4493430114": {
+   "t": 1795899677.68091,
+   "source": "linkedin",
+   "title": "Finansal Güvence Danışmanı",
+   "company": "Viennalife",
+   "location": "Nazilli",
+   "work_mode": "",
+   "posted": "2026-11-26",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "-"
   }
  },
  "pending": {}
