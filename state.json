@@ -14518,6 +14518,52 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4494255317": {
+   "t": 1795882574.6091702,
+   "title": "Finansal Analiz ve Raporlama Müdürü",
+   "company": "Mento HR",
+   "url": "https://www.linkedin.com/jobs/view/4494255317/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4480115483": {
+   "t": 1795882574.6092603,
+   "title": "Business Intelligence Engineer Internship Turkey",
+   "company": "Amazon",
+   "url": "https://www.linkedin.com/jobs/view/4480115483/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495077701": {
+   "t": 1795882574.6094334,
+   "title": "Marketing Science Lead",
+   "company": "Jobgether",
+   "url": "https://www.linkedin.com/jobs/view/4495077701/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495099067": {
+   "t": 1795882583.5179868,
+   "title": "Pazar Araştırmaları ve Tüketici İçgörüleri Uzmanı",
+   "company": "noviUP",
+   "url": "https://www.linkedin.com/jobs/view/4495099067/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4473790050": {
+   "t": 1795882585.1861465,
+   "title": "Data Engineer (Snowflake-dbt)",
+   "company": "adesso Turkey",
+   "url": "https://www.linkedin.com/jobs/view/4473790050/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -16077,17 +16123,22 @@
   "1828ad36153206ad": "linkedin:4494204550",
   "6196da29ffe3e4b8": "linkedin:4462885131",
   "b628d362d0894584": "linkedin:4494262125",
-  "8b9208eedf61f0b7": "linkedin:4496035418"
+  "8b9208eedf61f0b7": "linkedin:4496035418",
+  "aaba2069b28732bb": "linkedin:4494255317",
+  "65a62b213ea58034": "linkedin:4480115483",
+  "dd2d8ba3a60a3c2c": "linkedin:4495077701",
+  "828f935b2182f0e9": "linkedin:4495099067",
+  "bb4a2faea8ed53e8": "linkedin:4473790050"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795881691.879515,
+   "last_run": 1795882574.6083648,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795881691.8795161,
+   "last_ok": 1795882574.608366,
    "alerted": false,
    "ctx": {
-    "cursor": 8
+    "cursor": 14
    }
   },
   "kariyernet": {
@@ -16246,7 +16297,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 10,
+   "rej_remote": 11,
    "rej_exp": 3
   }
  },
@@ -24946,6 +24997,23 @@
    "track_from": "title",
    "llm": {},
    "description": "İstanbul Esenyurt Akçaburgaz daki fabrikamızda Üretimini yaptığımız Yüzme Havuzu filtreleri ,pompalarının ,lambalarının ,Çok yollu vanaların testlerini aktif olarak yapacak ,üretimde çalışacak test ve imalat mühendisleri alınacaktır.\nÜniversitelerin mühendislik bölümlerinden mezun\nTercihen çok iyi derecede İngilizce bilen,\nAutocad programını etkin olarak kullanabilen,\nPlanlama, koordinasyon ve takip yeteneği güçlü,\nÖzgüven ve sorumluluk sahibi,\nTakım çalışmasını seven ve etkin iletişim kurabilen,\nDinamik, detaylara özen gösteren, güler yüzlü, gelişime açık,\nKariyerini Üretim ve kalite süreçler"
+  },
+  "linkedin:4473790050": {
+   "t": 1795882585.1861825,
+   "source": "linkedin",
+   "title": "Data Engineer (Snowflake-dbt)",
+   "company": "adesso Turkey",
+   "location": "Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-26",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "Your Next Chapter Starts Here\nWe're looking for\nData Engineer\nto join our fast-moving, collaborative team and help build enterprise-level products for both local and global markets. You'll work closely with consultants, product owners, designers, QA, and developers across mobile, backend, and frontend to bring great digital products to life.\nHow you’ll contribute:\nIn this role, you will be at the forefront of our data migration initiatives, playing a critical part in transforming and modernizing data infrastructure. Your primary responsibility will be migrating on-premises solutions to cloud b"
   }
  },
  "pending": {}
