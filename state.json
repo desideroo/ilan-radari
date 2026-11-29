@@ -16448,27 +16448,25 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795948289.797267,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=yaz%C4%B1l%C4%B1m+geli%C5%9Ftirici&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1795947376.2335584,
+   "last_run": 1795949185.998049,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1795949185.9980505,
    "alerted": false,
    "ctx": {
-    "cursor": 10,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 16
    }
   },
   "kariyernet": {
-   "last_run": 1795946584.457949,
+   "last_run": 1795949228.0127082,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795946584.4579513,
+   "last_ok": 1795949228.0127096,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
