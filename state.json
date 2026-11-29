@@ -15188,6 +15188,34 @@
    "score": null,
    "msg": null,
    "why": "alan dışı meslek"
+  },
+  "linkedin:4487967353": {
+   "t": 1795992361.9721832,
+   "title": "Solutions Architect",
+   "company": "Ant International",
+   "url": "https://www.linkedin.com/jobs/view/4487967353/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495066663": {
+   "t": 1795992361.972431,
+   "title": "Head of Trading Desk Platform (C++)",
+   "company": "Jobgether",
+   "url": "https://www.linkedin.com/jobs/view/4495066663/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494149973": {
+   "t": 1795992364.4035504,
+   "title": "Cyber Security Specialist",
+   "company": "Spektrum",
+   "url": "https://www.linkedin.com/jobs/view/4494149973/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -16818,29 +16846,32 @@
   "093a5ad7805b10cf": "linkedin:4496084848",
   "2413c68c5db7d4ea": "linkedin:4494292429",
   "abbc047d579f1f69": "linkedin:4476711567",
-  "a874e7fd999544ff": "kariyernet:4606261"
+  "a874e7fd999544ff": "kariyernet:4606261",
+  "5497a17b08ca345b": "linkedin:4487967353",
+  "92e868738025391f": "linkedin:4495066663",
+  "eda6967d1c44f4ef": "linkedin:4494149973"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795991471.5227997,
+   "last_run": 1795992361.971769,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795991471.5228012,
+   "last_ok": 1795992361.9717705,
    "alerted": false,
    "ctx": {
-    "cursor": 6
+    "cursor": 12
    }
   },
   "kariyernet": {
-   "last_run": 1795990623.6749623,
+   "last_run": 1795992406.4919636,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795990623.6749642,
+   "last_ok": 1795992406.4919658,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
@@ -16999,6 +17030,15 @@
    "irrelevant": 0,
    "rej_remote": 20,
    "rej_exp": 2
+  },
+  "2026-11-30": {
+   "sent": 0,
+   "dropped": 0,
+   "candidates": 0,
+   "applied": 0,
+   "saved": 0,
+   "irrelevant": 0,
+   "rej_remote": 1
   }
  },
  "details": {
@@ -26252,6 +26292,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Aday Kriterleri: Tecrübe: 2 - 5 yıl arası; Eğitim Seviyesi: Ön Lisans(Mezun), Üniversite(Öğrenci), Üniversite(Mezun)\n\nGenel Nitelikler\nÖn Lisans veya Üniversite mezunu\nEn az 2, en fazla 5 yıl Sosyal Medya Uzmanı pozisyonunda deneyim\nÜniversitelerin ilgili bölümlerinden mezun\nSosyal medya platformları ve trendleri hakkında derin bilgi sahibi\nYaratıcı içerik oluşturma ve yönetme becerisi\nİleri düzeyde iletişim ve yazılı ifade yeteneği\nAnalitik düşünme ve problem çözme yeteneği\nUzaktan çalışma disiplinine sahip\nRol ve Sorumluluklar\nWhatsApp ve Instagram üzerinden gelen müşteri mesajlarını yanıtla"
+  },
+  "linkedin:4494149973": {
+   "t": 1795992364.403587,
+   "source": "linkedin",
+   "title": "Cyber Security Specialist",
+   "company": "Spektrum",
+   "location": "İzmir",
+   "work_mode": "",
+   "posted": "2026-11-27",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Geçerli Değil",
+   "track_from": "title",
+   "llm": {},
+   "description": "Spektrum supports apex purchasers (NATO, UN, EU, and National Government and Defence) and their Tier 1 supplier ecosystem with a wide range of specialist services. We provide our clients with professional services, specialised aerospace and defence sales, delivery, and operational subject matter expertise. We are looking for personnel to join our team and support key client projects.\nWho we are supporting\nThe NATO Communication and Information Agency (NCIA) is responsible for providing secure and effective communications and information technology (IT) services to NATO's member countries and i"
   }
  },
  "pending": {}
