@@ -16687,13 +16687,15 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795970788.9501343,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1795971702.9371262,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Karaman%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
    "last_ok": 1795970788.950136,
    "alerted": false,
    "ctx": {
-    "cursor": 14
+    "cursor": 14,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
