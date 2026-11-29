@@ -14860,6 +14860,15 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4493867795": {
+   "t": 1795951883.9117923,
+   "title": "Credit Cards Portfolio Management Associate/Senior Associate",
+   "company": "DenizBank",
+   "url": "https://www.linkedin.com/jobs/view/4493867795/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -16455,17 +16464,18 @@
   "dd722d61d8583241": "linkedin:4493815913",
   "8dd8d7a7e3ab755e": "linkedin:4493879089",
   "aca2152cc6453320": "linkedin:4493830496",
-  "8d0ef2c8564c49b8": "linkedin:4493880431"
+  "8d0ef2c8564c49b8": "linkedin:4493880431",
+  "984a04e6fa7595ea": "linkedin:4493867795"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795950979.8813837,
+   "last_run": 1795951883.9111798,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795950979.8813846,
+   "last_ok": 1795951883.9111807,
    "alerted": false,
    "ctx": {
-    "cursor": 8
+    "cursor": 14
    }
   },
   "kariyernet": {
@@ -16497,10 +16507,10 @@
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1795944772.8416536,
+   "last_run": 1795951886.6463196,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795944772.8416548,
+   "last_ok": 1795951886.6463218,
    "alerted": false,
    "ctx": {}
   }
