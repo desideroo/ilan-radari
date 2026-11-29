@@ -14935,6 +14935,34 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4486970673": {
+   "t": 1795959988.6335106,
+   "title": "Financial Accounting Assistant Manager",
+   "company": "BAT",
+   "url": "https://www.linkedin.com/jobs/view/4486970673/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4486525156": {
+   "t": 1795959988.6336236,
+   "title": "Senior Accountant",
+   "company": "Element Solutions Inc",
+   "url": "https://www.linkedin.com/jobs/view/4486525156/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495591532": {
+   "t": 1795959991.2000515,
+   "title": "BÜTÇE VE KONTROL UZMANI",
+   "company": "Human Kapital İnsan Kaynakları ve Danışmanlık Hiz.Ltd.",
+   "url": "https://www.linkedin.com/jobs/view/4495591532/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -16538,29 +16566,32 @@
   "7d1bc673b9336e4f": "linkedin:4487616483",
   "5a38898dfcc71824": "linkedin:4493832033",
   "51e9c713f0f50731": "linkedin:2691121874",
-  "f11b5a6f240b8b4b": "linkedin:4494251459"
+  "f11b5a6f240b8b4b": "linkedin:4494251459",
+  "396adae30cbab4fe": "linkedin:4486970673",
+  "11356c428bf00b46": "linkedin:4486525156",
+  "4bf8b42fc9193e67": "linkedin:4495591532"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795959086.6576958,
+   "last_run": 1795959988.632494,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795959086.6576974,
+   "last_ok": 1795959988.632496,
    "alerted": false,
    "ctx": {
-    "cursor": 16
+    "cursor": 2
    }
   },
   "kariyernet": {
-   "last_run": 1795958217.5240374,
+   "last_run": 1795960032.854679,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795958217.5240395,
+   "last_ok": 1795960032.854681,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
@@ -16717,7 +16748,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 13,
+   "rej_remote": 14,
    "rej_exp": 2
   }
  },
@@ -25802,6 +25833,23 @@
    "track_from": "title",
    "llm": {},
    "description": "ZEİ Yazılım olarak, restoranlar için geliştirdiğimiz Restarez’in Türkiye genelindeki satışları için bağımsız iş ortakları arıyoruz. Kendi şehrinizde veya bölgenizde restoranlarla çalışabilirsiniz.\nRestarez; rezervasyon yönetimi, yapay zekâ sohbet asistanı, misafir yorumlarının yönetimi ve QR menüyü tek panelde bir araya getirir.\nUçtan uca satış ortaklığı | %25 komisyon\nPotansiyel müşterileri bulur, karar vericilerle görüşür, ürün demosunu yapar ve teklif sürecini satış kapanışına kadar yürütürsünüz.\nÖn görüşme ve yönlendirme | %20 komisyon\nRestoranın karar vericisiyle ön görüşme yapar, ihtiyac"
+  },
+  "linkedin:4495591532": {
+   "t": 1795959991.2000985,
+   "source": "linkedin",
+   "title": "BÜTÇE VE KONTROL UZMANI",
+   "company": "Human Kapital İnsan Kaynakları ve Danışmanlık Hiz.Ltd.",
+   "location": "İstanbul",
+   "work_mode": "",
+   "posted": "2026-11-28",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "description",
+   "llm": {},
+   "description": "BÜTÇE VE KONTROL UZMANI\n(12 Ay Belirli Süreli Sözleşme)\nDünyanın en büyük bağımsız sözleşmeli üretim şirketlerinden biri olan, yabancı sermayeli ve kurumsal yapıya sahip müşteri firmamız, global standartlarda iş yapış kültürü ve profesyonel çalışma ortamıyla faaliyet göstermektedir.\nMüşteri firmamızın\nFabrikası'nda\n, Finans Departmanı bünyesinde\nFinans Direktörüne bağlı\nolarak görev alacak bir\nBÜTÇE VE KONTROL UZMANI\narıyoruz. Bu kişi, bağımsız (standalone) yapıya geçen şirketin bütçe, maliyet kontrolü ve finansal raporlama süreçlerinin sürekliliğini sağlayacak ve global ölçekte raporlama sist"
   }
  },
  "pending": {}
