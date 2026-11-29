@@ -14642,6 +14642,16 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4493885148": {
+   "t": 1795923094.7455904,
+   "title": "Finansal Danışman",
+   "company": "Viennalife",
+   "url": "https://www.linkedin.com/jobs/view/4493885148/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
   }
  },
  "dedupe": {
@@ -16214,31 +16224,30 @@
   "b95e2e55a1dc0630": "linkedin:4494260266",
   "1c570f6d62ccc567": "linkedin:4495393399",
   "a2ec080f99baa642": "linkedin:4495354153",
-  "6cd720572210f540": "linkedin:4493805472"
+  "6cd720572210f540": "linkedin:4493805472",
+  "28d326f7472d83a6": "linkedin:4493885148"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795922175.8692284,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Konya%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
-   "last_ok": 1795921313.9915388,
+   "last_run": 1795923085.6317823,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1795923085.631784,
    "alerted": false,
    "ctx": {
-    "cursor": 14,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 0
    }
   },
   "kariyernet": {
-   "last_run": 1795921355.6717799,
+   "last_run": 1795923135.90993,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795921355.6717815,
+   "last_ok": 1795923135.9099321,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
@@ -16258,10 +16267,10 @@
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1795915935.7842515,
+   "last_run": 1795923138.4156272,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795915935.7842531,
+   "last_ok": 1795923138.4156284,
    "alerted": false,
    "ctx": {}
   }
@@ -25214,6 +25223,23 @@
    "track_from": "title",
    "llm": {},
    "description": "YAZILIM MÜHENDİSİ\nSavunma sanayii sektörünün lider firmalarından birinde Simülasyon ve Eğitim Teknolojileri alanında değerlendirilmek üzere;\n,sivil havacılık eğitim simülatörleri projelerinde\ngörevlendirilecek\n3+ yıl\ndeneyimli\nYazılım Mühendisi\narıyoruz.\nYazılım geliştirme süreçlerinde aktif rol ala\nrak ve projelerin başarılı bir şekilde yürütülmesine katkı sağlanmasını bekliyoruz.\nİŞ TANIMI\nSivil havacılık eğitim simülatörleri projelerinde görev alarak:\nYazılım gereksinimlerinin analiz edilmesi, belirlenmesi ve ilgili dokümantasyonun oluşturulması,\nYazılım gereksinimleri doğrultusunda yazılım"
+  },
+  "linkedin:4493885148": {
+   "t": 1795923094.7456274,
+   "source": "linkedin",
+   "title": "Finansal Danışman",
+   "company": "Viennalife",
+   "location": "Ankara",
+   "work_mode": "",
+   "posted": "2026-11-27",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "Deneyimli-deneyimsiz"
   }
  },
  "pending": {}
