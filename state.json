@@ -14747,6 +14747,15 @@
    "status": "dropped",
    "score": 15,
    "msg": null
+  },
+  "linkedin:4495292196": {
+   "t": 1795940181.302152,
+   "title": "Kalite Güvence ve Kontrol Süpervizörü / Mühendisi (Test Paketi)",
+   "company": "Rönesans Endüstri Tesisleri",
+   "url": "https://www.linkedin.com/jobs/view/4495292196/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -16330,17 +16339,18 @@
   "af84a7bda1263a70": "linkedin:4495081139",
   "b0f33e2f61e4445e": "linkedin:4493497779",
   "170087d14c8591ef": "linkedin:4495817147",
-  "226e764e79186b68": "linkedin:4495812303"
+  "226e764e79186b68": "linkedin:4495812303",
+  "79fcbcb8e29b36c6": "linkedin:4495292196"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795939292.5364733,
+   "last_run": 1795940179.231728,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795939292.536475,
+   "last_ok": 1795940179.2317297,
    "alerted": false,
    "ctx": {
-    "cursor": 16
+    "cursor": 2
    }
   },
   "kariyernet": {
