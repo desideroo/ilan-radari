@@ -15111,6 +15111,16 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4480549458": {
+   "t": 1795980719.1921072,
+   "title": "AI Product Owner",
+   "company": "iSoftStone",
+   "url": "https://www.linkedin.com/jobs/view/4480549458/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -16733,17 +16743,18 @@
   "067b56b4cff28fd9": "linkedin:4495818793",
   "df0e653a903633aa": "linkedin:4494208233",
   "13edec43c9ce9811": "linkedin:4494283682",
-  "566146a232d825a9": "linkedin:4470095718"
+  "566146a232d825a9": "linkedin:4470095718",
+  "fd282bdb40ca1efc": "linkedin:4480549458"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795979763.9082487,
+   "last_run": 1795980709.6667461,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795979763.9082503,
+   "last_ok": 1795980709.6667478,
    "alerted": false,
    "ctx": {
-    "cursor": 8
+    "cursor": 14
    }
   },
   "kariyernet": {
@@ -16775,10 +16786,10 @@
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1795973475.125247,
+   "last_run": 1795980723.1819875,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795973475.1252487,
+   "last_ok": 1795980723.1819894,
    "alerted": false,
    "ctx": {}
   }
@@ -16912,7 +16923,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 17,
+   "rej_remote": 18,
    "rej_exp": 2
   }
  },
@@ -26082,6 +26093,23 @@
    "track_from": "description",
    "llm": {},
    "description": "Sönmez Transformer Company ( STS )\nis a fast-growing company in the energy sector. STS manufactures power transformers, special transformers for different applications, and reactors. STS was founded in 1976. Our production plant is located in Dilovasi, Kocaeli and we have an office in Istanbul Anatolian Side. Our current export rate is more than 95% worldwide; our main markets are Central Europe, North America, and Australia.\nWe are searching for a\nPurchasing\nEngineer\nfor our young and dynamic team, located in Dilovası, Kocaeli Plant.\nJob Description:\nManaging the procurement processes of raw "
+  },
+  "linkedin:4480549458": {
+   "t": 1795980719.192146,
+   "source": "linkedin",
+   "title": "AI Product Owner",
+   "company": "iSoftStone",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-29",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "Description\nAI Product Owner\nTürkiye, İstanbul | Hybrid | Permanent | Full-time\nAbout The Role\nWe are building a dedicated AI Consulting practice to drive enterprise-wide AI transformation, with a strong focus on the Microsoft AI ecosystem (Microsoft 365 Copilot, Copilot Cowork, Copilot Studio, Azure AI Foundry) alongside the SAP AI ecosystem. We are now looking for an AI Product Owner who will be assigned directly to AI projects and drive them hands-on — from the first conversation with users to a working solution in their hands.\nIn this role, you are the person in the room with the business."
   }
  },
  "pending": {}
