@@ -16737,40 +16737,42 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795975306.6289208,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1795976186.9636233,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=SAP&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
    "last_ok": 1795975306.6289225,
    "alerted": false,
    "ctx": {
-    "cursor": 18
+    "cursor": 4,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
-   "last_run": 1795974409.4210515,
+   "last_run": 1795976228.919531,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795974409.4210534,
+   "last_ok": 1795976228.9195335,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1795972644.9223363,
+   "last_run": 1795976234.206188,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795972644.9223378,
+   "last_ok": 1795976234.2061899,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1795972650.3840735,
+   "last_run": 1795976239.2072036,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795972650.3840744,
+   "last_ok": 1795976239.207205,
    "alerted": false,
    "ctx": {}
   },
