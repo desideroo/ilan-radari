@@ -14682,6 +14682,25 @@
    "score": null,
    "msg": null,
    "why": "alan dışı meslek"
+  },
+  "linkedin:4494284169": {
+   "t": 1795937493.2239873,
+   "title": "IT Destek Uzmanı",
+   "company": "Vena",
+   "url": "https://www.linkedin.com/jobs/view/4494284169/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4493851116": {
+   "t": 1795937495.8639817,
+   "title": "Purchasing Specialist",
+   "company": "TOLON",
+   "url": "https://www.linkedin.com/jobs/view/4493851116/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -16258,29 +16277,31 @@
   "28d326f7472d83a6": "linkedin:4493885148",
   "e4bb050936f50368": "linkedin:4494269244",
   "4022e4b31eddff76": "linkedin:4493891128",
-  "f388fcad3b8af79c": "linkedin:4493495654"
+  "f388fcad3b8af79c": "linkedin:4493495654",
+  "de83caccc14f27bc": "linkedin:4494284169",
+  "933beae8a5b8dbff": "linkedin:4493851116"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795936609.913419,
+   "last_run": 1795937491.412333,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795936609.9134202,
+   "last_ok": 1795937491.4123344,
    "alerted": false,
    "ctx": {
-    "cursor": 18
+    "cursor": 4
    }
   },
   "kariyernet": {
-   "last_run": 1795935733.8578157,
+   "last_run": 1795937537.1894908,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795935733.8578181,
+   "last_ok": 1795937537.1894925,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
@@ -16300,10 +16321,10 @@
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1795930338.3785222,
+   "last_run": 1795937540.4835596,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795930338.378524,
+   "last_ok": 1795937540.4835613,
    "alerted": false,
    "ctx": {}
   }
@@ -16437,7 +16458,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 5,
+   "rej_remote": 6,
    "rej_exp": 1
   }
  },
@@ -25324,6 +25345,23 @@
    "track_from": "title",
    "llm": {},
    "description": "ARANAN NİTELİKLER\nÜniversitelerin \"Gıda Teknolojisi\" veya \"Gıda Mühendisliği\" bölümlerinden mezun,\nEn az 2 yıl deneyimli,\nLaboratuvar uygulamaları konusunda bilgi sahibi,\nPlanlama ve organizasyon becerisi olan,\nTakım çalışmasına yatkın, iletişim becerileri yüksek ve öğrenmeye açık,\nMicrosoft Office Programlarına hakim,\nErkek adaylar için askerlik görevini tamamlamış,\nAnadolu Yakasında ikamet eden.\nİŞ TANIMI\nAr-Ge ve Ür-Ge kapsamında gereken analizleri yapmak ve raporlamak,\nGelen hammadde ve son ürün kalite analizlerini yapıp takip etmek,\nNumunelerin ve hammaddelerin doğru koşullarda saklanması"
+  },
+  "linkedin:4493851116": {
+   "t": 1795937495.864015,
+   "source": "linkedin",
+   "title": "Purchasing Specialist",
+   "company": "TOLON",
+   "location": "İzmir, Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-26",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "description",
+   "llm": {},
+   "description": "Purchasing Specialist\nWe are looking for a Purchasing Specialist to take an active role in our company's procurement processes and manage supply chain operations effectively.\nWhat You Will Do\nManage procurement processes in line with company procedures and policies\nResearch and evaluate suppliers, collect quotations and analyze prices\nMake sure purchase orders, contracts and related documents are handled on time and accurately\nMonitor supplier performance and contribute to continuous improvement initiatives\nConduct site visits when required\nCoordinate effectively within the department and with"
   }
  },
  "pending": {}
