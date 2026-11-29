@@ -14632,6 +14632,16 @@
    "score": null,
    "msg": null,
    "why": "kıdem: Orta-Üst Düzey Yönetici"
+  },
+  "linkedin:4493805472": {
+   "t": 1795916771.711283,
+   "title": "Yazılım Mühendisi",
+   "company": "EGEMSOFT - Egem Bilgi İletişim Ticaret A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4493805472/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -16203,17 +16213,18 @@
   "831c4fd9f93a8746": "elemannet:4815272",
   "b95e2e55a1dc0630": "linkedin:4494260266",
   "1c570f6d62ccc567": "linkedin:4495393399",
-  "a2ec080f99baa642": "linkedin:4495354153"
+  "a2ec080f99baa642": "linkedin:4495354153",
+  "6cd720572210f540": "linkedin:4493805472"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795915891.7534347,
+   "last_run": 1795916769.7009127,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795915891.753436,
+   "last_ok": 1795916769.7009144,
    "alerted": false,
    "ctx": {
-    "cursor": 4
+    "cursor": 10
    }
   },
   "kariyernet": {
@@ -16382,7 +16393,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 2,
+   "rej_remote": 3,
    "rej_exp": 1
   }
  },
@@ -25184,6 +25195,23 @@
    "track_from": "title",
    "llm": {},
    "description": "As Manufacturing & Operations, part of Accenture, we are working in the domain of Manufacturing Execution Systems (MES), which means that the solutions we are working on are directly impacting how factories around the world are managing their manufacturing processes.\nWe are looking for an ambitious\nDatabase & PI System Developer\nready to take on new challenges. As industries head towards Manufacturing and Factory Digitalization, MES stands in the center of manufacturing excellence.\n📢What’s in it for you?\n✨\nWork-Life Balance:\nRemote working model / Flexible hours / Birthday off / No dress code "
+  },
+  "linkedin:4493805472": {
+   "t": 1795916771.7113228,
+   "source": "linkedin",
+   "title": "Yazılım Mühendisi",
+   "company": "EGEMSOFT - Egem Bilgi İletişim Ticaret A.Ş.",
+   "location": "Ankara, Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-26",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "YAZILIM MÜHENDİSİ\nSavunma sanayii sektörünün lider firmalarından birinde Simülasyon ve Eğitim Teknolojileri alanında değerlendirilmek üzere;\n,sivil havacılık eğitim simülatörleri projelerinde\ngörevlendirilecek\n3+ yıl\ndeneyimli\nYazılım Mühendisi\narıyoruz.\nYazılım geliştirme süreçlerinde aktif rol ala\nrak ve projelerin başarılı bir şekilde yürütülmesine katkı sağlanmasını bekliyoruz.\nİŞ TANIMI\nSivil havacılık eğitim simülatörleri projelerinde görev alarak:\nYazılım gereksinimlerinin analiz edilmesi, belirlenmesi ve ilgili dokümantasyonun oluşturulması,\nYazılım gereksinimleri doğrultusunda yazılım"
   }
  },
  "pending": {}
