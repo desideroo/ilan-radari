@@ -14672,6 +14672,16 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4493495654": {
+   "t": 1795936612.371058,
+   "title": "Gıda Mühendisi/Gıda Teknikeri",
+   "company": "Optimum Stabilizer Solutions",
+   "url": "https://www.linkedin.com/jobs/view/4493495654/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
   }
  },
  "dedupe": {
@@ -16247,19 +16257,18 @@
   "6cd720572210f540": "linkedin:4493805472",
   "28d326f7472d83a6": "linkedin:4493885148",
   "e4bb050936f50368": "linkedin:4494269244",
-  "4022e4b31eddff76": "linkedin:4493891128"
+  "4022e4b31eddff76": "linkedin:4493891128",
+  "f388fcad3b8af79c": "linkedin:4493495654"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795935691.894009,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Karaman%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
-   "last_ok": 1795934752.3793037,
+   "last_run": 1795936609.913419,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1795936609.9134202,
    "alerted": false,
    "ctx": {
-    "cursor": 12,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 18
    }
   },
   "kariyernet": {
@@ -25298,6 +25307,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Pozisyonun Amacı\nMühendislik, test ve ölçüm sistemlerinde kullanılacak yazılımların geliştirilmesi; matematiksel ve sayısal hesaplamaların yazılım ortamına aktarılması, kullanıcı arayüzlerinin tasarlanması ve geliştirilen yazılımların laboratuvar ve saha sistemleriyle entegrasyonunun sağlanmasıdır.\nAranan Nitelikler\n• Üniversitelerin Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Elektrik-Elektronik Mühendisliği bölümlerinden mezun,\n• İlgili alanlarda en az\n5 yıl profesyonel deneyime\nsahip,\n•\nC, C++ ve/veya MATLAB ve/veya Pyton\nile yazılım geliştirme konusunda iyi düzeyde bilgi ve uygulama"
+  },
+  "linkedin:4493495654": {
+   "t": 1795936612.371099,
+   "source": "linkedin",
+   "title": "Gıda Mühendisi/Gıda Teknikeri",
+   "company": "Optimum Stabilizer Solutions",
+   "location": "Tuzla",
+   "work_mode": "",
+   "posted": "2026-11-26",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "ARANAN NİTELİKLER\nÜniversitelerin \"Gıda Teknolojisi\" veya \"Gıda Mühendisliği\" bölümlerinden mezun,\nEn az 2 yıl deneyimli,\nLaboratuvar uygulamaları konusunda bilgi sahibi,\nPlanlama ve organizasyon becerisi olan,\nTakım çalışmasına yatkın, iletişim becerileri yüksek ve öğrenmeye açık,\nMicrosoft Office Programlarına hakim,\nErkek adaylar için askerlik görevini tamamlamış,\nAnadolu Yakasında ikamet eden.\nİŞ TANIMI\nAr-Ge ve Ür-Ge kapsamında gereken analizleri yapmak ve raporlamak,\nGelen hammadde ve son ürün kalite analizlerini yapıp takip etmek,\nNumunelerin ve hammaddelerin doğru koşullarda saklanması"
   }
  },
  "pending": {}
