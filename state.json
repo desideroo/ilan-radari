@@ -16376,40 +16376,42 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795941995.4642916,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1795942892.85633,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Konya%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
    "last_ok": 1795941995.464293,
    "alerted": false,
    "ctx": {
-    "cursor": 14
+    "cursor": 14,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
-   "last_run": 1795941115.151072,
+   "last_run": 1795942935.1857288,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795941115.1510737,
+   "last_ok": 1795942935.1857305,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1795939343.9714668,
+   "last_run": 1795942940.2283762,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795939343.9714687,
+   "last_ok": 1795942940.228378,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1795939347.5322704,
+   "last_run": 1795942945.4187624,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795939347.5322714,
+   "last_ok": 1795942945.4187636,
    "alerted": false,
    "ctx": {}
   },
