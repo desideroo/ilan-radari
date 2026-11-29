@@ -15159,6 +15159,16 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4494292429": {
+   "t": 1795989718.698958,
+   "title": "Üretim Sorumlusu",
+   "company": "Şimşek Plastik Sanayi Ticaret A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4494292429/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
   }
  },
  "dedupe": {
@@ -16786,19 +16796,18 @@
   "b8d5779120092f41": "linkedin:4493896361",
   "37ea938faeccb6f4": "linkedin:4317068948",
   "2d898760e46248a2": "linkedin:4493882874",
-  "093a5ad7805b10cf": "linkedin:4496084848"
+  "093a5ad7805b10cf": "linkedin:4496084848",
+  "2413c68c5db7d4ea": "linkedin:4494292429"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795988783.8162782,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Odoo&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1795987888.3457406,
+   "last_run": 1795989716.4921336,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1795989716.4921353,
    "alerted": false,
    "ctx": {
-    "cursor": 8,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 14
    }
   },
   "kariyernet": {
@@ -26188,6 +26197,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Türkiye’nin gelişen ve büyüyen perakende markalarından biri olan Sporthink’te; global spor markalarını müşterilerimizle buluşturduğumuz geniş mağaza ağımız ve güçlü e-ticaret operasyonlarımızla yolumuza heyecanla devam ediyoruz.\nHer müşterimize modern, güvenilir ve yenilikçi bir alışveriş deneyimi sunmak amacıyla 18 mağazamız ve hızla gelişen dijital altyapımızla sektörde fark yaratırken; çalışanlarımızın gelişimine, güçlü takım ruhuna ve yüksek müşteri memnuniyetine büyük önem veriyoruz.\nBu yolculukta, enerjimize ve çalışma kültürümüze uyum sağlayacak, mevcut ekibimize katkı sağlayabilecek\nBü"
+  },
+  "linkedin:4494292429": {
+   "t": 1795989718.6989994,
+   "source": "linkedin",
+   "title": "Üretim Sorumlusu",
+   "company": "Şimşek Plastik Sanayi Ticaret A.Ş.",
+   "location": "Konya, Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-29",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "Şimşek Plastik San. ve Tic. A.Ş. bünyesinde görevlendirilmek üzere Üretim Sorumlusu arayışımız bulunmaktadır.\nİş Tanımı\n•\tÜretim süreçlerini planlamak, yönetmek ve üretim hedeflerinin gerçekleşmesini sağlamak.\n•\tÜretim ekibinin koordinasyonunu, vardiya düzenini ve iş dağılımını yürütmek.\n•\tÜretim verimliliği, kalite, fire ve makine duruşlarını takip etmek.\n•\tİş güvenliği ve üretim standartlarına uygun çalışılmasını sağlamak.\n•\tÜretim süreçlerinin iyileştirilmesine yönelik çalışmalar yürütmek.\nAranan Nitelikler\n•\tPlastik üretim sektöründe, tercihen plastik şişe üretiminde deneyimli.\n•\tEkip yöne"
   }
  },
  "pending": {}
