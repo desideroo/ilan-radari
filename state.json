@@ -15121,6 +15121,25 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4493896361": {
+   "t": 1795984302.6315963,
+   "title": "Sistem Mühendisi",
+   "company": "EGEMSOFT - Egem Bilgi İletişim Ticaret A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4493896361/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4317068948": {
+   "t": 1795984305.208794,
+   "title": "Quality Engineer",
+   "company": "Magna International",
+   "url": "https://www.linkedin.com/jobs/view/4317068948/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -16744,17 +16763,19 @@
   "df0e653a903633aa": "linkedin:4494208233",
   "13edec43c9ce9811": "linkedin:4494283682",
   "566146a232d825a9": "linkedin:4470095718",
-  "fd282bdb40ca1efc": "linkedin:4480549458"
+  "fd282bdb40ca1efc": "linkedin:4480549458",
+  "b8d5779120092f41": "linkedin:4493896361",
+  "37ea938faeccb6f4": "linkedin:4317068948"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795983361.7748847,
+   "last_run": 1795984300.5623178,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795983361.7748864,
+   "last_ok": 1795984300.5623198,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 18
    }
   },
   "kariyernet": {
@@ -16923,7 +16944,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 18,
+   "rej_remote": 19,
    "rej_exp": 2
   }
  },
@@ -26110,6 +26131,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Description\nAI Product Owner\nTürkiye, İstanbul | Hybrid | Permanent | Full-time\nAbout The Role\nWe are building a dedicated AI Consulting practice to drive enterprise-wide AI transformation, with a strong focus on the Microsoft AI ecosystem (Microsoft 365 Copilot, Copilot Cowork, Copilot Studio, Azure AI Foundry) alongside the SAP AI ecosystem. We are now looking for an AI Product Owner who will be assigned directly to AI projects and drive them hands-on — from the first conversation with users to a working solution in their hands.\nIn this role, you are the person in the room with the business."
+  },
+  "linkedin:4493896361": {
+   "t": 1795984302.6316407,
+   "source": "linkedin",
+   "title": "Sistem Mühendisi",
+   "company": "EGEMSOFT - Egem Bilgi İletişim Ticaret A.Ş.",
+   "location": "Ankara, Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-27",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "SİSTEM MÜHENDİSİ\nSimülasyon ve Eğitim Teknolojileri alanında faaliyet gösteren ekibimizde görevlendirilmek üzere, Sistem Mühendisliği alanında en az 3 yıl deneyimli ve kendini bu alanda geliştirmeye istekli\nSistem Mühendisi\narıyoruz.\nModelleme, tasarım ve sistem entegrasyon süreçlerinde aktif rol alarak projelerin başarılı şekilde yürütülmesine katkı sağlayacak dinamik takım arkadaşlarımızın başvurularını bekliyoruz.\nİŞ TANIMI\nSivil Havacılık Eğitim Simülatörleri ve Sistemleri projelerinde görev alarak;\nProjenin tüm aşamalarında ilgili standart ve yönergelere uygun Sistem Mühendisliği faaliyet"
   }
  },
  "pending": {}
