@@ -14897,6 +14897,16 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4487616483": {
+   "t": 1795956373.4078345,
+   "title": "Data Analyst | Remote",
+   "company": "Crossing Hurdles",
+   "url": "https://www.linkedin.com/jobs/view/4487616483/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -16496,29 +16506,30 @@
   "984a04e6fa7595ea": "linkedin:4493867795",
   "17aedcca072af752": "linkedin:4442246196",
   "c77a62eb1e9a0364": "linkedin:4493894600",
-  "9f9c0042e77b77bd": "linkedin:4494211070"
+  "9f9c0042e77b77bd": "linkedin:4494211070",
+  "7d1bc673b9336e4f": "linkedin:4487616483"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795955503.8567479,
+   "last_run": 1795956371.293867,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795955503.8567493,
+   "last_ok": 1795956371.2938683,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 18
    }
   },
   "kariyernet": {
-   "last_run": 1795954628.5542703,
+   "last_run": 1795956414.667355,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795954628.5542722,
+   "last_ok": 1795956414.6673567,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
@@ -16675,7 +16686,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 12,
+   "rej_remote": 13,
    "rej_exp": 2
   }
  },
@@ -25726,6 +25737,23 @@
    "track_from": "description",
    "llm": {},
    "description": "Job Description\n﻿\nWe are looking for a\nhands-on, jack-of-all-trades RF System Engineer\nwho can bridge RF system engineering and ground/industrial electrical systems.\nYou will work closely with multi-disciplinary engineering teams and technicians to specify, integrate, test, and document complete end-to-end systems—from RF front ends and interconnects to power, control, and networking.\nResponsibilities\n• Architect, specify, and integrate electrical and RF subsystems into a cohesive, deployable system.\n• Drive RF system engineering using primarily COTS components: define requirements, evaluate v"
+  },
+  "linkedin:4487616483": {
+   "t": 1795956373.4078727,
+   "source": "linkedin",
+   "title": "Data Analyst | Remote",
+   "company": "Crossing Hurdles",
+   "location": "Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-29",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "Position:\nComputational Bioscience Expert\nType:\nContract\nCompensation:\n$60 - $120/hour\nLocation:\nRemote\nCommitment:\n10-40 hrs/week\nRole Responsibilities\nCreate and solve technically rigorous scientific problems within your area of expertise.\nDevelop reproducible Python-based analyses, models, simulations, or data-processing workflows.\nReview scientific solutions and code for correctness, clarity, and completeness.\nRequirements\nHave strong relevant experience in a relevant life sciences discipline.\nStrong scientific or applied research background demonstrated through publications, thesis work, "
   }
  },
  "pending": {}
