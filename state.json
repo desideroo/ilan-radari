@@ -15150,6 +15150,15 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496084848": {
+   "t": 1795986108.706667,
+   "title": "Senior Software Engineer, Java · PHP · React",
+   "company": "MotaWord",
+   "url": "https://www.linkedin.com/jobs/view/4496084848/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -16776,17 +16785,18 @@
   "fd282bdb40ca1efc": "linkedin:4480549458",
   "b8d5779120092f41": "linkedin:4493896361",
   "37ea938faeccb6f4": "linkedin:4317068948",
-  "2d898760e46248a2": "linkedin:4493882874"
+  "2d898760e46248a2": "linkedin:4493882874",
+  "093a5ad7805b10cf": "linkedin:4496084848"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795985167.4424305,
+   "last_run": 1795986108.706237,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795985167.4424324,
+   "last_ok": 1795986108.7062385,
    "alerted": false,
    "ctx": {
-    "cursor": 4
+    "cursor": 10
    }
   },
   "kariyernet": {
