@@ -14916,6 +14916,25 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:2691121874": {
+   "t": 1795959088.6671448,
+   "title": "HoReCa Saha Satış İş Ortağı",
+   "company": "Zei Yazılım",
+   "url": "https://www.linkedin.com/jobs/view/2691121874/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "linkedin:4494251459": {
+   "t": 1795959090.5574985,
+   "title": "Hasar Servis Danışmanı",
+   "company": "CAŞ Coşkun Altınyakıt Renault ve Dacia Yetkili Servisi",
+   "url": "https://www.linkedin.com/jobs/view/4494251459/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -16517,17 +16536,19 @@
   "c77a62eb1e9a0364": "linkedin:4493894600",
   "9f9c0042e77b77bd": "linkedin:4494211070",
   "7d1bc673b9336e4f": "linkedin:4487616483",
-  "5a38898dfcc71824": "linkedin:4493832033"
+  "5a38898dfcc71824": "linkedin:4493832033",
+  "51e9c713f0f50731": "linkedin:2691121874",
+  "f11b5a6f240b8b4b": "linkedin:4494251459"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795958175.6669598,
+   "last_run": 1795959086.6576958,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795958175.6669612,
+   "last_ok": 1795959086.6576974,
    "alerted": false,
    "ctx": {
-    "cursor": 10
+    "cursor": 16
    }
   },
   "kariyernet": {
@@ -16559,10 +16580,10 @@
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1795951886.6463196,
+   "last_run": 1795959093.1764276,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795951886.6463218,
+   "last_ok": 1795959093.1764295,
    "alerted": false,
    "ctx": {}
   }
@@ -25764,6 +25785,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Position:\nComputational Bioscience Expert\nType:\nContract\nCompensation:\n$60 - $120/hour\nLocation:\nRemote\nCommitment:\n10-40 hrs/week\nRole Responsibilities\nCreate and solve technically rigorous scientific problems within your area of expertise.\nDevelop reproducible Python-based analyses, models, simulations, or data-processing workflows.\nReview scientific solutions and code for correctness, clarity, and completeness.\nRequirements\nHave strong relevant experience in a relevant life sciences discipline.\nStrong scientific or applied research background demonstrated through publications, thesis work, "
+  },
+  "linkedin:2691121874": {
+   "t": 1795959088.6671844,
+   "source": "linkedin",
+   "title": "HoReCa Saha Satış İş Ortağı",
+   "company": "Zei Yazılım",
+   "location": "Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-29",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "ZEİ Yazılım olarak, restoranlar için geliştirdiğimiz Restarez’in Türkiye genelindeki satışları için bağımsız iş ortakları arıyoruz. Kendi şehrinizde veya bölgenizde restoranlarla çalışabilirsiniz.\nRestarez; rezervasyon yönetimi, yapay zekâ sohbet asistanı, misafir yorumlarının yönetimi ve QR menüyü tek panelde bir araya getirir.\nUçtan uca satış ortaklığı | %25 komisyon\nPotansiyel müşterileri bulur, karar vericilerle görüşür, ürün demosunu yapar ve teklif sürecini satış kapanışına kadar yürütürsünüz.\nÖn görüşme ve yönlendirme | %20 komisyon\nRestoranın karar vericisiyle ön görüşme yapar, ihtiyac"
   }
  },
  "pending": {}
