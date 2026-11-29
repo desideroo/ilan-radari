@@ -14785,6 +14785,43 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4495808909": {
+   "t": 1795944706.4686928,
+   "title": "Muhasebe Müdürü",
+   "company": "Reform Sports ®",
+   "url": "https://www.linkedin.com/jobs/view/4495808909/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4487286945": {
+   "t": 1795944706.4688573,
+   "title": "İç Denetim Müdürü",
+   "company": "BioMar-Sagun",
+   "url": "https://www.linkedin.com/jobs/view/4487286945/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4493814621": {
+   "t": 1795944708.2589726,
+   "title": "Demand Planning Executive",
+   "company": "PepsiCo",
+   "url": "https://www.linkedin.com/jobs/view/4493814621/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495094885": {
+   "t": 1795944729.1168606,
+   "title": "Operational Procurement Specialist",
+   "company": "Archroma",
+   "url": "https://www.linkedin.com/jobs/view/4495094885/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -16372,31 +16409,33 @@
   "79fcbcb8e29b36c6": "linkedin:4495292196",
   "584f8c0ff10b0696": "linkedin:4494272682",
   "61a63d4d7eefc501": "linkedin:4495832894",
-  "bb965bf3f95cbeeb": "linkedin:4495826891"
+  "bb965bf3f95cbeeb": "linkedin:4495826891",
+  "f5078c4fc28cb07e": "linkedin:4495808909",
+  "0474b62d9d456eac": "linkedin:4487286945",
+  "88f0038b1f934da3": "linkedin:4493814621",
+  "7c18979dc5e483f8": "linkedin:4495094885"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795943804.7063782,
-   "fails": 2,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=QA&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1795941995.464293,
+   "last_run": 1795944706.4681735,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1795944706.468175,
    "alerted": false,
    "ctx": {
-    "cursor": 0,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 6
    }
   },
   "kariyernet": {
-   "last_run": 1795942935.1857288,
+   "last_run": 1795944769.6623375,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795942935.1857305,
+   "last_ok": 1795944769.6623397,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
@@ -16416,10 +16455,10 @@
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1795937540.4835596,
+   "last_run": 1795944772.8416536,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795937540.4835613,
+   "last_ok": 1795944772.8416548,
    "alerted": false,
    "ctx": {}
   }
@@ -16553,7 +16592,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 8,
+   "rej_remote": 9,
    "rej_exp": 2
   }
  },
@@ -25536,6 +25575,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Job Description Summary\nResponsible for developing data engineering jobs and workflows that enable data analytics and reporting solutions based on the given design and architecture. Responsible for executing and delivering the results using agile methodologies. Also responsible for providing post-deployment support when needed.\nJob Description\nSite Overview:\nGE Aerospace has an advanced engineering center located in İstanbul, Kartal, complemented by cutting-edge laboratories in Gebze, Kocaeli. Our offices in İstanbul and Ankara provide essential support to commercial and defense engines across"
+  },
+  "linkedin:4495094885": {
+   "t": 1795944729.116892,
+   "source": "linkedin",
+   "title": "Operational Procurement Specialist",
+   "company": "Archroma",
+   "location": "Maltepe",
+   "work_mode": "",
+   "posted": "2026-11-27",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "description",
+   "llm": {},
+   "description": "Our company\nArchroma is a global leader in color and specialty chemicals with strong market insight, highly talented people and a long history of material excellence and expertise. Archroma is headquartered in Pratteln near Basel, Switzerland, and operates with approximately 5000 employees and 35 production sites, over 42 countries. Through our two divisions:\nTextile Effects (TE)\nand\nPackaging Technologies (PT)\n, we deliver specialized performance and color solutions to meet customer needs in their local markets. A company committed to innovation, world-class quality standards, high service le"
   }
  },
  "pending": {}
