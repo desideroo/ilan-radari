@@ -15000,6 +15000,15 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4495585921": {
+   "t": 1795964497.672426,
+   "title": "Senior Game Developer - Paper.io2",
+   "company": "Voodoo",
+   "url": "https://www.linkedin.com/jobs/view/4495585921/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -16610,17 +16619,18 @@
   "5162ece4a0379e5a": "linkedin:4495516026",
   "60596c51a80fe08d": "linkedin:4495807016",
   "c0bc765cb609f0aa": "linkedin:4472904128",
-  "900da42ea3b8ab05": "linkedin:4495804404"
+  "900da42ea3b8ab05": "linkedin:4495804404",
+  "b0b59caae714f95c": "linkedin:4495585921"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795963560.9533172,
+   "last_run": 1795964497.6719701,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795963560.953319,
+   "last_ok": 1795964497.6719716,
    "alerted": false,
    "ctx": {
-    "cursor": 6
+    "cursor": 12
    }
   },
   "kariyernet": {
