@@ -16218,13 +16218,15 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795921313.991537,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1795922175.8692284,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Konya%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
    "last_ok": 1795921313.9915388,
    "alerted": false,
    "ctx": {
-    "cursor": 14
+    "cursor": 14,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
