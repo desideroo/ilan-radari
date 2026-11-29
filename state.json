@@ -14701,6 +14701,52 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4493862958": {
+   "t": 1795939292.536874,
+   "title": "ATM Servis Tasarımı Yöneticisi/Yönetici Yardımcısı",
+   "company": "TEB",
+   "url": "https://www.linkedin.com/jobs/view/4493862958/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495081139": {
+   "t": 1795939292.5376701,
+   "title": "Head of Data & Analytics (iGaming)",
+   "company": "Jobgether",
+   "url": "https://www.linkedin.com/jobs/view/4495081139/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4493497779": {
+   "t": 1795939292.5380552,
+   "title": "Chapter Lead – Agentic AI Engineering",
+   "company": "ING Hubs Türkiye",
+   "url": "https://www.linkedin.com/jobs/view/4493497779/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495817147": {
+   "t": 1795939294.2480564,
+   "title": "Satış Operasyon Uzmanı",
+   "company": "Enterprise Türkiye",
+   "url": "https://www.linkedin.com/jobs/view/4495817147/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "linkedin:4495812303": {
+   "t": 1795939359.2769396,
+   "title": "Healthcare Data Scientist (Remote, International)",
+   "company": "John Snow Labs",
+   "url": "https://www.linkedin.com/jobs/view/4495812303/",
+   "status": "dropped",
+   "score": 15,
+   "msg": null
   }
  },
  "dedupe": {
@@ -16279,46 +16325,49 @@
   "4022e4b31eddff76": "linkedin:4493891128",
   "f388fcad3b8af79c": "linkedin:4493495654",
   "de83caccc14f27bc": "linkedin:4494284169",
-  "933beae8a5b8dbff": "linkedin:4493851116"
+  "933beae8a5b8dbff": "linkedin:4493851116",
+  "f8f238142507ddcc": "linkedin:4493862958",
+  "af84a7bda1263a70": "linkedin:4495081139",
+  "b0f33e2f61e4445e": "linkedin:4493497779",
+  "170087d14c8591ef": "linkedin:4495817147",
+  "226e764e79186b68": "linkedin:4495812303"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795938386.9911032,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=software+developer&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1795937491.4123344,
+   "last_run": 1795939292.5364733,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1795939292.536475,
    "alerted": false,
    "ctx": {
-    "cursor": 10,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 16
    }
   },
   "kariyernet": {
-   "last_run": 1795937537.1894908,
+   "last_run": 1795939337.7668896,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795937537.1894925,
+   "last_ok": 1795939337.7668915,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
-   "last_run": 1795935739.788683,
+   "last_run": 1795939343.9714668,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795935739.7886848,
+   "last_ok": 1795939343.9714687,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1795935745.6147912,
+   "last_run": 1795939347.5322704,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795935745.6147926,
+   "last_ok": 1795939347.5322714,
    "alerted": false,
    "ctx": {}
   },
@@ -16456,12 +16505,12 @@
   "2026-11-29": {
    "sent": 0,
    "dropped": 0,
-   "candidates": 0,
+   "candidates": 1,
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
    "rej_remote": 6,
-   "rej_exp": 1
+   "rej_exp": 2
   }
  },
  "details": {
@@ -25364,6 +25413,51 @@
    "track_from": "description",
    "llm": {},
    "description": "Purchasing Specialist\nWe are looking for a Purchasing Specialist to take an active role in our company's procurement processes and manage supply chain operations effectively.\nWhat You Will Do\nManage procurement processes in line with company procedures and policies\nResearch and evaluate suppliers, collect quotations and analyze prices\nMake sure purchase orders, contracts and related documents are handled on time and accurately\nMonitor supplier performance and contribute to continuous improvement initiatives\nConduct site visits when required\nCoordinate effectively within the department and with"
+  },
+  "linkedin:4495817147": {
+   "t": 1795939294.2480936,
+   "source": "linkedin",
+   "title": "Satış Operasyon Uzmanı",
+   "company": "Enterprise Türkiye",
+   "location": "Beykoz",
+   "work_mode": "",
+   "posted": "2026-11-27",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "Enterprise Türkiye olarak, satış operasyonlarımızın verimliliğini artıracak, ofislerimizin performansını analiz ederek gelişim alanlarını belirleyecek ve merkez ile saha arasındaki koordinasyonu güçlendirecek bir\nSatış Operasyon Uzmanı\narıyoruz.\nSatış Operasyon Müdürü'ne bağlı çalışacak bu pozisyonda; operasyonel performans göstergelerinin takip edilmesi, iyileştirme projelerinin geliştirilmesi, uluslararası ekiplerle koordinasyonun sağlanması ve merkezi uygulamaların sahada etkin şekilde hayata geçirilmesi hedeflenmektedir.\nGörev ve Sorumluluklar\nOfislerin satış ve operasyonel performans göst"
+  },
+  "linkedin:4495812303": {
+   "t": 1795939359.277024,
+   "source": "linkedin",
+   "title": "Healthcare Data Scientist (Remote, International)",
+   "company": "John Snow Labs",
+   "location": "Türkiye",
+   "work_mode": "Uzaktan",
+   "posted": "2026-11-27",
+   "tracks": [
+    "data"
+   ],
+   "rule_score": 60,
+   "reject": "",
+   "warnings": [],
+   "seniority": "Geçerli Değil",
+   "track_from": "title",
+   "llm": {
+    "score": 15,
+    "cv": "02_Yapay_Zeka",
+    "summary": "Sağlık ve klinik veriler üzerinde klinik LLM ve NLP modelleri geliştirecek kıdemli veri bilimci aranmaktadır. PyTorch, Hugging Face Transformers, Spark NLP ve klinik veri standartları (OMOP, FHIR) gibi teknolojiler kullanılacaktır.",
+    "why": "Adayın PyTorch, LLM mimarileri ve TÜBİTAK destekli sağlık alanındaki yapay zeka bitirme projesi deneyimi rolün teknik kapsamıyla örtüşmektedir.",
+    "gaps": "En az 5 yıllık sektör tecrübesi ve klinik veri/prodüksiyon projelerinde çalışma şartı.",
+    "military_required": false,
+    "min_years": 5,
+    "work_mode": "remote"
+   },
+   "description": "Company Description\nJohn Snow Labs is looking for senior healthcare data scientists to build clinical LLM and NLP pipelines for more than 500 enterprise customers in healthcare and life sciences. This is a remote contract of at least 30 hours a week, open to individuals in most countries.\nYou'll join a team that works across 28 countries, where 33% of members hold a PhD or MD and 75% hold at least a master's degree. Our software includes Healthcare NLP, Medical LLM, visual language models, multimodal de-identification, OMOP harmonization, and the Patient Journey Intelligence platform.\nJohn Snow Labs has won 50+ industry awards, including Frost & Sullivan's 2026 Customer Value Leadership Award for Healthcare Large Language Models, and was ranked first among 190+ companies by MarketsandMarkets for NLP in Healthcare and Life Sciences.\nJob Description\nYou'll work on customer projects, where hospitals, payers and pharma companies use our software on their own data. Your work includes:\nModel training: fine-tune LLM and NLP models for entity extraction, assertion status and relation extraction on clinical notes, using Spark NLP for Healthcare and open-source Python libraries.\nExtraction pipelines: pull structured facts from clinical notes, pathology and radiology reports, scanned PDFs and DICOM images, and remove PHI from them.\nData harmonization: map what you extract to the OMOP common data model, FHIR and clinical terminologies (SNOMED CT, ICD-10, RxNorm, LOINC) to build each patient's journey.\nValidation: test models for bias, overfitting and drift before and after they go live.\nCustomer work: scope problems with customer data teams, explain results to clinicians and engineers, and write up what you built.\nQualifications\nRequirements: 5+ industry years on clinical data\nYou need all of these:\nAt least 5 years as a hands-on data scientist or ML engineer in industry, delivering projects that went into production. Academic work alone, or apps built only by calling an LLM API, isn't enough.\nProven work on clinical data: clinical notes, pathology or radiology reports, medical images, EHR records, or OMOP and FHIR datasets. Experience limited to claims or billing data doesn't qualify.\nStrong hands-on expertise with PyTorch, Hugging Face Transformers, LangChain / LangSmith, Spark NLP, or related open-source libraries.\nProven working knowledge of current software development tools such as GitHub, Docker, AWS / Azure, Claude Code / Codex.\nClear written and spoken Englis"
   }
  },
  "pending": {}
