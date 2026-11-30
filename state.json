@@ -15687,6 +15687,24 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4493876982": {
+   "t": 1796035563.5622919,
+   "title": "Yaptırımlar ve Müşteri Değerlendirme Uzmanı",
+   "company": "QNB Türkiye",
+   "url": "https://www.linkedin.com/jobs/view/4493876982/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495907766": {
+   "t": 1796035572.827644,
+   "title": "İş Geliştirme ve Planlama Uzman Yardımcısı",
+   "company": "hepsiJET",
+   "url": "https://www.linkedin.com/jobs/view/4495907766/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -17370,17 +17388,19 @@
   "78819ee98bf2d120": "linkedin:4494530056",
   "ab0ed9362febf478": "linkedin:4494525156",
   "36298db89ecec576": "linkedin:4494510647",
-  "4d395fbf4e4c4822": "elemannet:4816928"
+  "4d395fbf4e4c4822": "elemannet:4816928",
+  "05bafad9d16a004f": "linkedin:4493876982",
+  "0a8aeb76149573c3": "linkedin:4495907766"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796034711.8143797,
+   "last_run": 1796035561.7519088,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796034711.8143814,
+   "last_ok": 1796035561.7519104,
    "alerted": false,
    "ctx": {
-    "cursor": 8
+    "cursor": 14
    }
   },
   "kariyernet": {
