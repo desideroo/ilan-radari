@@ -15544,6 +15544,44 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4494503780": {
+   "t": 1796029320.3150868,
+   "title": "Coordinator (Ankara / Istanbul)",
+   "company": "YASED International Investors Association",
+   "url": "https://www.linkedin.com/jobs/view/4494503780/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494513455": {
+   "t": 1796029322.1462986,
+   "title": "Vice President Franchise Development",
+   "company": "Yaska Yatırım Holding",
+   "url": "https://www.linkedin.com/jobs/view/4494513455/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494518153": {
+   "t": 1796029324.552344,
+   "title": "Gayrimenkul Danışmanı",
+   "company": "Realty World Yıldız Gayrimenkul",
+   "url": "https://www.linkedin.com/jobs/view/4494518153/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494521038": {
+   "t": 1796029334.4697933,
+   "title": "Process Quality Specialist",
+   "company": "Crs Soft",
+   "url": "https://www.linkedin.com/jobs/view/4494521038/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -17212,17 +17250,21 @@
   "51b4fb69ef2f73f1": "linkedin:4496325097",
   "31450736d9ebadcd": "linkedin:4494509527",
   "fa35dad37cf0a11b": "linkedin:4494500881",
-  "01c43c560070526b": "kariyernet:4606531"
+  "01c43c560070526b": "kariyernet:4606531",
+  "608e2378e8997b89": "linkedin:4494503780",
+  "6fa14aef7d1793e6": "linkedin:4494513455",
+  "cde50c49d9828f11": "linkedin:4494518153",
+  "d602137287bc2d29": "linkedin:4494521038"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796028380.2645779,
+   "last_run": 1796029318.588981,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796028380.2645793,
+   "last_ok": 1796029318.5889826,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 18
    }
   },
   "kariyernet": {
@@ -17401,7 +17443,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 13
+   "rej_remote": 15
   }
  },
  "details": {
@@ -26893,6 +26935,40 @@
    "track_from": "title",
    "llm": {},
    "description": ""
+  },
+  "linkedin:4494503780": {
+   "t": 1796029320.3151324,
+   "source": "linkedin",
+   "title": "Coordinator (Ankara / Istanbul)",
+   "company": "YASED International Investors Association",
+   "location": "İstanbul",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "description",
+   "llm": {},
+   "description": "About the Role:\nInternational Investors Association (YASED) represents international companies operating in Türkiye and works to improve the country’s investment and business environment, strengthen its competitiveness, and attract sustainable, value-creating foreign direct investment (FDI).\nYASED collaborates closely with member companies, government institutions, international organizations, the global business community, think tanks, academia, and the media to advance its policy agenda and contribute to Türkiye’s sustainable economic development. Through its councils, working groups, and th"
+  },
+  "linkedin:4494521038": {
+   "t": 1796029334.4698436,
+   "source": "linkedin",
+   "title": "Process Quality Specialist",
+   "company": "Crs Soft",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "description",
+   "llm": {},
+   "description": "Who we are?\nIt’s time to turn on bright mode. Let’s meet!\nWe are a software company that produces niche technologies with an innovative, dynamic, and added-value understanding to the leading companies in its field, serving in different sectors in Turkey and abroad. For starters, the first thing you should know is that Crs is an umbrella organization. Our e-transformation brand, e-dünya, offers digital solutions on a single platform. Our game brand Corvus Jay provides players of all ages and backgrounds with captivating, humorous, and artistic games that transcend the ordinary and deliver unfor"
   }
  },
  "pending": {}
