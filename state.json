@@ -15638,6 +15638,55 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4493095817": {
+   "t": 1796034720.631721,
+   "title": "Satın Alma ve Tedarikçi Geliştirme Yetkilisi (Arapça Bilen)",
+   "company": "HumanGroup",
+   "url": "https://www.linkedin.com/jobs/view/4493095817/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "linkedin:4494530056": {
+   "t": 1796034730.3960683,
+   "title": "Indirect Buyer",
+   "company": "Alstom",
+   "url": "https://www.linkedin.com/jobs/view/4494530056/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494525156": {
+   "t": 1796034740.206828,
+   "title": "Muhasebeci",
+   "company": "Promozone",
+   "url": "https://www.linkedin.com/jobs/view/4494525156/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "linkedin:4494510647": {
+   "t": 1796034742.7183862,
+   "title": "Elektrik-Elektronik Mühendisi",
+   "company": "aHa teknoloji",
+   "url": "https://www.linkedin.com/jobs/view/4494510647/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "elemannet:4816928": {
+   "t": 1796034748.9535327,
+   "title": "Gizli Müşteri - Saha Araştırmacısı (Anketör)",
+   "company": "Arveda Araştırma",
+   "url": "https://www.eleman.net/is-ilani/gizli-musteri-saha-arastirmacisi-anketor-i4816928",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -17316,17 +17365,22 @@
   "beac7908adba2451": "linkedin:4494521176",
   "bec087e82484a57d": "linkedin:4485851568",
   "793eeb84e672f1d2": "linkedin:4496315560",
-  "b458f3a641886f51": "linkedin:4394787768"
+  "b458f3a641886f51": "linkedin:4394787768",
+  "f5c916402e515878": "linkedin:4493095817",
+  "78819ee98bf2d120": "linkedin:4494530056",
+  "ab0ed9362febf478": "linkedin:4494525156",
+  "36298db89ecec576": "linkedin:4494510647",
+  "4d395fbf4e4c4822": "elemannet:4816928"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796033815.730216,
+   "last_run": 1796034711.8143797,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796033815.7302175,
+   "last_ok": 1796034711.8143814,
    "alerted": false,
    "ctx": {
-    "cursor": 2
+    "cursor": 8
    }
   },
   "kariyernet": {
@@ -17344,18 +17398,18 @@
    }
   },
   "elemannet": {
-   "last_run": 1796031088.8852062,
+   "last_run": 1796034748.9528518,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796031088.8852084,
+   "last_ok": 1796034748.9528534,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796031094.0831196,
+   "last_run": 1796034753.8967216,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796031094.0831218,
+   "last_ok": 1796034753.8967228,
    "alerted": false,
    "ctx": {}
   },
@@ -17507,7 +17561,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 17
+   "rej_remote": 18
   }
  },
  "details": {
@@ -27067,6 +27121,74 @@
    "track_from": "description",
    "llm": {},
    "description": "About The Role\nThe Logistics Specialist plays a central role in the Turkish TIGA Cluster Supply Chain operations, ensuring the efficient management of inbound, outbound, and inter‑site logistics processes. This role oversees 3rd Party Warehouse (3PW) operations, transport planning for solid and liquid goods, inventory accuracy, supplier performance management, and compliance with quality, food safety, and legal standards. It requires strong coordination with Customer Care, Planning, Quality, Production, Finance, and various Logistics Service Providers (LSPs).\nKey Responsibilities\nOversee day‑t"
+  },
+  "linkedin:4493095817": {
+   "t": 1796034720.6317642,
+   "source": "linkedin",
+   "title": "Satın Alma ve Tedarikçi Geliştirme Yetkilisi (Arapça Bilen)",
+   "company": "HumanGroup",
+   "location": "Ankara, Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "Satın Alma ve Tedarikçi Geliştirme Yetkilisi (Arapça Bilen)\nMakine üretim sektöründe faaliyet gösteren müşterimiz için, satın alma süreçlerini etkin şekilde yönetecek, yeni tedarikçi kaynakları oluşturacak ve tedarikçi ağının geliştirilmesine liderlik edecek\nSatın Alma ve Tedarikçi Geliştirme Yetkilisi\narıyoruz.\nÇalışma Yeri:\nAnkara’dır\nİş Tanımı\nŞirketin üretim ihtiyaçları doğrultusunda\nAnkara bölgesinden\nyurt dışı satın alma faaliyetlerini yürütmek,\nMakine, mekanik ve teknik ekipmanlar, yedek parçalar, ham madde ve üretim girdilerine yönelik tedarik süreçlerini yönetmek,\nYeni tedarikçiler, ü"
+  },
+  "linkedin:4494530056": {
+   "t": 1796034730.3961017,
+   "source": "linkedin",
+   "title": "Indirect Buyer",
+   "company": "Alstom",
+   "location": "Greater Bursa",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Geçerli Değil",
+   "track_from": "description",
+   "llm": {},
+   "description": "At Alstom, we build what millions depend on daily - rail transportation systems that can't afford to fail. We'remore than 85,000 people worldwide creating the industry's most diverse portfolio: high-speed trains, metros,trams, maintenance services and integrated systems.\nYour Role, Your Impact\nAs an Indirect Buyer, you are the backbone of the procurement process, ensuring the smooth and efficient execution of day-to-day purchasing activities across the organization. You manage the operational procurement cycle from requisition to purchase order, support stakeholders in obtaining the goods and "
+  },
+  "linkedin:4494525156": {
+   "t": 1796034740.2068586,
+   "source": "linkedin",
+   "title": "Muhasebeci",
+   "company": "Promozone",
+   "location": "Kağıthane",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "Promozone olarak, kurumsal promosyon ürünleri alanında faaliyet gösteren ekibimize; günlük muhasebe işlemlerini düzenli takip edecek, tedarikçi sipariş süreçlerini yürütecek ve mali müşavirimizle koordinasyonu sağlayacak bir\nMuhasebe Sorumlusu\narıyoruz.\nİş Tanımı\nGünlük gelen ve giden faturaların kontrolünü, kaydını ve takibini yapmak.\nTedarikçilere siparişleri açmak; sipariş ve fatura bilgilerinin uyumunu kontrol etmek.\nMüşteri ve tedarikçi cari hesaplarını takip etmek, mutabakat süreçlerini yürütmek.\nAylık raporlama ekranlarına verileri eksiksiz ve zamanında girmek, bilgilerin doğruluğunu ko"
+  },
+  "linkedin:4494510647": {
+   "t": 1796034742.7184243,
+   "source": "linkedin",
+   "title": "Elektrik-Elektronik Mühendisi",
+   "company": "aHa teknoloji",
+   "location": "Dilovası",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "Muhasebe Uzmanı\nAha Teknoloji olarak endüstriyel tesislere yönelik güç kalitesi çözümleri üretiyoruz. Aktif harmonik filtre, Varmatik SVG ve yeni nesil kompanzasyon sistemlerimizle işletmelerin enerjiyi daha verimli ve güvenli kullanmasına katkı sağlıyoruz. Büyüyen ekibimizde muhasebe süreçlerini uçtan uca sahiplenecek bir Muhasebe Uzmanı arıyoruz.\nNeler yapacaksınız?\n• Günlük muhasebe kayıtlarını eksiksiz ve zamanında tutmak\n• Alış ve satış faturalarını, e-fatura, e-arşiv ve e-irsaliye süreçlerini takip etmek\n• Banka, kasa ve cari hesap mutabakatlarını yapmak\n• KDV, muhtasar ve diğer beyannam"
   }
  },
  "pending": {}
