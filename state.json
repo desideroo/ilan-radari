@@ -16342,6 +16342,25 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4482851717": {
+   "t": 1796070690.6988175,
+   "title": "Engineering Director",
+   "company": "Wyser",
+   "url": "https://www.linkedin.com/jobs/view/4482851717/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494510944": {
+   "t": 1796070692.7401185,
+   "title": "Sonar Sistemleri Algoritma Tasarım Mühendisi",
+   "company": "Aselsan",
+   "url": "https://www.linkedin.com/jobs/view/4494510944/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
   }
  },
  "dedupe": {
@@ -18094,29 +18113,31 @@
   "5d6d1211e9d3abfd": "linkedin:4494533242",
   "0bbc0f7d4fa630e6": "linkedin:4494547924",
   "01bc7da8bc123eb0": "linkedin:4494550994",
-  "dcdfbf8c1a68a300": "linkedin:4494555968"
+  "dcdfbf8c1a68a300": "linkedin:4494555968",
+  "d3a9cce344a29524": "linkedin:4482851717",
+  "c866ef7d578af7e0": "linkedin:4494510944"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796069791.5367038,
+   "last_run": 1796070690.698092,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796069791.536705,
+   "last_ok": 1796070690.6980937,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 18
    }
   },
   "kariyernet": {
-   "last_run": 1796068961.6075776,
+   "last_run": 1796070735.2641957,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796068961.6075795,
+   "last_ok": 1796070735.2641976,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
@@ -28548,6 +28569,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Hakkımızda\nHarmony AI, FMCG ve perakende sektörü için yapay zekâ tabanlı ticari planlama ürünleri geliştiren genç bir teknoloji şirketi. Arkamızda SalesArt'ın sahada geçirdiği 20 yıl ve bu sürede biriken veri bilgisi var. Ürünlerimiz Türkiye'nin önde gelen üretici ve distribütörlerinde canlı olarak çalışıyor. Birçok firmayla PoC çalışmalarımız da sürüyor.\nAmacımız şu sorulara veriyle cevap vermek: Ne kadar satılacak? Hangi fiyattan satılmalı? İndirim ne zaman yapılmalı? Hangi müşteride hangi ürün eksik? Ne zaman, ne kadar sipariş verilmeli?\nSorumluluklar\nTalep tahmini\nSKU, müşteri ve kanal baz"
+  },
+  "linkedin:4494510944": {
+   "t": 1796070692.740159,
+   "source": "linkedin",
+   "title": "Sonar Sistemleri Algoritma Tasarım Mühendisi",
+   "company": "Aselsan",
+   "location": "Ankara, Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "ASELSAN Savunma Sistem Teknolojileri (SST) Sektör Başkanlığı bünyesinde Gölbaşı yerleşkesindeki faaliyetlerimizde bize güç katacak\nüniversitelerin Elektrik-Elektronik Mühendisliği\nbölümlerinden mezun\nSonar Sistemleri Algoritma Tasarım Mühendisi\nçalışma arkadaşları arıyoruz.\nBU POZİSYONDA EN ÖNEM VERDİĞİMİZ YETKİNLİKLER VE DENEYİMLER\nSistem mühendisliği alanında 0-10 yıl arası tecrübeye sahip,\nTercihen sualtı sistemleri hakkında bilgi sahibi,\nSinyal İşleme konusunda akademik (yüksek lisans ve/veya doktora) veya iş tecrübesi olan (yeni mezunlar için sinyal işleme, telekomünikasyon veya kontrol a"
   }
  },
  "pending": {}
