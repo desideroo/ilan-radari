@@ -16864,15 +16864,13 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796000559.8810918,
-   "fails": 2,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=network&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1795998672.7248747,
+   "last_run": 1796002292.5979714,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796002292.5979733,
    "alerted": false,
    "ctx": {
-    "cursor": 0,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 6
    }
   },
   "kariyernet": {
@@ -16890,26 +16888,26 @@
    }
   },
   "elemannet": {
-   "last_run": 1795997874.1017332,
+   "last_run": 1796002297.7362485,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795997874.1017349,
+   "last_ok": 1796002297.736251,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1795997880.9893568,
+   "last_run": 1796002302.5588999,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795997880.9893577,
+   "last_ok": 1796002302.5589015,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1795995108.7362094,
+   "last_run": 1796002305.200037,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1795995108.7362113,
+   "last_ok": 1796002305.2000384,
    "alerted": false,
    "ctx": {}
   }
