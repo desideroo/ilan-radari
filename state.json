@@ -15283,6 +15283,82 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4495692972": {
+   "t": 1796020281.8268425,
+   "title": "Uygulama Geliştirme Kıdemli Danışmanı (ABAP)",
+   "company": "Aktek",
+   "url": "https://www.linkedin.com/jobs/view/4495692972/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4486125530": {
+   "t": 1796020281.8271494,
+   "title": "Kıdemli Mali İşler Uzmanı",
+   "company": "Rönesans Endüstri Tesisleri",
+   "url": "https://www.linkedin.com/jobs/view/4486125530/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4496327005": {
+   "t": 1796020291.2460482,
+   "title": "BT Sistemleri Yönetimi Uzmanı",
+   "company": "Tein Technology",
+   "url": "https://www.linkedin.com/jobs/view/4496327005/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496324077": {
+   "t": 1796020293.8696294,
+   "title": "Çevresel Sistemler Yönetimi Uzmanı ilanı'",
+   "company": "Tein Technology",
+   "url": "https://www.linkedin.com/jobs/view/4496324077/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4485583658": {
+   "t": 1796020296.3780756,
+   "title": "System Administration and Security Specialist",
+   "company": "Aygaz A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4485583658/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4495910209": {
+   "t": 1796020298.6466808,
+   "title": "SAP İK Uygulamalar Danışmanı - PA",
+   "company": "Aktek",
+   "url": "https://www.linkedin.com/jobs/view/4495910209/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496323207": {
+   "t": 1796020301.0130587,
+   "title": "Procurement Executive",
+   "company": "Rönesans Endüstri Tesisleri",
+   "url": "https://www.linkedin.com/jobs/view/4496323207/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "elemannet:4816652": {
+   "t": 1796020349.3931234,
+   "title": "Saha Finansal Güvence Satış Danışmanı",
+   "company": "New Hire Hr İnsan Kaynakları Eğitim Ve Danışmanlık",
+   "url": "https://www.eleman.net/is-ilani/saha-finansal-guvence-satis-danismani-i4816652",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -16923,44 +16999,52 @@
   "8be02c6606d06b8d": "linkedin:4495687805",
   "82f1fa460c918d1b": "linkedin:4440145001",
   "fa428c365d9be405": "linkedin:4494504622",
-  "5fcabf9251078c33": "linkedin:4484648340"
+  "5fcabf9251078c33": "linkedin:4484648340",
+  "6eacdc6e77452f05": "linkedin:4495692972",
+  "e9d3bd9c9e0997bd": "linkedin:4486125530",
+  "14f070fdfbea2bdc": "linkedin:4496327005",
+  "89e97916c5eaa4ba": "linkedin:4496324077",
+  "bdf914e8d444d56d": "linkedin:4485583658",
+  "28e0ae317ea62230": "linkedin:4495910209",
+  "f669ae0aa8095134": "linkedin:4496323207",
+  "423dfb87869b804f": "elemannet:4816652"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796019369.5905051,
+   "last_run": 1796020281.8260927,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796019369.5905068,
+   "last_ok": 1796020281.8260944,
    "alerted": false,
    "ctx": {
-    "cursor": 18
+    "cursor": 4
    }
   },
   "kariyernet": {
-   "last_run": 1796018547.1402712,
+   "last_run": 1796020343.1118743,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796018547.1402729,
+   "last_ok": 1796020343.111876,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1796016725.9512715,
+   "last_run": 1796020349.3926206,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796016725.951273,
+   "last_ok": 1796020349.392622,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796016730.5305717,
+   "last_run": 1796020354.0545738,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796016730.5305734,
+   "last_ok": 1796020354.0545754,
    "alerted": false,
    "ctx": {}
   },
@@ -17112,7 +17196,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 4
+   "rej_remote": 8
   }
  },
  "details": {
@@ -26451,6 +26535,74 @@
    "track_from": "description",
    "llm": {},
    "description": "ABOUT Jotform\nJotform is a San Francisco-based SaaS company with more than 35 million users worldwide. We are thriving and growing, and we’ve never needed outside funding. That’s because we like keeping things agile, independent and fun. Jotform believes everyone should be able to create their own online forms. Our 10,000+ ready-made form templates, 100+ integrations and more than 380 widgets have made us one of the most popular online form builders for organizations of all sizes — from small businesses to enterprises.\nSince our inception in 2006, our mission has been to help users create, man"
+  },
+  "linkedin:4496327005": {
+   "t": 1796020291.2460864,
+   "source": "linkedin",
+   "title": "BT Sistemleri Yönetimi Uzmanı",
+   "company": "Tein Technology",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Geçerli Değil",
+   "track_from": "title",
+   "llm": {},
+   "description": "İstanbul | Hibrit\n*Haftada 3 gün ofis\nGörev ve Sorumluluklar\nActive Directory ve bağlı servislerin (KMS, DNS, GPO, DHCP, RDS, WDS, CA, BitLocker, NTP vb.) kurulum, yönetim, bakım, destek ve izleme süreçlerini yürütmek\nExchange Server, Veritas Enterprise Vault, CodeTwo, Microsoft Teams ve SMTP sistemlerinin kurulum, yönetim, bakım ve izleme süreçlerini yönetmek\nFileOrbis, File Server ve Print Server sistemlerinin kurulum, yönetim ve operasyonel süreçlerini yürütmek\nSystem Center Suite (SCCM, WSUS, IIS vb.) ve istemci yönetim sistemlerinin kurulum, yönetim, bakım ve destek süreçlerini gerçekleşt"
+  },
+  "linkedin:4485583658": {
+   "t": 1796020296.37811,
+   "source": "linkedin",
+   "title": "System Administration and Security Specialist",
+   "company": "Aygaz A.Ş.",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "General Qualifications\nGraduate of related departments from universities (Computer Engineering, Electrical-Electronics Engineering, etc.)\nAt least 5 years of experience in cloud and system infrastructure fields\nStrong operational and management experience in Microsoft Azure and Microsoft 365 environments\nExperienced in Hybrid (on-prem + cloud) architectures\nProficient in Linux (preferably Ubuntu, CentOS) and Windows Server systems\nGood level of technical English\nAdvanced analytical thinking, problem-solving, and crisis management skills\nDisciplined in documentation and process management with "
+  },
+  "linkedin:4495910209": {
+   "t": 1796020298.6467168,
+   "source": "linkedin",
+   "title": "SAP İK Uygulamalar Danışmanı - PA",
+   "company": "Aktek",
+   "location": "Greater Istanbul",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "Aktek Bilişim, Akkök Holding'in bilgi teknolojileri ihtiyaçlarını karşılamak amacıyla 2007 yılında kurulmuştur. Hizmet verdiği süre boyunca paydaşlarına, iş ortaklarına ve müşterilerine teknolojik ihtiyaçlarını kapsamlı bir şekilde karşılayan entegre çözümler sunmuş ve sektörün önde gelen teknoloji sağlayıcılarından biri haline gelmiştir.\nDeneyimli ekipleri, mükemmelliğe ve sürekli yeniliğe olan bağlılığıyla Aktek; SAP Kurumsal İş Çözümleri, Oracle EBS, İş Zekâsı – Bütçe ve Raporlama, Sistem Yönetim Hizmetleri (Siber Güvenlik, Network, Veritabanı Yönetimi ve Barındırma, BT Altyapı – Profesyone"
+  },
+  "linkedin:4496323207": {
+   "t": 1796020301.0130954,
+   "source": "linkedin",
+   "title": "Procurement Executive",
+   "company": "Rönesans Endüstri Tesisleri",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "description",
+   "llm": {},
+   "description": "Who We Are?\nFounded in 1993, Rönesans Holding operates today as a main contractor and investor across a wide geography spanning Türkiye, Europe, Central Asia, and Africa, with activities in construction, real estate, energy, industrial facilities, and healthcare.\nWith more than 40,000 employees and a global team representing over 60 nationalities, Rönesans ranks among the world’s largest contracting companies and continues to deliver innovative engineering projects on a global scale, driven by its vision of building a sustainable future.\nWhat You’ll Do?\nResponsible for managing the full procur"
   }
  },
  "pending": {}
