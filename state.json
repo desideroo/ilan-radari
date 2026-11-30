@@ -17414,9 +17414,9 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796037381.9979687,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=ERP&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
+   "last_run": 1796038309.827614,
+   "fails": 2,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Karaman%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
    "last_ok": 1796036522.305425,
    "alerted": false,
    "ctx": {
@@ -17426,38 +17426,38 @@
    }
   },
   "kariyernet": {
-   "last_run": 1796036564.3408854,
+   "last_run": 1796038354.1467686,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796036564.3408878,
+   "last_ok": 1796038354.1467705,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1796034748.9528518,
+   "last_run": 1796038359.184326,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796034748.9528534,
+   "last_ok": 1796038359.1843278,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796034753.8967216,
+   "last_run": 1796038363.756518,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796034753.8967228,
+   "last_ok": 1796038363.756519,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796031097.1158109,
+   "last_run": 1796038367.2244925,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796031097.115812,
+   "last_ok": 1796038367.2244937,
    "alerted": false,
    "ctx": {}
   }
