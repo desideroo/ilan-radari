@@ -18007,13 +18007,13 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796057220.702927,
+   "last_run": 1796058095.3323019,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796057220.7029288,
+   "last_ok": 1796058095.332303,
    "alerted": false,
    "ctx": {
-    "cursor": 14
+    "cursor": 0
    }
   },
   "kariyernet": {
