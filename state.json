@@ -15415,6 +15415,53 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494297996": {
+   "t": 1796023876.8656912,
+   "title": "Senior RFIC Validation Engineer",
+   "company": "Axiro Semiconductor",
+   "url": "https://www.linkedin.com/jobs/view/4494297996/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494508565": {
+   "t": 1796023879.4388196,
+   "title": "Software Test Analyst",
+   "company": "n11",
+   "url": "https://www.linkedin.com/jobs/view/4494508565/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494517183": {
+   "t": 1796023881.2421143,
+   "title": "IT Uzmanı",
+   "company": "ELA ROSE GROUP",
+   "url": "https://www.linkedin.com/jobs/view/4494517183/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "elemannet:4816769": {
+   "t": 1796023886.885874,
+   "title": "Restoran Kasiyeri (Tüm İller)",
+   "company": "EMİRGAN SÜTİŞ",
+   "url": "https://www.eleman.net/is-ilani/restoran-kasiyeri-tum-iller-i4816769",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "elemannet:4816757": {
+   "t": 1796023886.885943,
+   "title": "Ekmek / Pide Ustası (Tüm İller)",
+   "company": "EMİRGAN SÜTİŞ",
+   "url": "https://www.eleman.net/is-ilani/ekmek-pide-ustasi-tum-iller-i4816757",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -17069,19 +17116,22 @@
   "3e60a4e0ffa85f9e": "linkedin:4494503670",
   "87708fc79e4efc99": "linkedin:4494299840",
   "1230ede40126ec12": "linkedin:4494502646",
-  "7a9b284f2030e96a": "linkedin:4494504685"
+  "7a9b284f2030e96a": "linkedin:4494504685",
+  "87f1e8b0bf2654c4": "linkedin:4494297996",
+  "e00d73675eee6f74": "linkedin:4494508565",
+  "445725bbd82c79f6": "linkedin:4494517183",
+  "63e113bb3c8d0697": "elemannet:4816769",
+  "385cfe3f8ffc7701": "elemannet:4816757"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796022153.7776244,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=business+intelligence&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796021193.9019752,
+   "last_run": 1796023876.8653195,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796023876.8653216,
    "alerted": false,
    "ctx": {
-    "cursor": 16,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 2
    }
   },
   "kariyernet": {
@@ -17097,26 +17147,26 @@
    }
   },
   "elemannet": {
-   "last_run": 1796020349.3926206,
+   "last_run": 1796023886.8852117,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796020349.392622,
+   "last_ok": 1796023886.8852136,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796020354.0545738,
+   "last_run": 1796023894.668626,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796020354.0545754,
+   "last_ok": 1796023894.6686277,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796016733.7640173,
+   "last_run": 1796023898.190231,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796016733.7640188,
+   "last_ok": 1796023898.1902323,
    "alerted": false,
    "ctx": {}
   }
@@ -17260,7 +17310,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 10
+   "rej_remote": 12
   }
  },
  "details": {
@@ -26701,6 +26751,40 @@
    "track_from": "title",
    "llm": {},
    "description": "İlk Yatırım Teknoloji\nolarak kurumsal teknoloji çözümleri, dijital dönüşüm, otomasyon ve entegrasyon süreçlerine odaklanan yenilikçi web ve mobil projeler geliştiriyoruz. Büyüyen yazılım ekibimize değer katacak, modern teknolojilerle ölçeklenebilir sistemler kurma konusunda tutkulu bir\nYazılım Geliştirici (Full Stack Developer)\narıyoruz.\nSorumluluklar\nKurumsal web, mobil ve B2B otomasyon uygulamalarının uçtan uca geliştirilmesi ve bakımının yapılması\nÖlçeklenebilir, test edilebilir ve sürdürülebilir yazılım mimarilerinin tasarlanması\nMevcut projelerde performans iyileştirmelerinin yapılması ve"
+  },
+  "linkedin:4494508565": {
+   "t": 1796023879.4388566,
+   "source": "linkedin",
+   "title": "Software Test Analyst",
+   "company": "n11",
+   "location": "Sarıyer",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "Get ready to take your place on n11, an open market platform has made valuable contributions to the e-commerce sector since its establishment by bringing more than 330 thousand registered business partners to customers.\nWe are looking for \"Software Test Analyst\" to join our team in n11.\nWhat you'll do\nApply and report test strategies, plans and processes\nDefine and maintain test automation framework and make sure that the selection of appropriate test automation tools are applied\nRevise to ensure that it is fit for purpose after filling of the admission criteria\nCreate and maintain functional "
+  },
+  "linkedin:4494517183": {
+   "t": 1796023881.24215,
+   "source": "linkedin",
+   "title": "IT Uzmanı",
+   "company": "ELA ROSE GROUP",
+   "location": "Sarıyer",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "description",
+   "llm": {},
+   "description": "Job Overview\nWe are seeking a motivated and detail-oriented IT Specialist to join our team. The ideal candidate will be responsible for maintaining IT infrastructure, providing technical support, troubleshooting hardware and software issues, and ensuring the smooth operation of company systems and networks.\nKey Responsibilities\nProvide first and second-level technical support to end users.\nInstall, configure, and maintain hardware, software, and network systems.\nMonitor system performance and troubleshoot technical issues.\nManage user accounts, permissions, and access controls.\nSupport cyberse"
   }
  },
  "pending": {}
