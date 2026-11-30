@@ -16876,15 +16876,17 @@
    }
   },
   "kariyernet": {
-   "last_run": 1795999621.2992053,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1796001379.6815345,
+   "fails": 1,
+   "last_error": "https://www.kariyer.net/is-ilanlari/karaman -> HTTP 403",
    "last_ok": 1795999621.299208,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0
+    "cur_konya": 8,
+    "cur_remote": 4,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "elemannet": {
