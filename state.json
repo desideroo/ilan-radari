@@ -15906,6 +15906,34 @@
    "score": null,
    "msg": null,
    "why": "alan dışı meslek"
+  },
+  "linkedin:4494534574": {
+   "t": 1796042788.4279861,
+   "title": "Kıdemli Yazılım Mühendisi",
+   "company": "STM",
+   "url": "https://www.linkedin.com/jobs/view/4494534574/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4496343458": {
+   "t": 1796042790.4272187,
+   "title": "Yazılım Uzmanı",
+   "company": "İstanbul Büyükşehir Belediyesi",
+   "url": "https://www.linkedin.com/jobs/view/4496343458/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496344418": {
+   "t": 1796042826.7097862,
+   "title": "Veri Analitiği Uzmanı Arıyoruz",
+   "company": "Tein Technology",
+   "url": "https://www.linkedin.com/jobs/view/4496344418/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -17612,17 +17640,20 @@
   "af6384381dd88263": "linkedin:4494525881",
   "ab29f951d7eb5091": "linkedin:4494512862",
   "979a636bd6dd9df6": "linkedin:4454671176",
-  "ddfcaa5816b0cf84": "kariyernet:4606839"
+  "ddfcaa5816b0cf84": "kariyernet:4606839",
+  "e15ae652d4c1318a": "linkedin:4494534574",
+  "7d52fe7c2e72b1e3": "linkedin:4496343458",
+  "6b212ff2774589a0": "linkedin:4496344418"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796041921.5417488,
+   "last_run": 1796042788.427637,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796041921.5417502,
+   "last_ok": 1796042788.4276383,
    "alerted": false,
    "ctx": {
-    "cursor": 4
+    "cursor": 10
    }
   },
   "kariyernet": {
@@ -17801,7 +17832,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 24
+   "rej_remote": 25
   }
  },
  "details": {
@@ -27663,6 +27694,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Aday Kriterleri: Tecrübe: En az 2 yıl tecrübeli; Eğitim Seviyesi: Ön Lisans(Mezun), Üniversite(Mezun), Yüksek Lisans(Öğrenci), Yüksek Lisans(Mezun), Doktora(Öğrenci), Doktora(Mezun); Askerlik Durumu: Yapıldı, Muaf; Ehliyet: B sınıfı\n\nSENİNLE BÜYÜYORUZ!\nTimac Agro, 1959 yılında Fransa’nın Saint Malo kentinde kurulmuş Fransız Groupe Roullier’in Bitki ve Hayvan Besleme alanında faaliyet gösteren bir iştirakidir.\n38 ülkede faaliyet gösteren Timac Agro, gücünü 60 yılı aşkın süredir sahip olduğu benzersiz deneyiminden ve Fransa’da bulunan, birden fazla teknoloji patentine sahip inovasyon merkezinden"
+  },
+  "linkedin:4496343458": {
+   "t": 1796042790.4272544,
+   "source": "linkedin",
+   "title": "Yazılım Uzmanı",
+   "company": "İstanbul Büyükşehir Belediyesi",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "Yazılım geliştirme süreçlerinde görevlendirilmek üzere; kurumsal uygulamaların geliştirilmesi, mevcut yazılımların iyileştirilmesi ve yeni yazılım çözümlerinin hayata geçirilmesinde görev alacak\n\"Yazılım Geliştirme Uzmanı\"\narayışımız bulunmaktadır.\nAranan Nitelikler\nÜniversitelerin Bilgisayar Mühendisliği, Yazılım Mühendisliği veya ilgili bölümlerinden mezun,\nYazılım geliştirme alanında en az 3 yıl profesyonel deneyim sahibi,\nC# ve .NET / .NET Core teknolojilerinde deneyimli,\nASP.NET MVC, ASP.NET Core ve Web API ile uygulama geliştirme konusunda yetkin,\nRESTful API ve farklı sistemlerle servis"
   }
  },
  "pending": {}
