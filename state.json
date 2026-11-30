@@ -16864,27 +16864,27 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1795998672.7248733,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1795999579.9298677,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data+analyst&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
    "last_ok": 1795998672.7248747,
    "alerted": false,
    "ctx": {
-    "cursor": 8
+    "cursor": 14,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
-   "last_run": 1795997867.4633386,
-   "fails": 1,
-   "last_error": "https://www.kariyer.net/is-ilanlari/karaman -> HTTP 403",
-   "last_ok": 1795996023.5199606,
+   "last_run": 1795999621.2992053,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1795999621.299208,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8,
-    "first_run": false,
-    "all_keywords": false
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
