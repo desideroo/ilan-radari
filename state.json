@@ -15535,6 +15535,15 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "kariyernet:4606531": {
+   "t": 1796028422.6498148,
+   "title": "Felemenkçe (Hollandaca) Bilen Müşteri Temsilcisi",
+   "company": "ETB İletişim Hizmetleri A.Ş.",
+   "url": "https://www.kariyer.net/is-ilani/etb-iletisim-hizmetleri-a-s-felemenkce-hollandaca-bilen-musteri-temsilcisi-4606531",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -17202,29 +17211,30 @@
   "057809d66c612b18": "linkedin:4485435775",
   "51b4fb69ef2f73f1": "linkedin:4496325097",
   "31450736d9ebadcd": "linkedin:4494509527",
-  "fa35dad37cf0a11b": "linkedin:4494500881"
+  "fa35dad37cf0a11b": "linkedin:4494500881",
+  "01c43c560070526b": "kariyernet:4606531"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796027472.5577517,
+   "last_run": 1796028380.2645779,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796027472.5577528,
+   "last_ok": 1796028380.2645793,
    "alerted": false,
    "ctx": {
-    "cursor": 6
+    "cursor": 12
    }
   },
   "kariyernet": {
-   "last_run": 1796026630.108862,
+   "last_run": 1796028422.6485274,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796026630.1088636,
+   "last_ok": 1796028422.648529,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
