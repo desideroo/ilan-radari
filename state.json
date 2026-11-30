@@ -15792,6 +15792,120 @@
    "score": null,
    "msg": null,
    "why": "alan dışı meslek"
+  },
+  "linkedin:4496330764": {
+   "t": 1796041921.5420573,
+   "title": "Principal Communication Systems Design Engineer",
+   "company": "CTech",
+   "url": "https://www.linkedin.com/jobs/view/4496330764/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4474773045": {
+   "t": 1796041921.5424616,
+   "title": "Senior Linux Platform Engineer (RHEL / OpenShift)",
+   "company": "adesso Turkey",
+   "url": "https://www.linkedin.com/jobs/view/4474773045/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495940331": {
+   "t": 1796041921.5425832,
+   "title": "System Support Senior Specialist",
+   "company": "Saint-Gobain Weber Türkiye",
+   "url": "https://www.linkedin.com/jobs/view/4495940331/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4398464063": {
+   "t": 1796041921.5426872,
+   "title": "IT Manager",
+   "company": "Dream Games",
+   "url": "https://www.linkedin.com/jobs/view/4398464063/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4423698294": {
+   "t": 1796041921.5433629,
+   "title": "Muhasebe ve Finansal Süreçler Yöneticisi",
+   "company": "Sis Dental İmplant Teknolojileri",
+   "url": "https://www.linkedin.com/jobs/view/4423698294/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4496347296": {
+   "t": 1796041943.209875,
+   "title": "Sistem Uzmanı",
+   "company": "İstanbul Büyükşehir Belediyesi",
+   "url": "https://www.linkedin.com/jobs/view/4496347296/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494518978": {
+   "t": 1796041952.1934922,
+   "title": "Ücret Yönetimi ve İK Analitiği Uzmanı - REF: 26Q8923",
+   "company": "ebebek",
+   "url": "https://www.linkedin.com/jobs/view/4494518978/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "linkedin:4494526234": {
+   "t": 1796041954.7652545,
+   "title": "Maliyet Muhasebesi Sorumlusu",
+   "company": "MAKEL TEKNOLOJİ A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4494526234/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "linkedin:4494525881": {
+   "t": 1796041956.6206417,
+   "title": "İdefix - Finans Uzmanı",
+   "company": "idefix",
+   "url": "https://www.linkedin.com/jobs/view/4494525881/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "linkedin:4494512862": {
+   "t": 1796041966.245063,
+   "title": "Muhasebe Uzmanı",
+   "company": "DS V-LINE",
+   "url": "https://www.linkedin.com/jobs/view/4494512862/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "linkedin:4454671176": {
+   "t": 1796041975.5816798,
+   "title": "Müşteri Hizmetleri Temsilcisi",
+   "company": "ProOkul",
+   "url": "https://www.linkedin.com/jobs/view/4454671176/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "kariyernet:4606839": {
+   "t": 1796042021.791163,
+   "title": "Teknik Satış Sorumlusu (Atc) - Genel Başvuru",
+   "company": "TIMAC AGRO Avrasya Ziraat Sanayi ve Ticaret A.Ş.",
+   "url": "https://www.kariyer.net/is-ilani/timac-agro-avrasya-ziraat-sanayi-ve-ticaret-a-s-teknik-satis-sorumlusu-atc-genel-basvuru-4606839",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
   }
  },
  "dedupe": {
@@ -17486,46 +17600,56 @@
   "2435f882b18b1689": "linkedin:4494514911",
   "cdc77750e92d864f": "linkedin:4496347163",
   "b07602790408df0a": "linkedin:4496330800",
-  "eab28a3ad6097516": "kariyernet:4606626"
+  "eab28a3ad6097516": "kariyernet:4606626",
+  "c002074da7abafbe": "linkedin:4496330764",
+  "9db496c3cf33f477": "linkedin:4474773045",
+  "dedfa32ae422f1a2": "linkedin:4495940331",
+  "3f778ded4406c1c1": "linkedin:4398464063",
+  "a6c89063616ea9a9": "linkedin:4423698294",
+  "ecd25c7b7bc6d878": "linkedin:4496347296",
+  "57d69c9fca18a3bb": "linkedin:4494518978",
+  "130e5a968beb2196": "linkedin:4494526234",
+  "af6384381dd88263": "linkedin:4494525881",
+  "ab29f951d7eb5091": "linkedin:4494512862",
+  "979a636bd6dd9df6": "linkedin:4454671176",
+  "ddfcaa5816b0cf84": "kariyernet:4606839"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796040139.8606663,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=QA&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796039186.0220454,
+   "last_run": 1796041921.5417488,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796041921.5417502,
    "alerted": false,
    "ctx": {
-    "cursor": 18,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 4
    }
   },
   "kariyernet": {
-   "last_run": 1796040181.4125268,
+   "last_run": 1796042017.8770564,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796040181.412529,
+   "last_ok": 1796042017.877058,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0
+    "cur_konya": 8,
+    "cur_remote": 4
    }
   },
   "elemannet": {
-   "last_run": 1796038359.184326,
+   "last_run": 1796042027.959347,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796038359.1843278,
+   "last_ok": 1796042027.9593484,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796038363.756518,
+   "last_run": 1796042033.2789989,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796038363.756519,
+   "last_ok": 1796042033.279,
    "alerted": false,
    "ctx": {}
   },
@@ -17677,7 +17801,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 23
+   "rej_remote": 24
   }
  },
  "details": {
@@ -27437,6 +27561,108 @@
    "track_from": "title",
    "llm": {},
    "description": "Aday Kriterleri: Tecrübe: 4 - 25 yıl arası; Eğitim Seviyesi: Üniversite(Mezun), Yüksek Lisans(Öğrenci), Yüksek Lisans(Mezun)\n\nGEÇGEL METAL DÖKÜM MAK.OTOM.SAN.TİC.LTD.ŞTİ., endüstriyel üretim sektöründe 45 yılı aşkın tecrübesiyle ağır vasıta otomotiv grubuna yönelik fren cırcırı, fren kaliperi, kaliper tamir takımları, dövme cıvata ve dorse ayağı gibi ekipmanlar üreten; 50’den fazla ülkeye ihracat yapan ve çalışanlarının kültürel bağlılığını ön planda tutan aile odaklı bir çalışma ortamı sunan bir şirkettir.\nŞirketimizin büyüyen organizasyonunda, üretim ve bakım süreçlerimizi destekleyecek, tek"
+  },
+  "linkedin:4496347296": {
+   "t": 1796041943.2099147,
+   "source": "linkedin",
+   "title": "Sistem Uzmanı",
+   "company": "İstanbul Büyükşehir Belediyesi",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "Aranan Nitelikler\nÜniversitelerin Bilgisayar, Elektrik-Elektronik, Yazılım Mühendisliği veya ilgili bölümlerinden mezun,\nSistem yönetimi ve sunucu altyapıları alanında en az 4 yıl deneyimli,\nWindows Server ve Linux işletim sistemlerinin yönetimi konusunda deneyimli,\nActive Directory, DNS, DHCP ve Group Policy konularına hâkim,\nVMware ve/veya Hyper-V sanallaştırma teknolojileri konusunda bilgi ve deneyim sahibi,\nSunucu izleme, performans yönetimi, yedekleme ve felaket kurtarma süreçlerine hâkim,\nTCP/IP, LAN, WAN, VLAN ve VPN ağ teknolojileri hakkında bilgi sahibi,\nSistem güvenliği, erişim yönet"
+  },
+  "linkedin:4494518978": {
+   "t": 1796041952.193534,
+   "source": "linkedin",
+   "title": "Ücret Yönetimi ve İK Analitiği Uzmanı - REF: 26Q8923",
+   "company": "ebebek",
+   "location": "Bostancı",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "Hakkımızda:\nebebek, annenin ve bebeğin, doğum öncesinden başlayıp 4 yaşa kadar uzanan süreçteki tüm ihtiyaçlarını; kaliteli ürünler, güler yüzlü kadro, yüksek hizmet standartları, hesaplı fiyatlar, uzman bilgisi ve satış sonrası desteğiyle günün 24 saati karşılayan bir internet sitesi ve mağazalar zinciridir.\nebebek’te Nelere Değer Veriyoruz?\nİnsan Odaklılık & Empati:\nBebeveynlerin ve bebeklerin mutluluğunu en ön planda tutarak, onların ihtiyaçlarını anlamaya ve en iyi deneyimi sunmaya odaklanıyoruz. Çalışanlarımızın gelişimine destek vererek potansiyellerini en üst seviyeye çıkarmayı hedefliy"
+  },
+  "linkedin:4494526234": {
+   "t": 1796041954.765293,
+   "source": "linkedin",
+   "title": "Maliyet Muhasebesi Sorumlusu",
+   "company": "MAKEL TEKNOLOJİ A.Ş.",
+   "location": "Pendik",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Geçerli Değil",
+   "track_from": "title",
+   "llm": {},
+   "description": "MDH Makel Teknoloji, savunma sanayine yönelik güvenilir çözümler sunan, dünya çapında yaygın ve gelişmiş araştırma-geliştirme altyapısı ile üretim kabiliyetine sahip bir iş ortağı olarak 29 yılı aşkın süredir faaliyet göstermektedir.\nSavunma sanayine yönelik çözüm ve projelerin tasarımı ile üretimini gerçekleştiren Makel Teknoloji, yenilikçi bakış açısı, titiz ve hızlı üretim yetkinliği, etkin kalite kontrol sistemi ve müşteri odaklı hizmet anlayışı ile yurt içinde ve yurt dışında faaliyetlerini sürdürmektedir. Şirketimiz, 3 kıtaya yayılan satış ve üretim tesisleriyle daha güçlü bir hizmet ağı"
+  },
+  "linkedin:4494525881": {
+   "t": 1796041956.620694,
+   "source": "linkedin",
+   "title": "İdefix - Finans Uzmanı",
+   "company": "idefix",
+   "location": "İstanbul",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "Aranan nitelikler\nÜniversitelerin ilgili bölümlerinden mezun olan,\nFinans veya muhasebe alanında en az 2 yıl deneyimli; pazaryeri ya da e-ticaret finans süreçlerini uçtan uca yönetmiş olan,\nSAP programını etkin kullanabilen; SAP FI modülüne hakim olan,\nSatıcı hakkedişi, komisyon, ödeme, iade ve mutabakat süreçlerine hâkim olan,\nİleri seviyede Excel bilgisine sahip; finansal verileri analiz edip raporlayabilen,\nDetaylara dikkat eden, analitik ve çözüm odaklı olan,\nİş takibi güçlü, farklı ekiplerle koordineli çalışabilen.\nGörev ve sorumluluklar\nPazaryeri finans süreçlerini siparişten satıcı ödem"
+  },
+  "linkedin:4494512862": {
+   "t": 1796041966.2450964,
+   "source": "linkedin",
+   "title": "Muhasebe Uzmanı",
+   "company": "DS V-LINE",
+   "location": "Beykoz",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "MUHASEBE UZMANI\nDS V-LINE Cosmetique, büyüyen operasyon yapımız kapsamında İstanbul ekibimize katılacak, düzenli ve takip yönü güçlü bir Muhasebe Uzmanı arıyoruz.\nGörev ve Sorumluluklar\n* Günlük ön muhasebe işlemlerinin yürütülmesi\n* Alış ve satış faturalarının kontrolü, sisteme işlenmesi ve takibi\n* Cari hesapların düzenli olarak kontrol edilmesi\n* Müşteri ve tedarikçi ödeme/tahsilat takibinin yapılması\n* Banka, kasa ve kredi kartı hareketlerinin kontrolü\n* E-Fatura, E-Arşiv ve ilgili muhasebe süreçlerinin takip edilmesi\n* Stok, fatura ve cari hesap mutabakatlarının gerçekleştirilmesi\n* Aylık"
+  },
+  "kariyernet:4606839": {
+   "t": 1796042021.7912269,
+   "source": "kariyernet",
+   "title": "Teknik Satış Sorumlusu (Atc) - Genel Başvuru",
+   "company": "TIMAC AGRO Avrasya Ziraat Sanayi ve Ticaret A.Ş.",
+   "location": "Konya +4 il daha",
+   "work_mode": "İş Yerinde",
+   "posted": "1 saat",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "",
+   "track_from": "title",
+   "llm": {},
+   "description": "Aday Kriterleri: Tecrübe: En az 2 yıl tecrübeli; Eğitim Seviyesi: Ön Lisans(Mezun), Üniversite(Mezun), Yüksek Lisans(Öğrenci), Yüksek Lisans(Mezun), Doktora(Öğrenci), Doktora(Mezun); Askerlik Durumu: Yapıldı, Muaf; Ehliyet: B sınıfı\n\nSENİNLE BÜYÜYORUZ!\nTimac Agro, 1959 yılında Fransa’nın Saint Malo kentinde kurulmuş Fransız Groupe Roullier’in Bitki ve Hayvan Besleme alanında faaliyet gösteren bir iştirakidir.\n38 ülkede faaliyet gösteren Timac Agro, gücünü 60 yılı aşkın süredir sahip olduğu benzersiz deneyiminden ve Fransa’da bulunan, birden fazla teknoloji patentine sahip inovasyon merkezinden"
   }
  },
  "pending": {}
