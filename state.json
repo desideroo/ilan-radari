@@ -16333,6 +16333,15 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494555968": {
+   "t": 1796069791.537479,
+   "title": "Sr. Data Analyst (Domain Experience in Customs, Logistics & Supply Chain)",
+   "company": "Customs Tech",
+   "url": "https://www.linkedin.com/jobs/view/4494555968/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -18084,19 +18093,18 @@
   "e11e567a0ecb0c3e": "linkedin:4496350798",
   "5d6d1211e9d3abfd": "linkedin:4494533242",
   "0bbc0f7d4fa630e6": "linkedin:4494547924",
-  "01bc7da8bc123eb0": "linkedin:4494550994"
+  "01bc7da8bc123eb0": "linkedin:4494550994",
+  "dcdfbf8c1a68a300": "linkedin:4494555968"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796068917.7690322,
-   "fails": 2,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=yaz%C4%B1l%C4%B1m+geli%C5%9Ftirici&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796066164.141568,
+   "last_run": 1796069791.5367038,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796069791.536705,
    "alerted": false,
    "ctx": {
-    "cursor": 6,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 12
    }
   },
   "kariyernet": {
