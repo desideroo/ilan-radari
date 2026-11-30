@@ -16260,6 +16260,24 @@
    "status": "dropped",
    "score": 10,
    "msg": null
+  },
+  "linkedin:4494543938": {
+   "t": 1796058977.559389,
+   "title": "Senior Adoption Strategy Manager - AI Expertise",
+   "company": "SAP",
+   "url": "https://www.linkedin.com/jobs/view/4494543938/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494549711": {
+   "t": 1796058977.5594554,
+   "title": "Expert Adoption Strategy Manager - AI Expertise",
+   "company": "SAP",
+   "url": "https://www.linkedin.com/jobs/view/4494549711/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -18003,17 +18021,19 @@
   "9697c2db749b7bca": "kariyernet:4607077",
   "51bd5a811caeffac": "linkedin:4495977871",
   "88b451e1a68fceb0": "kariyernet:4607106",
-  "165ea9f4674c0374": "linkedin:4488851762"
+  "165ea9f4674c0374": "linkedin:4488851762",
+  "f6b1f43efb50deeb": "linkedin:4494543938",
+  "7659615f0dfe7a14": "linkedin:4494549711"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796058095.3323019,
+   "last_run": 1796058977.5591376,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796058095.332303,
+   "last_ok": 1796058977.5591388,
    "alerted": false,
    "ctx": {
-    "cursor": 0
+    "cursor": 6
    }
   },
   "kariyernet": {
