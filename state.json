@@ -16885,11 +16885,11 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796009531.837732,
-   "fails": 2,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=machine+learning&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
+   "last_run": 1796011293.8811798,
+   "fails": 3,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Konya%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
    "last_ok": 1796006778.6300535,
-   "alerted": false,
+   "alerted": true,
    "ctx": {
     "cursor": 16,
     "first_run": false,
@@ -16897,15 +16897,15 @@
    }
   },
   "kariyernet": {
-   "last_run": 1796009572.6329937,
+   "last_run": 1796011335.1344268,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796009572.6329956,
+   "last_ok": 1796011335.1344287,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
