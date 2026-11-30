@@ -16389,6 +16389,24 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4496527194": {
+   "t": 1796076978.5450726,
+   "title": "React Intern (Marketing, SEO, Content Creation)",
+   "company": "kedy.ai",
+   "url": "https://www.linkedin.com/jobs/view/4496527194/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494545119": {
+   "t": 1796076988.6258068,
+   "title": "Identity and Access Management (IAM) Security Engineer",
+   "company": "INTERTECH",
+   "url": "https://www.linkedin.com/jobs/view/4494545119/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -18146,17 +18164,19 @@
   "c866ef7d578af7e0": "linkedin:4494510944",
   "5061828160811e92": "kariyernet:4605339",
   "d6353a2f75fe8414": "linkedin:4494576153",
-  "dfdfc18a2b8085d7": "kariyernet:4606033"
+  "dfdfc18a2b8085d7": "kariyernet:4606033",
+  "e7027813296228e5": "linkedin:4496527194",
+  "b54b1fc89ecf7688": "linkedin:4494545119"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796076102.0541856,
+   "last_run": 1796076978.5447886,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796076102.0541878,
+   "last_ok": 1796076978.54479,
    "alerted": false,
    "ctx": {
-    "cursor": 14
+    "cursor": 0
    }
   },
   "kariyernet": {
