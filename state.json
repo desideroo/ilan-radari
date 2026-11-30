@@ -16314,6 +16314,25 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4494547924": {
+   "t": 1796066164.1425595,
+   "title": "Tüzel Analitik Yöneticisi",
+   "company": "Hadi Katılım Bankası",
+   "url": "https://www.linkedin.com/jobs/view/4494547924/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494550994": {
+   "t": 1796066166.6410673,
+   "title": "Data Scientist",
+   "company": "Harmony AI",
+   "url": "https://www.linkedin.com/jobs/view/4494550994/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -18063,17 +18082,19 @@
   "2eb9d0b694c47ac2": "youthall:LCWaikiki-75",
   "2b83b1c9458d3051": "linkedin:4328217280",
   "e11e567a0ecb0c3e": "linkedin:4496350798",
-  "5d6d1211e9d3abfd": "linkedin:4494533242"
+  "5d6d1211e9d3abfd": "linkedin:4494533242",
+  "0bbc0f7d4fa630e6": "linkedin:4494547924",
+  "01bc7da8bc123eb0": "linkedin:4494550994"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796065308.8223913,
+   "last_run": 1796066164.1415663,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796065308.822393,
+   "last_ok": 1796066164.141568,
    "alerted": false,
    "ctx": {
-    "cursor": 8
+    "cursor": 14
    }
   },
   "kariyernet": {
@@ -18252,7 +18273,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 39,
+   "rej_remote": 40,
    "rej_exp": 1
   }
  },
@@ -28500,6 +28521,23 @@
     "work_mode": "remote"
    },
    "description": "As a pioneer remote-first tech company with a product that inspires people globally, we attract a huge number of applicants to our organisation. We have created a hiring process that is totally unique empowering our business based Hiring Leadership team to lead talent selection. Our Talent Science team ensures that our processes are effective and that the business is able to make the best decisions to select exceptional talent. This is an exceptional opportunity to join a team that is changing the way an organisation hires.\nOur Talent Science team has a mission to ensure that we follow objective, scientifically rigorous and efficient processes to select the very best new colleagues regardless of location, culture or background. We work closely with our key stakeholders to ensure that decisions are being made in the right way and that our hiring model supports the selection of world class talent, regardless of location, culture or background.\nAs a Talent Scientist, you will work closely with these Hiring Leads to drive initiatives, automation and best practice whilst offering an expert viewpoint on talent assessments. This is not a recruiter position; it's about the science of talent and performance, raising awareness and insights across the business so that they are able to select the best talent available from our global talent pool.\nWe have a number of mid-senior level openings in our team seeking the following:\nPassion and drive to embed scientific approaches that deliver impact on how an organisation selects talent.\nStrong behavioural interviewing techniques (competency based and psychometric assessments).\nExcellent analytical problem solving ability to identify trends and patterns using SQL, statistical analysis or Python, BI tooling, etc.\nAn exceptional academic background including a Bachelors or Masters degree in a Psychology based subject.\nA high level of personal organisation to work remotely and be effective.\nLocation: This is a remote position based in the EMEA region\nWhat your day will look like\nAs a Talent Scientist You Will\nDrive talent analytics to provide our business with real-time insight, partnering with the business to help them move through their hiring processes efficiently.\nConduct in-depth behavioural talent interviews providing considerable insights into motivations and behaviours.\nBuild key relationships with global stakeholders to ensure we deliver against our hiring agenda, closely monitoring hiring activities, driving results "
+  },
+  "linkedin:4494550994": {
+   "t": 1796066166.6411057,
+   "source": "linkedin",
+   "title": "Data Scientist",
+   "company": "Harmony AI",
+   "location": "Greater Istanbul",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "Hakkımızda\nHarmony AI, FMCG ve perakende sektörü için yapay zekâ tabanlı ticari planlama ürünleri geliştiren genç bir teknoloji şirketi. Arkamızda SalesArt'ın sahada geçirdiği 20 yıl ve bu sürede biriken veri bilgisi var. Ürünlerimiz Türkiye'nin önde gelen üretici ve distribütörlerinde canlı olarak çalışıyor. Birçok firmayla PoC çalışmalarımız da sürüyor.\nAmacımız şu sorulara veriyle cevap vermek: Ne kadar satılacak? Hangi fiyattan satılmalı? İndirim ne zaman yapılmalı? Hangi müşteride hangi ürün eksik? Ne zaman, ne kadar sipariş verilmeli?\nSorumluluklar\nTalep tahmini\nSKU, müşteri ve kanal baz"
   }
  },
  "pending": {}
