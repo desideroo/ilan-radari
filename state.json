@@ -15705,6 +15705,24 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4494516633": {
+   "t": 1796036522.305581,
+   "title": "Video Prodüksiyon Uzmanı",
+   "company": "2Kat Medya Reklam Limited Şirketi",
+   "url": "https://www.linkedin.com/jobs/view/4494516633/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "kariyernet:4606662": {
+   "t": 1796036577.54416,
+   "title": "Jeoloji Mühendisi",
+   "company": "ALİ ERCAN",
+   "url": "https://www.kariyer.net/is-ilani/ali-ercan-jeoloji-muhendisi-4606662",
+   "status": "dropped",
+   "score": 0,
+   "msg": null
   }
  },
  "dedupe": {
@@ -17390,31 +17408,31 @@
   "36298db89ecec576": "linkedin:4494510647",
   "4d395fbf4e4c4822": "elemannet:4816928",
   "05bafad9d16a004f": "linkedin:4493876982",
-  "0a8aeb76149573c3": "linkedin:4495907766"
+  "0a8aeb76149573c3": "linkedin:4495907766",
+  "2c8911deff802b8b": "linkedin:4494516633",
+  "c288c76230239982": "kariyernet:4606662"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796035561.7519088,
+   "last_run": 1796036522.3054233,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796035561.7519104,
+   "last_ok": 1796036522.305425,
    "alerted": false,
    "ctx": {
-    "cursor": 14
+    "cursor": 0
    }
   },
   "kariyernet": {
-   "last_run": 1796033880.5398061,
-   "fails": 1,
-   "last_error": "https://www.kariyer.net/is-ilanlari/karaman -> HTTP 403",
-   "last_ok": 1796032015.0360029,
+   "last_run": 1796036564.3408854,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796036564.3408878,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0,
-    "first_run": false,
-    "all_keywords": false
+    "cur_konya": 8,
+    "cur_remote": 4
    }
   },
   "elemannet": {
@@ -17576,8 +17594,8 @@
   },
   "2026-11-30": {
    "sent": 0,
-   "dropped": 0,
-   "candidates": 0,
+   "dropped": 1,
+   "candidates": 1,
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
@@ -27209,6 +27227,36 @@
    "track_from": "title",
    "llm": {},
    "description": "Muhasebe Uzmanı\nAha Teknoloji olarak endüstriyel tesislere yönelik güç kalitesi çözümleri üretiyoruz. Aktif harmonik filtre, Varmatik SVG ve yeni nesil kompanzasyon sistemlerimizle işletmelerin enerjiyi daha verimli ve güvenli kullanmasına katkı sağlıyoruz. Büyüyen ekibimizde muhasebe süreçlerini uçtan uca sahiplenecek bir Muhasebe Uzmanı arıyoruz.\nNeler yapacaksınız?\n• Günlük muhasebe kayıtlarını eksiksiz ve zamanında tutmak\n• Alış ve satış faturalarını, e-fatura, e-arşiv ve e-irsaliye süreçlerini takip etmek\n• Banka, kasa ve cari hesap mutabakatlarını yapmak\n• KDV, muhtasar ve diğer beyannam"
+  },
+  "kariyernet:4606662": {
+   "t": 1796036577.5442135,
+   "source": "kariyernet",
+   "title": "Jeoloji Mühendisi",
+   "company": "ALİ ERCAN",
+   "location": "Konya",
+   "work_mode": "İş Yerinde",
+   "posted": "1 saat",
+   "tracks": [
+    "data"
+   ],
+   "rule_score": 35,
+   "reject": "",
+   "warnings": [
+    "Deneyim: ilanda 1 yıl isteniyor"
+   ],
+   "seniority": "",
+   "track_from": "description",
+   "llm": {
+    "score": 0,
+    "cv": "06_Genel",
+    "summary": "Konya'da saha ve ofis projelerinde jeolojik haritalama, zemin tanımlama ve sondaj operasyonlarını yürütecek mühendis aranmaktadır. Netcad, AutoCAD ve GIS gibi yer bilimleri yazılımları ile teknik raporlama bilgisi istenmektedir.",
+    "why": "İlan Bilişim Sistemleri Mühendisliği ile tamamen ilgisiz olup Jeoloji Mühendisliği mezuniyeti gerektirmektedir.",
+    "gaps": "Jeoloji Mühendisliği mezuniyeti, jeolojik etüt/haritalama/sondaj deneyimi, Netcad/AutoCAD/GIS bilgisi, en az 1 yıl ilgili tecrübe",
+    "military_required": false,
+    "min_years": 1,
+    "work_mode": "onsite"
+   },
+   "description": "Aday Kriterleri: Tecrübe: 1 - 5 yıl arası; Eğitim Seviyesi: Üniversite(Mezun); Ehliyet: B sınıfı\n\nŞirketimizin farklı projelerinde görevlendirilmek üzere, sahada ve ofiste aktif rol alacak\nJeoloji Mühendisi\narıyoruz.\nAşağıdaki genel niteliklere sahip adayların başvurularını bekliyoruz:\nÜniversitelerin Jeoloji Mühendisliği veya yer bilimleri ile ilişkili bölümlerinden mezun,\nJeolojik haritalama, kayaç ve zemin tanımlama, temel jeoteknik yorumlama konularında bilgi sahibi,\nSaha çalışmaları, sondaj operasyonları, jeolojik etüt ve raporlama süreçlerinde görev almış veya bu alanlarda gelişime açık,\nJeolojik veri toplama, değerlendirme, teknik rapor hazırlama ve dokümantasyon süreçlerinde dikkatli ve disiplinli,\nNetcad, AutoCAD ve tercihen GIS (ArcGIS vb.) yazılımlarından en az birini kullanabilen,\nMS Office programlarını etkin kullanabilen,\nVeri analizi ve yorumlama konusunda güçlü, analitik düşünme becerisine sahip,\nTakım çalışmasına yatkın, iletişim becerileri güçlü, çözüm odaklı ve sorumluluk sahibi,\nSaha koşullarına, gerektiğinde vardiyalı veya rotasyonlu çalışma düzenine uyum sağlayabilecek, seyahat engeli bulunmayan,\nAktif araç kullanabilen (tercihen B sınıfı sürücü belgesine sahip),\nGörev ve sorumluluklar:\nProje sahalarında jeolojik etüt, jeolojik haritalama, kayaç ve zemin tanımlama çalışmalarını yürütmek,\nGerektiğinde sondaj planlaması yapmak; karot/kırıntı loglama, numune alma ve veri giriş süreçlerine katılmak,\nAraziden elde edilen jeolojik, jeoteknik ve jeofiziksel verileri toplamak, düzenlemek ve değerlendirmek,\nJeolojik kesit, plan ve modellerin hazırlanmasına katkı sağlamak; ilgili yazılımlarda verileri işlemek,\nİlgili standart ve yönetmeliklere uygun şekilde teknik raporlar, etüt ve değerlendirme dokümanlarını hazırlamak,\nProje süreçlerindeki ilerlemeyi takip ederek periyodik faaliyet ve ilerleme raporları hazırlamak veya bu raporlara veri sağlamak,\nAdayların, jeoloji alanındaki güncel yöntem ve teknolojileri takip eden, mesleki gelişime önem veren bir çalışma yaklaşımına sahip olmaları beklenmektedir."
   }
  },
  "pending": {}
