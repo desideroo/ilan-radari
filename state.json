@@ -16361,6 +16361,15 @@
    "score": null,
    "msg": null,
    "why": "alan dışı meslek"
+  },
+  "kariyernet:4605339": {
+   "t": 1796074326.9917989,
+   "title": "Diyetisyen",
+   "company": "PLAZA ECZANESİ",
+   "url": "https://www.kariyer.net/is-ilani/plaza-eczanesi-diyetisyen-4605339",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -18115,29 +18124,30 @@
   "01bc7da8bc123eb0": "linkedin:4494550994",
   "dcdfbf8c1a68a300": "linkedin:4494555968",
   "d3a9cce344a29524": "linkedin:4482851717",
-  "c866ef7d578af7e0": "linkedin:4494510944"
+  "c866ef7d578af7e0": "linkedin:4494510944",
+  "5061828160811e92": "kariyernet:4605339"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796073403.5214012,
+   "last_run": 1796074280.6850915,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796073403.5214028,
+   "last_ok": 1796074280.6850934,
    "alerted": false,
    "ctx": {
-    "cursor": 16
+    "cursor": 2
    }
   },
   "kariyernet": {
-   "last_run": 1796072551.9392197,
+   "last_run": 1796074323.2657247,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796072551.9392223,
+   "last_ok": 1796074323.2657266,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
@@ -18157,10 +18167,10 @@
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796067169.3841593,
+   "last_run": 1796074329.8485205,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796067169.3841608,
+   "last_ok": 1796074329.8485217,
    "alerted": false,
    "ctx": {}
   }
