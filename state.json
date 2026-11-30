@@ -16174,6 +16174,15 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494264289": {
+   "t": 1796050887.4135234,
+   "title": "Yönetici Asistanı",
+   "company": "TED Kayseri Koleji",
+   "url": "https://www.linkedin.com/jobs/view/4494264289/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -17908,17 +17917,18 @@
   "cc220b7bcab50b10": "linkedin:4494533685",
   "35fb2df7fa406d9c": "linkedin:4496350520",
   "4f64d079ff1ed87a": "linkedin:4494550029",
-  "daacfc44ef87c276": "linkedin:4494536065"
+  "daacfc44ef87c276": "linkedin:4494536065",
+  "47c3b92de34a8650": "linkedin:4494264289"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796049997.5639937,
+   "last_run": 1796050884.9888594,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796049997.5639951,
+   "last_ok": 1796050884.988861,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 18
    }
   },
   "kariyernet": {
