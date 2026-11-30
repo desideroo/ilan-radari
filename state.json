@@ -16380,6 +16380,15 @@
    "score": null,
    "msg": null,
    "why": "alan dışı meslek"
+  },
+  "kariyernet:4606033": {
+   "t": 1796076142.9213731,
+   "title": "Home Ofis- Çağrı Merkezi Müşteri Temsilcisi",
+   "company": "MTK ARAŞTIRMA",
+   "url": "https://www.kariyer.net/is-ilani/mtk-arastirma-home-ofis-cagri-merkezi-musteri-temsilcisi-4606033",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -18136,29 +18145,30 @@
   "d3a9cce344a29524": "linkedin:4482851717",
   "c866ef7d578af7e0": "linkedin:4494510944",
   "5061828160811e92": "kariyernet:4605339",
-  "d6353a2f75fe8414": "linkedin:4494576153"
+  "d6353a2f75fe8414": "linkedin:4494576153",
+  "dfdfc18a2b8085d7": "kariyernet:4606033"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796075193.742922,
+   "last_run": 1796076102.0541856,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796075193.7429233,
+   "last_ok": 1796076102.0541878,
    "alerted": false,
    "ctx": {
-    "cursor": 8
+    "cursor": 14
    }
   },
   "kariyernet": {
-   "last_run": 1796074323.2657247,
+   "last_run": 1796076142.9207904,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796074323.2657266,
+   "last_ok": 1796076142.920793,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
