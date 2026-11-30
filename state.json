@@ -16232,6 +16232,34 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4495977871": {
+   "t": 1796057223.3974957,
+   "title": "Yazılım Mimarı, İstanbul",
+   "company": "Miorec İnsan Kaynakları A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4495977871/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "kariyernet:4607106": {
+   "t": 1796057267.7083948,
+   "title": "Bölge Satış Yöneticisi",
+   "company": "Kws Türk Tarım Ticaret A.Ş.",
+   "url": "https://www.kariyer.net/is-ilani/kws-turk-tarim-ticaret-a-s-bolge-satis-yoneticisi-4607106",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4488851762": {
+   "t": 1796057304.5434923,
+   "title": "Talent Scientist",
+   "company": "Canonical",
+   "url": "https://www.linkedin.com/jobs/view/4488851762/",
+   "status": "dropped",
+   "score": 10,
+   "msg": null
   }
  },
  "dedupe": {
@@ -17972,46 +18000,47 @@
   "9334a21bcdd3792f": "kariyernet:4606947",
   "c1390768070925d7": "kariyernet:4607071",
   "15cbb87f5a19a49e": "linkedin:4494297972",
-  "9697c2db749b7bca": "kariyernet:4607077"
+  "9697c2db749b7bca": "kariyernet:4607077",
+  "51bd5a811caeffac": "linkedin:4495977871",
+  "88b451e1a68fceb0": "kariyernet:4607106",
+  "165ea9f4674c0374": "linkedin:4488851762"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796056321.9845169,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=software+developer&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796055399.400777,
+   "last_run": 1796057220.702927,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796057220.7029288,
    "alerted": false,
    "ctx": {
-    "cursor": 8,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 14
    }
   },
   "kariyernet": {
-   "last_run": 1796055453.1875486,
+   "last_run": 1796057267.7058122,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796055453.187551,
+   "last_ok": 1796057267.7058141,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1796053646.3714185,
+   "last_run": 1796057273.1337776,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796053646.37142,
+   "last_ok": 1796057273.1337793,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796053652.024134,
+   "last_run": 1796057278.2083085,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796053652.0241354,
+   "last_ok": 1796057278.2083094,
    "alerted": false,
    "ctx": {}
   },
@@ -18158,12 +18187,12 @@
   },
   "2026-11-30": {
    "sent": 0,
-   "dropped": 1,
-   "candidates": 1,
+   "dropped": 2,
+   "candidates": 2,
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 38,
+   "rej_remote": 39,
    "rej_exp": 1
   }
  },
@@ -28366,6 +28395,51 @@
    "track_from": "description",
    "llm": {},
    "description": "Geleceği Senin Yansımanla Tasarlıyoruz!\n50 yıllık deneyimiyle endüstriyel cam sektörünün önde gelen üreticilerinden ve ihracatçılarından biri olan Yorglass’ta, ürünleri 60’tan fazla ülkeye ulaşan bir takımın parçası olma fırsatı seni bekliyor!\nYorglass’ta sürdürülebilirlik ilkesiyle hareket ediyor, çeşitlilik ve kapsayıcılığı ön planda tutan bir kültür benimsiyoruz. Ürünlerimizin kalitesinin bu çeşitlilikten geldiğine inanıyoruz.\nManisa Kampüsümüzde, Ticari Soğutucu İşletme Müdürlüğüne bağlı olarak görev alacak bir Kalite Uzmanı arıyoruz. Bu rolde ticari soğutucu cam ürünlerinin müşteri kalite"
+  },
+  "linkedin:4495977871": {
+   "t": 1796057223.3975334,
+   "source": "linkedin",
+   "title": "Yazılım Mimarı, İstanbul",
+   "company": "Miorec İnsan Kaynakları A.Ş.",
+   "location": "Üsküdar",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "Danışmanlığını yapmakta olduğumuz bilgi teknolojileri alanında faaliyet gösteren müşterimiz için \"\nYazılım Mimarı'' (Yetkili/ Yönetmen)\n\" arayışımız mevcuttur.\nGenel Nitelikler;\nÜniversitelerin Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yönetim Bilişim Sistemleri veya ilgili bölümlerinden mezun,\nYazılım geliştirme alanında en az\n8 yıl\n, tercihen yazılım mimarisi ve teknik liderlik rollerinde deneyim sahibi,\nC# ve .NET teknolojilerine ileri seviyede hâkim, tercihen .NET 8/9/10 platformlarında geliştirme deneyimi bulunan,\nTemiz Mimari, Alan Odaklı Tasarım (DDD), CQRS ve Olay Odaklı Mimari ya"
+  },
+  "linkedin:4488851762": {
+   "t": 1796057304.5435784,
+   "source": "linkedin",
+   "title": "Talent Scientist",
+   "company": "Canonical",
+   "location": "Greater Istanbul",
+   "work_mode": "Uzaktan",
+   "posted": "2026-11-30",
+   "tracks": [
+    "fullstack"
+   ],
+   "rule_score": 45,
+   "reject": "",
+   "warnings": [],
+   "seniority": "Geçerli Değil",
+   "track_from": "description",
+   "llm": {
+    "score": 10,
+    "cv": "04_Veri_Bilimi",
+    "summary": "Canonical bünyesinde işe alım süreçlerini bilimsel ve psikometrik yöntemlerle optimize edecek bir Talent Scientist aranmaktadır. Pozisyon davranışsal mülakatların yürütülmesini ve SQL, Python ve BI araçları kullanılarak yetenek analitiği yapılmasını içermektedir.",
+    "why": "Adayın Python, SQL ve veri analitiği bilgi birikimi ilandaki analitik araç gereksinimleriyle kısmen örtüşmektedir.",
+    "gaps": "Psikoloji alanında lisans/yüksek lisans derecesi şartı, teknoloji sektöründe işe alım tecrübesi ve mid-senior kıdem seviyesi karşılanmamaktadır.",
+    "military_required": false,
+    "min_years": 0,
+    "work_mode": "remote"
+   },
+   "description": "As a pioneer remote-first tech company with a product that inspires people globally, we attract a huge number of applicants to our organisation. We have created a hiring process that is totally unique empowering our business based Hiring Leadership team to lead talent selection. Our Talent Science team ensures that our processes are effective and that the business is able to make the best decisions to select exceptional talent. This is an exceptional opportunity to join a team that is changing the way an organisation hires.\nOur Talent Science team has a mission to ensure that we follow objective, scientifically rigorous and efficient processes to select the very best new colleagues regardless of location, culture or background. We work closely with our key stakeholders to ensure that decisions are being made in the right way and that our hiring model supports the selection of world class talent, regardless of location, culture or background.\nAs a Talent Scientist, you will work closely with these Hiring Leads to drive initiatives, automation and best practice whilst offering an expert viewpoint on talent assessments. This is not a recruiter position; it's about the science of talent and performance, raising awareness and insights across the business so that they are able to select the best talent available from our global talent pool.\nWe have a number of mid-senior level openings in our team seeking the following:\nPassion and drive to embed scientific approaches that deliver impact on how an organisation selects talent.\nStrong behavioural interviewing techniques (competency based and psychometric assessments).\nExcellent analytical problem solving ability to identify trends and patterns using SQL, statistical analysis or Python, BI tooling, etc.\nAn exceptional academic background including a Bachelors or Masters degree in a Psychology based subject.\nA high level of personal organisation to work remotely and be effective.\nLocation: This is a remote position based in the EMEA region\nWhat your day will look like\nAs a Talent Scientist You Will\nDrive talent analytics to provide our business with real-time insight, partnering with the business to help them move through their hiring processes efficiently.\nConduct in-depth behavioural talent interviews providing considerable insights into motivations and behaviours.\nBuild key relationships with global stakeholders to ensure we deliver against our hiring agenda, closely monitoring hiring activities, driving results "
   }
  },
  "pending": {}
