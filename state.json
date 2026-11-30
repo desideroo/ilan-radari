@@ -16885,50 +16885,50 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796007705.645343,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=yaz%C4%B1l%C4%B1m+geli%C5%9Ftirici&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
+   "last_run": 1796009531.837732,
+   "fails": 2,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=machine+learning&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
    "last_ok": 1796006778.6300535,
    "alerted": false,
    "ctx": {
-    "cursor": 10,
+    "cursor": 16,
     "first_run": false,
     "all_keywords": false
    }
   },
   "kariyernet": {
-   "last_run": 1796006820.5141904,
+   "last_run": 1796009572.6329937,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796006820.5141923,
+   "last_ok": 1796009572.6329956,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1796005923.8121347,
+   "last_run": 1796009578.1778865,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796005923.8121367,
+   "last_ok": 1796009578.1778893,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796005929.9652262,
+   "last_run": 1796009582.3869295,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796005929.9652274,
+   "last_ok": 1796009582.3869307,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796002305.200037,
+   "last_run": 1796009585.6627338,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796002305.2000384,
+   "last_ok": 1796009585.662735,
    "alerted": false,
    "ctx": {}
   }
