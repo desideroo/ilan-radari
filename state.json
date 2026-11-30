@@ -17268,9 +17268,9 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796030213.8657606,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=network&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
+   "last_run": 1796031083.701212,
+   "fails": 2,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Konya%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
    "last_ok": 1796029318.5889826,
    "alerted": false,
    "ctx": {
@@ -17292,26 +17292,26 @@
    }
   },
   "elemannet": {
-   "last_run": 1796027479.2533967,
+   "last_run": 1796031088.8852062,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796027479.253399,
+   "last_ok": 1796031088.8852084,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796027483.7175286,
+   "last_run": 1796031094.0831196,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796027483.71753,
+   "last_ok": 1796031094.0831218,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796023898.190231,
+   "last_run": 1796031097.1158109,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796023898.1902323,
+   "last_ok": 1796031097.115812,
    "alerted": false,
    "ctx": {}
   }
