@@ -15934,6 +15934,33 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4494529505": {
+   "t": 1796043692.8437452,
+   "title": "CRM Revenue Intelligence Manager (CRM Gelir Analitiği Yöneticisi)",
+   "company": "Dr. Cinik Hospital",
+   "url": "https://www.linkedin.com/jobs/view/4494529505/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494528726": {
+   "t": 1796043692.8438466,
+   "title": "Müşteri Deneyimi Kıdemli Uzmanı",
+   "company": "Eminevim",
+   "url": "https://www.linkedin.com/jobs/view/4494528726/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494521872": {
+   "t": 1796043692.8445044,
+   "title": "Yurtiçi ve Kıbrıs MICE Proje ve Operasyon Kıdemli Uzmanı",
+   "company": "AYF TUR",
+   "url": "https://www.linkedin.com/jobs/view/4494521872/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -17643,17 +17670,20 @@
   "ddfcaa5816b0cf84": "kariyernet:4606839",
   "e15ae652d4c1318a": "linkedin:4494534574",
   "7d52fe7c2e72b1e3": "linkedin:4496343458",
-  "6b212ff2774589a0": "linkedin:4496344418"
+  "6b212ff2774589a0": "linkedin:4496344418",
+  "52f83deb8fb17437": "linkedin:4494529505",
+  "6df2caf8bc1bfde4": "linkedin:4494528726",
+  "730f2a235ec73239": "linkedin:4494521872"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796042788.427637,
+   "last_run": 1796043692.843321,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796042788.4276383,
+   "last_ok": 1796043692.8433225,
    "alerted": false,
    "ctx": {
-    "cursor": 10
+    "cursor": 16
    }
   },
   "kariyernet": {
