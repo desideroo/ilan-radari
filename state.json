@@ -16124,6 +16124,56 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4495964922": {
+   "t": 1796049109.7558384,
+   "title": "SAP EWM Consultant",
+   "company": "Talan",
+   "url": "https://www.linkedin.com/jobs/view/4495964922/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "kıdem: Orta-Üst Düzey Yönetici"
+  },
+  "linkedin:4494533685": {
+   "t": 1796049119.6056068,
+   "title": "Cost Control and Budget Management Engineer",
+   "company": "Tüpraş",
+   "url": "https://www.linkedin.com/jobs/view/4494533685/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496350520": {
+   "t": 1796049121.699084,
+   "title": "Accountant",
+   "company": "UTS Group",
+   "url": "https://www.linkedin.com/jobs/view/4496350520/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494550029": {
+   "t": 1796049130.963721,
+   "title": "Muhasebe ve Finansal Süreçler Uzmanı",
+   "company": "Sis Dental İmplant Teknolojileri",
+   "url": "https://www.linkedin.com/jobs/view/4494550029/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "linkedin:4494536065": {
+   "t": 1796049133.5151765,
+   "title": "Ürün Veri Giriş Uzmanı",
+   "company": "OMAC GLOBAL",
+   "url": "https://www.linkedin.com/jobs/view/4494536065/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -17853,29 +17903,34 @@
   "d3a064371f63a741": "linkedin:4494524922",
   "47707943bf9b1b1f": "linkedin:4495962784",
   "6a2ce4241f1fc4eb": "linkedin:4494550063",
-  "762b6a912a68a776": "linkedin:4494535162"
+  "762b6a912a68a776": "linkedin:4494535162",
+  "c2cbc624efbedec7": "linkedin:4495964922",
+  "cc220b7bcab50b10": "linkedin:4494533685",
+  "35fb2df7fa406d9c": "linkedin:4496350520",
+  "4f64d079ff1ed87a": "linkedin:4494550029",
+  "daacfc44ef87c276": "linkedin:4494536065"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796048187.4238248,
+   "last_run": 1796049107.7647097,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796048187.423827,
+   "last_ok": 1796049107.7647116,
    "alerted": false,
    "ctx": {
-    "cursor": 0
+    "cursor": 6
    }
   },
   "kariyernet": {
-   "last_run": 1796047344.0295537,
+   "last_run": 1796049180.5400188,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796047344.0295558,
+   "last_ok": 1796049180.5400202,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0
+    "cur_konya": 8,
+    "cur_remote": 4
    }
   },
   "elemannet": {
@@ -18042,7 +18097,8 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 34
+   "rej_remote": 37,
+   "rej_exp": 1
   }
  },
  "details": {
@@ -28091,6 +28147,91 @@
    "track_from": "title",
    "llm": {},
    "description": "Akçinler Oto olarak şirket içi bilgi teknolojileri altyapımızın kesintisiz çalışmasını sağlayacak, aynı zamanda web sitemiz, sosyal medya hesaplarımız ve ikinci el araç portföyümüzün görsel içerik süreçlerini yönetecek Bilgi İşlem Sorumlusu arıyoruz.\nGörev ve Sorumluluklar\nBilgi İşlem ve Teknik Destek\nŞirket içi bilgisayar, yazıcı ve diğer donanımların periyodik bakım, kurulum ve arıza tespit süreçlerini yürütmek.\nMevcut yazılımların güncelliğini ve sistem güvenliğini kontrol etmek, kullanıcı destek taleplerini hızlıca çözmek.\nKurumsal e-posta hesaplarının kurulum, kontrol ve yönetim süreçleri"
+  },
+  "linkedin:4495964922": {
+   "t": 1796049109.7558722,
+   "source": "linkedin",
+   "title": "SAP EWM Consultant",
+   "company": "Talan",
+   "location": "Greater Istanbul",
+   "work_mode": "Uzaktan",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "kıdem: Orta-Üst Düzey Yönetici",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "Company Description\nTalan – Positive Innovation\nTalan is an international consulting group specializing in innovation and business transformation through technology. With over 7,200 consultants in 21 countries and a turnover of €850M, we are committed to delivering impactful, future-ready solutions.\nTalan at a Glance\nHeadquartered in Paris and operating globally, Talan combines technology, innovation, and empowerment to deliver measurable results for our clients. Over the past 22 years, we’ve built a strong presence in the IT and consulting landscape, and we’re on track to reach €1 billion in "
+  },
+  "linkedin:4494533685": {
+   "t": 1796049119.6056435,
+   "source": "linkedin",
+   "title": "Cost Control and Budget Management Engineer",
+   "company": "Tüpraş",
+   "location": "Aliağa",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "description",
+   "llm": {},
+   "description": "If you want to be a part of the Tüpraş family, let’s get to know each other better.\nWho We Are?\nTüpraş is Türkiye’s leading energy producer and largest industrial company. With its four refineries located in İzmit, İzmir, Kırıkkale and Batman totalling to 30 million tons of annual crude oil processing capacity, Tüpraş is the 7th largest refining company in Europe. It is also one of the most complex refining companies in the Mediterranean basin. In addition to refining, Tüpraş operates with its subsidiaries, (OPET) focusing on fuel retail, (Ditaş Denizcilik) marine transportation, (Körfez Ulaşt"
+  },
+  "linkedin:4496350520": {
+   "t": 1796049121.6991181,
+   "source": "linkedin",
+   "title": "Accountant",
+   "company": "UTS Group",
+   "location": "Sarıyer",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "description",
+   "llm": {},
+   "description": "ABOUT UTS\nUTS is the distribution partner in Russia & CIS for specialty chemicals, additives and food ingredients. Since 1994, we have been successfully engaged in the supply and production of modern high-quality chemical products and construction products from leading world and Russian manufacturers, offering our customers reliable service and effective solutions. We represent leading global manufacturers and provide our suppliers with complete expert information on the market demand, trends and local legislation.\nIn a close cooperation with our procurement units in Europe, China, India and T"
+  },
+  "linkedin:4494550029": {
+   "t": 1796049130.9637635,
+   "source": "linkedin",
+   "title": "Muhasebe ve Finansal Süreçler Uzmanı",
+   "company": "Sis Dental İmplant Teknolojileri",
+   "location": "Bayraklı",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Geçerli Değil",
+   "track_from": "title",
+   "llm": {},
+   "description": "İmplament, kişiye özel implant üzeri protetik parçalar üretmek amacıyla kurulmuş, uluslararası patentli üretim sistemleriyle faaliyet gösteren öncü bir üretim merkezidir. Şirketimizin muhasebe süreçlerini yürütecek bir ekip arkadaşı arıyoruz.\nGENEL NİTELİKLER\nÜniversitelerin ilgili bölümlerinden mezun,\nMuhasebe ve insan kaynakları alanında en az 5 yıl deneyimli,\nTek Düzen Hesap Planı konusunda bilgi sahibi,\nE-fatura, E-arşiv, E-defter mevzuatı ve uygulamalarına hakim,\nTercihen ERP veya SAP sistemlerinde deneyim sahibi,\nERP sistemlerinin işleyişini anlayabilecek, muhasebe süreçlerini sistem üze"
+  },
+  "linkedin:4494536065": {
+   "t": 1796049133.5152144,
+   "source": "linkedin",
+   "title": "Ürün Veri Giriş Uzmanı",
+   "company": "OMAC GLOBAL",
+   "location": "Bursa",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "description",
+   "llm": {},
+   "description": "Pozisyonun Amacı:\nOMAC GLOBAL olarak, Türkiye'deki e-ticaret ofisimizde görev alacak, ürün yönetim süreçlerimize destek olacak, detaylara önem veren ve sistemli çalışmayı seven bir Ürün Veri Giriş Uzmanı arıyoruz. Bu pozisyon; ürün bilgilerinin eksiksiz, doğru ve güncel şekilde sisteme girilmesini, araç uyumluluk verilerinin doğrulanmasını ve çoklu pazaryeri / çok dilli içeriklerin kalite kontrolünü sağlayarak ürün veri kalitesinin en üst düzeyde tutulmasında kilit rol oynar.\nGörev Tanımı:\n• Ürün başlıkları, açıklamaları, teknik özellikleri ve araç modeli (Make / Model / Year) bilgilerini eksi"
   }
  },
  "pending": {}
