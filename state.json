@@ -18114,18 +18114,18 @@
    }
   },
   "elemannet": {
-   "last_run": 1796064399.6708555,
+   "last_run": 1796067943.349794,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796064399.6708572,
+   "last_ok": 1796067943.3497953,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796064405.1861959,
+   "last_run": 1796067949.3521924,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796064405.1861978,
+   "last_ok": 1796067949.352194,
    "alerted": false,
    "ctx": {}
   },
