@@ -15723,6 +15723,65 @@
    "status": "dropped",
    "score": 0,
    "msg": null
+  },
+  "linkedin:4484324475": {
+   "t": 1796039186.0227253,
+   "title": "Senior Software Engineer",
+   "company": "Pluxee Türkiye",
+   "url": "https://www.linkedin.com/jobs/view/4484324475/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494522698": {
+   "t": 1796039188.1815388,
+   "title": ".Net Developer",
+   "company": "İnnova Bilişim",
+   "url": "https://www.linkedin.com/jobs/view/4494522698/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4495921946": {
+   "t": 1796039190.259171,
+   "title": "Yazılım Uzmanı",
+   "company": "SEFT Engineering",
+   "url": "https://www.linkedin.com/jobs/view/4495921946/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494514911": {
+   "t": 1796039191.9710307,
+   "title": "Forward Deployed Engineer",
+   "company": "Lupitor",
+   "url": "https://www.linkedin.com/jobs/view/4494514911/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496347163": {
+   "t": 1796039193.7068331,
+   "title": "Veri Analitiği Uzmanı Arıyoruz!",
+   "company": "Tein Technology",
+   "url": "https://www.linkedin.com/jobs/view/4496347163/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496330800": {
+   "t": 1796039202.42644,
+   "title": "Veri Analitiği Uzmanı | İzmir",
+   "company": "Tein Technology",
+   "url": "https://www.linkedin.com/jobs/view/4496330800/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -17410,19 +17469,23 @@
   "05bafad9d16a004f": "linkedin:4493876982",
   "0a8aeb76149573c3": "linkedin:4495907766",
   "2c8911deff802b8b": "linkedin:4494516633",
-  "c288c76230239982": "kariyernet:4606662"
+  "c288c76230239982": "kariyernet:4606662",
+  "3d4ba9df2dd84f1e": "linkedin:4484324475",
+  "e1c54c95a25cb06c": "linkedin:4494522698",
+  "d4267ece5d4b87db": "linkedin:4495921946",
+  "2435f882b18b1689": "linkedin:4494514911",
+  "cdc77750e92d864f": "linkedin:4496347163",
+  "b07602790408df0a": "linkedin:4496330800"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796038309.827614,
-   "fails": 2,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Karaman%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
-   "last_ok": 1796036522.305425,
+   "last_run": 1796039186.0220432,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796039186.0220454,
    "alerted": false,
    "ctx": {
-    "cursor": 6,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 12
    }
   },
   "kariyernet": {
@@ -17601,7 +17664,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 18
+   "rej_remote": 23
   }
  },
  "details": {
@@ -27259,6 +27322,91 @@
     "work_mode": "onsite"
    },
    "description": "Aday Kriterleri: Tecrübe: 1 - 5 yıl arası; Eğitim Seviyesi: Üniversite(Mezun); Ehliyet: B sınıfı\n\nŞirketimizin farklı projelerinde görevlendirilmek üzere, sahada ve ofiste aktif rol alacak\nJeoloji Mühendisi\narıyoruz.\nAşağıdaki genel niteliklere sahip adayların başvurularını bekliyoruz:\nÜniversitelerin Jeoloji Mühendisliği veya yer bilimleri ile ilişkili bölümlerinden mezun,\nJeolojik haritalama, kayaç ve zemin tanımlama, temel jeoteknik yorumlama konularında bilgi sahibi,\nSaha çalışmaları, sondaj operasyonları, jeolojik etüt ve raporlama süreçlerinde görev almış veya bu alanlarda gelişime açık,\nJeolojik veri toplama, değerlendirme, teknik rapor hazırlama ve dokümantasyon süreçlerinde dikkatli ve disiplinli,\nNetcad, AutoCAD ve tercihen GIS (ArcGIS vb.) yazılımlarından en az birini kullanabilen,\nMS Office programlarını etkin kullanabilen,\nVeri analizi ve yorumlama konusunda güçlü, analitik düşünme becerisine sahip,\nTakım çalışmasına yatkın, iletişim becerileri güçlü, çözüm odaklı ve sorumluluk sahibi,\nSaha koşullarına, gerektiğinde vardiyalı veya rotasyonlu çalışma düzenine uyum sağlayabilecek, seyahat engeli bulunmayan,\nAktif araç kullanabilen (tercihen B sınıfı sürücü belgesine sahip),\nGörev ve sorumluluklar:\nProje sahalarında jeolojik etüt, jeolojik haritalama, kayaç ve zemin tanımlama çalışmalarını yürütmek,\nGerektiğinde sondaj planlaması yapmak; karot/kırıntı loglama, numune alma ve veri giriş süreçlerine katılmak,\nAraziden elde edilen jeolojik, jeoteknik ve jeofiziksel verileri toplamak, düzenlemek ve değerlendirmek,\nJeolojik kesit, plan ve modellerin hazırlanmasına katkı sağlamak; ilgili yazılımlarda verileri işlemek,\nİlgili standart ve yönetmeliklere uygun şekilde teknik raporlar, etüt ve değerlendirme dokümanlarını hazırlamak,\nProje süreçlerindeki ilerlemeyi takip ederek periyodik faaliyet ve ilerleme raporları hazırlamak veya bu raporlara veri sağlamak,\nAdayların, jeoloji alanındaki güncel yöntem ve teknolojileri takip eden, mesleki gelişime önem veren bir çalışma yaklaşımına sahip olmaları beklenmektedir."
+  },
+  "linkedin:4494522698": {
+   "t": 1796039188.181575,
+   "source": "linkedin",
+   "title": ".Net Developer",
+   "company": "İnnova Bilişim",
+   "location": "Ankara, Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "İnnova Bilişim Çözümleri A.Ş, farklı teknolojilerde bilgi birikimine sahip 1300'ün üzerindeki profesyonel kadrosu ile Türkiye’nin önde gelen bilişim çözümleri firmasıdır. 1999’dan bugüne telekomünikasyon, finans, üretim, kamu ve hizmet sektörleri başta olmak üzere her sektördeki kuruluşlara platform bağımsız çözümler sunan İnnova, uluslararası standartlarda ürettiği çözümleri şimdiye kadar 4 kıtada 37 ülkeye ihraç etmeyi başarmıştır. 2007 yılından bu yana Türk Telekom Grubu Şirketleri bünyesinde yer alan İnnova Bilişim Çözümleri A.Ş, İstanbul ve Ankara ana ofislerinin yanı sıra Türkiye'nin çeş"
+  },
+  "linkedin:4495921946": {
+   "t": 1796039190.259206,
+   "source": "linkedin",
+   "title": "Yazılım Uzmanı",
+   "company": "SEFT Engineering",
+   "location": "Pendik",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "SEFT Mühendislik Bilgi Teknolojileri ekibimizde, şirketimizin dijital dönüşüm süreçlerine katkı sağlayacak; ERP ve kurumsal yazılım sistemlerinin geliştirilmesi, iş süreçlerinin dijitalleştirilmesi, sistem entegrasyonları ve süreç otomasyonu çalışmalarında aktif rol alacak\nYazılım Uzmanı\narıyoruz.\nGenel Nitelikler ve Yetkinlikler\nÜniversitelerin tercihen mühendislik, yazılım veya ilgili bölümlerinden mezun,\nYazılım geliştirme, ERP sistemleri veya kurumsal yazılım projelerinde\n3 yıl ve üzeri\ndeneyimli,\nYazılım geliştirme, kurumsal uygulamalar ve sistem iyileştirme süreçlerinde deneyim sahibi,\nİ"
+  },
+  "linkedin:4494514911": {
+   "t": 1796039191.9710643,
+   "source": "linkedin",
+   "title": "Forward Deployed Engineer",
+   "company": "Lupitor",
+   "location": "İstanbul",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "description",
+   "llm": {},
+   "description": "Role Description\nThe Forward Deployed Engineer role at Lupitor is a full-time, on-site position based in Istanbul. In this role, you will collaborate directly with enterprise customers to design, implement, and deploy AI-driven customer service solutions tailored to their environments. You will be responsible for building and integrating backend services, configuring on-premise and cloud deployments, and troubleshooting production issues. Day-to-day activities include writing clean, maintainable code, participating in technical design discussions, creating deployment and integration scripts, a"
+  },
+  "linkedin:4496347163": {
+   "t": 1796039193.7068715,
+   "source": "linkedin",
+   "title": "Veri Analitiği Uzmanı Arıyoruz!",
+   "company": "Tein Technology",
+   "location": "İzmir, Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "description",
+   "llm": {},
+   "description": "Veri Analitiği Uzmanı Arıyoruz!\nDeneyim: +3 yıl\nLokasyon: İzmir/Bornova\nGenel Nitelikler:\n-Bilgisayar Mühendisliği, Matematik Mühendisliği, Endüstri Mühendisliği veya ilgili mühendislik bölümlerinden mezun\n-Güçlü seviyede SQL ve Python bilgisine sahip,\n-Büyük veri setleri üzerinde çalışmış; karmaşık sorgu ve prosedürleri okuyup yazabilen, performans iyileştirme ve optimizasyon çalışmalarında deneyimli,\n-Tercihen Big Data teknolojileri ve Google Cloud Platform (GCP) deneyimi bulunan,\n-Farklı iş birimlerinin veri ihtiyaçlarını anlayarak veriye dayalı analitik çözümlerin geliştirilmesinde aktif r"
+  },
+  "linkedin:4496330800": {
+   "t": 1796039202.4264784,
+   "source": "linkedin",
+   "title": "Veri Analitiği Uzmanı | İzmir",
+   "company": "Tein Technology",
+   "location": "İzmir, Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "description",
+   "llm": {},
+   "description": "Veri Analitiği Uzmanı Arıyoruz\n📍 İzmir | Hibrit\n-Haftada 3 gün ofis\nVeri analitiği alanında deneyimli, ekibimize katılacak yeni bir takım arkadaşı arıyoruz.\nAranan Nitelikler\nEn az 3 yıl deneyim\nİlgili mühendislik bölümlerinden mezun,\nİleri seviyede SQL ve Python bilgisine sahip,\nBüyük veri setleriyle çalışma ve karmaşık sorgular yazma konusunda deneyimli,\nSorgu performansı ve optimizasyon çalışmalarında tecrübeli,\nTercihen Big Data teknolojileri ve Google Cloud Platform (GCP) deneyimi bulunan,\nVeri yönetimi, veri entegrasyonu, veri mimarisi ve veri kalitesi konularında bilgi sahibi,\nVeri Amba"
   }
  },
  "pending": {}
