@@ -15359,6 +15359,62 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4495902341": {
+   "t": 1796021193.9025643,
+   "title": "(English C1) Senior Full Stack Developer",
+   "company": "Jobgether",
+   "url": "https://www.linkedin.com/jobs/view/4495902341/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4486214269": {
+   "t": 1796021193.9029179,
+   "title": "Mobile Marketing and Customer Retension Processes Senior Software Engineer",
+   "company": "INTERTECH",
+   "url": "https://www.linkedin.com/jobs/view/4486214269/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494503670": {
+   "t": 1796021193.9032657,
+   "title": "Senior AI Engineer",
+   "company": "ICTWORKS Bilişim ve Yazılım A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4494503670/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494299840": {
+   "t": 1796021193.903366,
+   "title": "AI Engineer, Performance Marketing",
+   "company": "Dream Games",
+   "url": "https://www.linkedin.com/jobs/view/4494299840/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494502646": {
+   "t": 1796021196.2633877,
+   "title": "Full Stack Developer",
+   "company": "EAE Group",
+   "url": "https://www.linkedin.com/jobs/view/4494502646/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494504685": {
+   "t": 1796021198.7412558,
+   "title": "Yazılım Mühendisi",
+   "company": "İlk Yatırım Teknoloji",
+   "url": "https://www.linkedin.com/jobs/view/4494504685/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -17007,17 +17063,23 @@
   "bdf914e8d444d56d": "linkedin:4485583658",
   "28e0ae317ea62230": "linkedin:4495910209",
   "f669ae0aa8095134": "linkedin:4496323207",
-  "423dfb87869b804f": "elemannet:4816652"
+  "423dfb87869b804f": "elemannet:4816652",
+  "7f60721a10699fe7": "linkedin:4495902341",
+  "4889a03282b82fb0": "linkedin:4486214269",
+  "3e60a4e0ffa85f9e": "linkedin:4494503670",
+  "87708fc79e4efc99": "linkedin:4494299840",
+  "1230ede40126ec12": "linkedin:4494502646",
+  "7a9b284f2030e96a": "linkedin:4494504685"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796020281.8260927,
+   "last_run": 1796021193.9019737,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796020281.8260944,
+   "last_ok": 1796021193.9019752,
    "alerted": false,
    "ctx": {
-    "cursor": 4
+    "cursor": 10
    }
   },
   "kariyernet": {
@@ -17196,7 +17258,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 8
+   "rej_remote": 10
   }
  },
  "details": {
@@ -26603,6 +26665,40 @@
    "track_from": "description",
    "llm": {},
    "description": "Who We Are?\nFounded in 1993, Rönesans Holding operates today as a main contractor and investor across a wide geography spanning Türkiye, Europe, Central Asia, and Africa, with activities in construction, real estate, energy, industrial facilities, and healthcare.\nWith more than 40,000 employees and a global team representing over 60 nationalities, Rönesans ranks among the world’s largest contracting companies and continues to deliver innovative engineering projects on a global scale, driven by its vision of building a sustainable future.\nWhat You’ll Do?\nResponsible for managing the full procur"
+  },
+  "linkedin:4494502646": {
+   "t": 1796021196.2634254,
+   "source": "linkedin",
+   "title": "Full Stack Developer",
+   "company": "EAE Group",
+   "location": "Esenyurt",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "Qualifications\nBachelor's degree in Computer Engineering or a related engineering field,\nStrong proficiency in PHP and Laravel; solid command of OOP, MVC, and SOLID principles,\nProven experience developing projects with React.js and Three.js,\nHands-on experience building modern user interfaces with Tailwind CSS,\nActive use of version control systems (Git, etc.),\nA habit of writing clean, readable, and reusable code,\nStrong design sensibility and visual analysis skills,\nMinimum 5 years of experience with a portfolio to present,\nAdvanced level of English,\nSolution-oriented, inquisitive, detail-f"
+  },
+  "linkedin:4494504685": {
+   "t": 1796021198.7412958,
+   "source": "linkedin",
+   "title": "Yazılım Mühendisi",
+   "company": "İlk Yatırım Teknoloji",
+   "location": "Türkiye",
+   "work_mode": "",
+   "posted": "2026-11-30",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "İlk Yatırım Teknoloji\nolarak kurumsal teknoloji çözümleri, dijital dönüşüm, otomasyon ve entegrasyon süreçlerine odaklanan yenilikçi web ve mobil projeler geliştiriyoruz. Büyüyen yazılım ekibimize değer katacak, modern teknolojilerle ölçeklenebilir sistemler kurma konusunda tutkulu bir\nYazılım Geliştirici (Full Stack Developer)\narıyoruz.\nSorumluluklar\nKurumsal web, mobil ve B2B otomasyon uygulamalarının uçtan uca geliştirilmesi ve bakımının yapılması\nÖlçeklenebilir, test edilebilir ve sürdürülebilir yazılım mimarilerinin tasarlanması\nMevcut projelerde performans iyileştirmelerinin yapılması ve"
   }
  },
  "pending": {}
