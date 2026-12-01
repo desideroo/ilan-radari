@@ -16692,6 +16692,36 @@
    "score": null,
    "msg": null,
    "why": "alan dışı meslek"
+  },
+  "linkedin:4419260319": {
+   "t": 1796112971.3884866,
+   "title": "Full Stack Java Developer (Banking)",
+   "company": "OBSS",
+   "url": "https://www.linkedin.com/jobs/view/4419260319/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4478263917": {
+   "t": 1796112973.34058,
+   "title": "Full Stack Java & Vue.js Developer",
+   "company": "OBSS",
+   "url": "https://www.linkedin.com/jobs/view/4478263917/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496584910": {
+   "t": 1796112995.5393116,
+   "title": "Yapay Zekâ ve Veri Analitiği Uzmanı",
+   "company": "Ithinka Information Technologies",
+   "url": "https://www.linkedin.com/jobs/view/4496584910/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -18481,29 +18511,32 @@
   "65b507b3a4cd2c35": "linkedin:4494812776",
   "c64d27ac317c715e": "linkedin:4494811882",
   "894f103ffdda90fb": "linkedin:4494829264",
-  "8d925982b6880630": "linkedin:4494827265"
+  "8d925982b6880630": "linkedin:4494827265",
+  "d8eef9aca2142fda": "linkedin:4419260319",
+  "3af16601e109310a": "linkedin:4478263917",
+  "1ea9d5c7e19b0dd8": "linkedin:4496584910"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796112092.9204187,
+   "last_run": 1796112968.6980326,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796112092.9204206,
+   "last_ok": 1796112968.6980345,
    "alerted": false,
    "ctx": {
-    "cursor": 4
+    "cursor": 10
    }
   },
   "kariyernet": {
-   "last_run": 1796111226.4347026,
+   "last_run": 1796113037.0191214,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796111226.4347043,
+   "last_ok": 1796113037.0191233,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
@@ -18680,7 +18713,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 9
+   "rej_remote": 12
   }
  },
  "details": {
@@ -29233,6 +29266,57 @@
    "track_from": "title",
    "llm": {},
    "description": "İşe alım danışmanlığını yürüttüğümüz, savunma sanayii alanında faaliyet gösteren müşterimizin Manisa yerleşkesinde, Muhasebe ve Mali Kontrol Birimi bünyesinde görev alacak bir ekip arkadaşı arıyoruz. Bu pozisyon, muhasebe evraklarının kayıt ve gönderim süreçlerini, demirbaş ve zimmet takibini, depo stok kontrollerini ve merkez muhasebe ekibiyle yürütülen işlemleri kapsar.\nGörev ve Sorumluluklar\nŞirket içinden ve dışından muhasebe birimine ulaşan evrakları şirket prosedürlerine uygun şekilde hazırlamak, kayıtlarını tamamlamak ve merkez ofise zamanında iletmek.\nDemirbaş kayıtlarını güncel tutmak"
+  },
+  "linkedin:4419260319": {
+   "t": 1796112971.3885267,
+   "source": "linkedin",
+   "title": "Full Stack Java Developer (Banking)",
+   "company": "OBSS",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "About the Job\nCompany Description\nOBSS is an engineering-led technology consultancy helping organisations build, modernise and scale mission-critical systems through AI-native delivery. For 20+ years, we’ve delivered high-volume solutions across defence, finance, insurance, aviation, retail & e-commerce, and other regulated industries, driving measurable business impact across complex digital ecosystems. Our capabilities span technology consultancy, software engineering, cloud, data & AI, and experience design. We apply AI-native delivery to bring greater speed, governance, predictability, and"
+  },
+  "linkedin:4478263917": {
+   "t": 1796112973.3406227,
+   "source": "linkedin",
+   "title": "Full Stack Java & Vue.js Developer",
+   "company": "OBSS",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "About the Job\nCompany Description\nOBSS is an engineering-led technology consultancy helping organisations build, modernise and scale mission-critical systems through AI-native delivery. For 20+ years, we’ve delivered high-volume solutions across defence, finance, insurance, aviation, retail & e-commerce, and other regulated industries, driving measurable business impact across complex digital ecosystems. Our capabilities span technology consultancy, software engineering, cloud, data & AI, and experience design. We apply AI-native delivery to bring greater speed, governance, predictability, and"
+  },
+  "linkedin:4496584910": {
+   "t": 1796112995.5393617,
+   "source": "linkedin",
+   "title": "Yapay Zekâ ve Veri Analitiği Uzmanı",
+   "company": "Ithinka Information Technologies",
+   "location": "Ankara, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "Yapay Zekâ ve Veri Analitiği Uzmanı\n2010 yılından bu yana\nBilgi Teknolojileri, Yazılım Geliştirme\nve\nIoT Mühendisliği\nalanlarında yenilikçi çözümler sunuyoruz.\nAnkara'da faaliyet gösteren, sektörünün önde gelen bir müşterimizde görev almak üzere; kurum ve grup şirketlerinin ihtiyaçlarına yönelik\nyapay zekâ, veri analitiği\nve\nmatematiksel optimizasyon\nçözümleri geliştirecek,\nhibrit\nçalışacak bir\nYapay Zekâ ve Veri Analitiği Uzmanı\narıyoruz.\nBu pozisyonda senden neler bekliyoruz?\nİş birimlerinin ihtiyaçlarını analiz ederek\nyapay zekâ ve veri analitiği çözümlerine\ndönüştürmek\nBüyük dil modellerin"
   }
  },
  "pending": {}
