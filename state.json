@@ -16483,6 +16483,26 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4493090316": {
+   "t": 1796105770.4650278,
+   "title": "RF Sistem Mühendisi",
+   "company": "Gizli",
+   "url": "https://www.linkedin.com/jobs/view/4493090316/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4493080656": {
+   "t": 1796105772.2520847,
+   "title": "Sistem Mühendisi",
+   "company": "Gizli",
+   "url": "https://www.linkedin.com/jobs/view/4493080656/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -18250,31 +18270,31 @@
   "94cf60d10b0cfdbc": "kariyernet:4597710",
   "ee259f76102451d0": "linkedin:4496560944",
   "bc65a68d2827c77d": "linkedin:4494815338",
-  "15d38db1b09c8fc1": "kariyernet:4607182"
+  "15d38db1b09c8fc1": "kariyernet:4607182",
+  "d65590c780e3e4d7": "linkedin:4493090316",
+  "ea21f87b02712445": "linkedin:4493080656"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796104916.0840666,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=machine+learning&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796103973.6383917,
+   "last_run": 1796105760.9237795,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796105760.9237812,
    "alerted": false,
    "ctx": {
-    "cursor": 16,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 2
    }
   },
   "kariyernet": {
-   "last_run": 1796104017.4187644,
+   "last_run": 1796105813.8076842,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796104017.4187658,
+   "last_ok": 1796105813.8076856,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0
+    "cur_konya": 8,
+    "cur_remote": 4
    }
   },
   "elemannet": {
@@ -18451,7 +18471,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 2
+   "rej_remote": 4
   }
  },
  "details": {
@@ -28817,6 +28837,40 @@
    "track_from": "description",
    "llm": {},
    "description": "About Metric Maestro\nMetric Maestro is the measurement layer for security. We help CISOs turn data from their security tools into clear KPIs and risk indicators that boards and executives can act on. Customers run it in their own environment, and we work with enterprises across Turkey and the GCC.\nStart measuring this week. Automate as you go.\nThe role\nYou'll be the engineer customers know by name. You'll own every engagement from the first proof of concept to steady operation: installing the platform, connecting it to the customer's security stack, agreeing with their security leaders what to"
+  },
+  "linkedin:4493090316": {
+   "t": 1796105770.4650617,
+   "source": "linkedin",
+   "title": "RF Sistem Mühendisi",
+   "company": "Gizli",
+   "location": "Ankara, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "İş Tanımı\nÇeşitli elektronik harp projelerinde gerekli modern RF Tehdit Simülatörü, Radar Sinyal Üreteci, Sayısal Almaç sistemleri geliştirme, tedarik, test ve entegrasyon çalışmaları gerçekleştirilecektir.\nÖğrenim Düzeyi\nElektrik-Elektronik, Elektronik-Haberleşme Mühendisliği alanında lisans veya üzeri akademik dereceye sahip olmak.\nTeknik Yetkinlikler ve Deneyim\nMinimum Yetkinlikler\nSayısal almaç/göndermeç, RF sistemleri ve radar sinyal simülasyonu alanlarında en az 10 yıl deneyim sahibi olmak\nEn az bir radar sistemi, RF tehdit simülatörü vb. projelerde gereksinim tanımlama, teknik değerlend"
+  },
+  "linkedin:4493080656": {
+   "t": 1796105772.252117,
+   "source": "linkedin",
+   "title": "Sistem Mühendisi",
+   "company": "Gizli",
+   "location": "Ankara, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "İş Tanımı\nÇeşitli elektronik harp projelerinde Radar, RF Sahte Hedef/Aldatıcı sistemlerine yönelik tehdit ve hedef modelleri oluşturulacak ve projelerde ihtiyaç duyulan kinematik modelleme ve simülasyon çalışmaları gerçekleştirilecektir.\nÖğrenim Düzeyi\nÜniversitelerin Elektrik/Elektronik Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Fizik Mühendisliği, Matematik Mühendisliği alanlarında lisans veya üzeri akademik dereceye sahip olmak\n.\nTeknik Yetkinlikler ve Deneyim\nMinimum Yetkinlikler\nModelleme ve algoritma geliştirme alanında en az 7 yıl deneyim sahibi olmak\nRadar, elektronik"
   }
  },
  "pending": {}
