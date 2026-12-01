@@ -16503,6 +16503,44 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496595284": {
+   "t": 1796107558.4504004,
+   "title": "Kıdemli Yapay Zeka Mühendisi (LLM & Agentic Systems) - İzmir",
+   "company": "Sompo Teknoloji",
+   "url": "https://www.linkedin.com/jobs/view/4496595284/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4487470101": {
+   "t": 1796107558.450811,
+   "title": "Pazarlama Analitiği Uzmanı",
+   "company": "Dünya Katılım Bankası",
+   "url": "https://www.linkedin.com/jobs/view/4487470101/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4496580768": {
+   "t": 1796107560.1908774,
+   "title": "AI & Data Science Specialist",
+   "company": "Tein Technology",
+   "url": "https://www.linkedin.com/jobs/view/4496580768/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "kariyernet:4607212": {
+   "t": 1796107603.080082,
+   "title": "Saha Satış Uzmanı",
+   "company": "ODAK Kodlama ve Otomasyon Sistemleri San. Tic. Ltd. Şti.",
+   "url": "https://www.kariyer.net/is-ilani/odak-kodlama-ve-otomasyon-sistemleri-san-tic-ltd-saha-satis-uzmani-4607212",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
   }
  },
  "dedupe": {
@@ -18272,46 +18310,48 @@
   "bc65a68d2827c77d": "linkedin:4494815338",
   "15d38db1b09c8fc1": "kariyernet:4607182",
   "d65590c780e3e4d7": "linkedin:4493090316",
-  "ea21f87b02712445": "linkedin:4493080656"
+  "ea21f87b02712445": "linkedin:4493080656",
+  "58a7eb8483f0d8f5": "linkedin:4496595284",
+  "b909974bc2c9ef40": "linkedin:4487470101",
+  "6eae897aaff2d06f": "linkedin:4496580768",
+  "1d2e76f2f58dad29": "kariyernet:4607212"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796106691.9308815,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Odoo&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796105760.9237812,
+   "last_run": 1796107558.45006,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796107558.450068,
    "alerted": false,
    "ctx": {
-    "cursor": 8,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 14
    }
   },
   "kariyernet": {
-   "last_run": 1796105813.8076842,
+   "last_run": 1796107599.1540084,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796105813.8076856,
+   "last_ok": 1796107599.1540103,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1796104023.5473826,
+   "last_run": 1796107608.2509625,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796104023.5473838,
+   "last_ok": 1796107608.250964,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796104029.3755236,
+   "last_run": 1796107612.6342697,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796104029.3755248,
+   "last_ok": 1796107612.634271,
    "alerted": false,
    "ctx": {}
   },
@@ -18473,7 +18513,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 4
+   "rej_remote": 5
   }
  },
  "details": {
@@ -28873,6 +28913,40 @@
    "track_from": "title",
    "llm": {},
    "description": "İş Tanımı\nÇeşitli elektronik harp projelerinde Radar, RF Sahte Hedef/Aldatıcı sistemlerine yönelik tehdit ve hedef modelleri oluşturulacak ve projelerde ihtiyaç duyulan kinematik modelleme ve simülasyon çalışmaları gerçekleştirilecektir.\nÖğrenim Düzeyi\nÜniversitelerin Elektrik/Elektronik Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Fizik Mühendisliği, Matematik Mühendisliği alanlarında lisans veya üzeri akademik dereceye sahip olmak\n.\nTeknik Yetkinlikler ve Deneyim\nMinimum Yetkinlikler\nModelleme ve algoritma geliştirme alanında en az 7 yıl deneyim sahibi olmak\nRadar, elektronik"
+  },
+  "linkedin:4496580768": {
+   "t": 1796107560.1909184,
+   "source": "linkedin",
+   "title": "AI & Data Science Specialist",
+   "company": "Tein Technology",
+   "location": "Ankara, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "AI & Data Science Specialist\nAnkara | Hibrit\n*Haftada 3 gün ofis\nİş Tanımı\nYapay zekâ, veri analitiği ve matematiksel optimizasyon alanlarında yenilikçi çözümler geliştirecek, büyük veri setleri üzerinde çalışarak iş süreçlerinin iyileştirilmesine katkı sağlayacak\nYapay Zekâ ve Veri Analitiği Uzmanı\narıyoruz.\nGörev ve Sorumluluklar\nİş birimlerinin ihtiyaçlarını analiz ederek yapay zekâ ve veri analitiği çözümlerine dönüştürmek.\nBüyük veri modellerini (LLM) kullanarak kurumsal uygulamalar ve iş akışı otomasyonları geliştirmek.\nRAG ve anlamsal arama yaklaşımlarını kullanarak veri ve sistemlere e"
+  },
+  "kariyernet:4607212": {
+   "t": 1796107603.0801299,
+   "source": "kariyernet",
+   "title": "Saha Satış Uzmanı",
+   "company": "ODAK Kodlama ve Otomasyon Sistemleri San. Tic. Ltd. Şti.",
+   "location": "Konya +4 il daha",
+   "work_mode": "İş Yerinde",
+   "posted": "1 saat",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "",
+   "track_from": "title",
+   "llm": {},
+   "description": "Aday Kriterleri: Tecrübe: 3 - 5 yıl arası; Eğitim Seviyesi: Üniversite(Mezun), Yüksek Lisans(Öğrenci), Yüksek Lisans(Mezun)\n\nOdak Kodlama Hakkında\nOdak Kodlama Sistemleri, 1998 yılından bu yana endüstriyel kodlama ve markalama teknolojileri alanında faaliyet göstermekte; ürün satışı, kiralama, teknik servis ve sarf malzeme çözümleriyle endüstriyel üretim yapan firmalara hizmet vermektedir.\nTürkiye ve yakın coğrafyada faaliyetlerini sürdüren şirketimizin büyüyen satış organizasyonunda, aşağıda belirtilen bölgelerden birinde görevlendirilmek üzere “Saha Satış Uzmanı” arıyoruz:\nİstanbul\nBursa\nAnk"
   }
  },
  "pending": {}
