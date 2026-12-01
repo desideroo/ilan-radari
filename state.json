@@ -17439,6 +17439,16 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "kariyernet:4607401": {
+   "t": 1796163433.918198,
+   "title": "Makine Tasarım Mühendisi",
+   "company": "Sabah Emaye Soba Dayanıklı Tüketim Malları San.Ti",
+   "url": "https://www.kariyer.net/is-ilani/sabah-emaye-soba-dayanikli-tuketim-mallari-san-ti-makine-tasarim-muhendisi-4607401",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
   }
  },
  "dedupe": {
@@ -19307,29 +19317,30 @@
   "248f6d0ea07f0d08": "linkedin:4494875966",
   "a98e51a963b42860": "linkedin:4494871065",
   "f9969f503375c587": "linkedin:4488371512",
-  "493dd05f419c8b53": "linkedin:4497041241"
+  "493dd05f419c8b53": "linkedin:4497041241",
+  "a17e75f4a149d73b": "kariyernet:4607401"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796162489.6507943,
+   "last_run": 1796163387.4621103,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796162489.650796,
+   "last_ok": 1796163387.4621115,
    "alerted": false,
    "ctx": {
-    "cursor": 2
+    "cursor": 8
    }
   },
   "kariyernet": {
-   "last_run": 1796161610.766782,
+   "last_run": 1796163430.188002,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796161610.766784,
+   "last_ok": 1796163430.1880038,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
@@ -19510,91 +19521,6 @@
   }
  },
  "details": {
-  "linkedin:4491166838": {
-   "t": 1794952890.5343213,
-   "source": "linkedin",
-   "title": "Product Engineer",
-   "company": "Zen Talent",
-   "location": "İstanbul, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-17",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "",
-   "llm": {},
-   "description": "Location:\nIstanbul / Hybrid - Full-time\nStage:\nStealth, well-funded, early team\nMellon AI\nis building the digital workforce for financial services: an end-to-end platform to build, manage and govern a regulated enterprise's mission-critical workflows. We're already embedded with two major financial institutions and are preparing to come out of stealth very soon.\nThink of it as the operating system for enterprise AI agents. It sits between LLM agents and the real operations of a financial institution: underwriting, pricing, insurance claims handling, back-office operations, support and complian"
-  },
-  "linkedin:4489786149": {
-   "t": 1794952892.4105928,
-   "source": "linkedin",
-   "title": "Veri Mühendisi",
-   "company": "EGEMSOFT - Egem Bilgi İletişim Ticaret A.Ş.",
-   "location": "Ankara, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-16",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Başlangıç Seviye",
-   "track_from": "",
-   "llm": {},
-   "description": "Egemsoft bünyesinde, savunma sanayii projelerimiz kapsamında görevlendirilmek üzere; modern web teknolojileri, bulut tabanlı sistemler ve mikroservis mimarileri üzerinde çalışacak, ölçeklenebilir ve güvenli uygulamaların geliştirilmesinde rol alacak\nFull Stack Developer\narıyoruz.\nBu pozisyonda; Java ve Spring Boot teknolojileriyle arka yüz (back-end), React ve TypeScript teknolojileriyle ön yüz (front-end) geliştirme süreçlerinde aktif rol alacak; AWS tabanlı bulut mimarileri, API entegrasyonları ve gerçek zamanlı veri aktarımı çözümleri üzerinde çalışacaksınız.\nARANAN NİTELİKLER\nÜniversiteler"
-  },
-  "linkedin:4471296978": {
-   "t": 1794952894.1251912,
-   "source": "linkedin",
-   "title": "Java Yazılım Mühendisi",
-   "company": "JFORCE",
-   "location": "İstanbul, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-17",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "",
-   "llm": {},
-   "description": "2003 yılında İstanbul’da kurulan şirketimiz kurumsal müşterilere platform bağımsız anahtar teslim çözüm ve hizmetler sunmak, güncel teknolojiler konusunda eğitim, danışmanlık hizmetleri vermek ve tüm bilişim ihtiyaçlarını tek kaynaktan karşılayabilmek amacıyla kuruldu. Sahip olduğumuz sektörel birikimimiz sayesinde ağırlıklı olarak Sigorta, Kamu, Finans, Üretim ve Sağlık sektörlerinde faaliyetlerimizi sürdürmekle birlikte, sektör bağımsız orta katman yazılımlardaki uzmanlığımız ile de kurum içi ve kurumlar arası entegrasyon, akıllı iş süreçleri, nesnelerin interneti (loT) konularında da eğitim"
-  },
-  "linkedin:4490812135": {
-   "t": 1794952895.9786484,
-   "source": "linkedin",
-   "title": "Java Software Engineer",
-   "company": "Zenigma",
-   "location": "İstanbul, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-17",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "",
-   "llm": {},
-   "description": "About the Company\nZenigma\nis an Istanbul-based engineering company, founded in 2021. We build and take over cloud infrastructure, modernize applications, develop software and connect AI to our customers' workflows. We are a Microsoft Solutions Partner for Cloud & AI Platforms, with the App Modernization on Microsoft Azure specialization.\nAbout the Role\nWe are looking for Senior Java Engineers to work on card systems projects at one of our banking customers, as part of the customer's team. The role covers backend development and integration work for card and card virtualization processes.\nRespo"
-  },
-  "linkedin:4491597254": {
-   "t": 1794953771.8318052,
-   "source": "linkedin",
-   "title": "Game Developer",
-   "company": "Circle Games",
-   "location": "İstanbul",
-   "work_mode": "",
-   "posted": "2026-11-17",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Geçerli Değil",
-   "track_from": "",
-   "llm": {},
-   "description": "At Circle Games, we believe that great games come from an obsession with the details and the people behind them. We build games with intention, giving every person the space, trust, and autonomy to do their best work.\nWe are seeking a passionate\nGame Developer\nto build smooth, responsive, and polished mobile games played by millions worldwide. Working closely with product and art teams, you will take end-to-end ownership of gameplay features from prototype to live release.\nIf you are driven by high standards and want to build top-tier mobile games alongside curious, talented creators, come sha"
-  },
   "linkedin:4490497901": {
    "t": 1794954669.153207,
    "source": "linkedin",
@@ -29467,6 +29393,23 @@
    "track_from": "description",
    "llm": {},
    "description": "At EY, we’re all in to shape your future with confidence.\nWe’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go.\nJoin EY and help to build a better working world.\nThe opportunity\nEY is a global leader in professional services, bringing together exceptional people, advanced technology and multidisciplinary expertise to help clients build trust, create value and shape the future with confidence. Enabled by data, AI and advanced technology, EY teams help clients shape the future with confidence and develop answers for the most p"
+  },
+  "kariyernet:4607401": {
+   "t": 1796163433.9182377,
+   "source": "kariyernet",
+   "title": "Makine Tasarım Mühendisi",
+   "company": "Sabah Emaye Soba Dayanıklı Tüketim Malları San.Ti",
+   "location": "Konya",
+   "work_mode": "İş Yerinde",
+   "posted": "1 gün",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "",
+   "track_from": "title",
+   "llm": {},
+   "description": "Aday Kriterleri: Tecrübe: 3 - 99 yıl arası; Eğitim Seviyesi: Lise(Mezun), Ön Lisans(Mezun), Üniversite(Mezun)\n\nSabah Emaye Soba Dayanıklı Tüketim Malları San.Ti, Akşehir Organize Sanayi Bölgesi’nde şömine sobası üretimi yapan; dökümhane, emaye, montaj ve sevkiyat bölümleriyle entegre bir üretim yapılanmasına sahip bir şirkettir. Bu yapıyı güçlendirmek üzere, SolidWorks konusunda uzman bir\nCAD / CAM Sorumlusu\narıyoruz.\nGenel Nitelikler\nTercihen Meslek Lisesi, Teknik Lise veya Meslek Yüksekokullarının Makine, Mekatronik, CAD/CAM, Teknik Resim vb. bölümlerinden mezun,\nSolidWorks’ü ileri seviyede "
   }
  },
  "pending": {}
