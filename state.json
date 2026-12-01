@@ -17317,6 +17317,15 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "kariyernet:3723961": {
+   "t": 1796143605.7028167,
+   "title": "Müşteri Temsilcisi (Otomotiv)",
+   "company": "Omuz Omuza Engelsiz İnsan Kaynakları",
+   "url": "https://www.kariyer.net/is-ilani/omuz-omuza-engelsiz-insan-kaynaklari-musteri-temsilcisi-otomotiv-3723961",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -19172,44 +19181,45 @@
   "e83cc7fc8c985e54": "kariyernet:4607832",
   "b74664b7dd44f217": "linkedin:4496771132",
   "eeb4ba138f4bc0e0": "linkedin:4494808964",
-  "ef23a6ebc6eaa462": "linkedin:4496749629"
+  "ef23a6ebc6eaa462": "linkedin:4496749629",
+  "b4dcc63d98b6fd27": "kariyernet:3723961"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796142693.3613043,
+   "last_run": 1796143564.4266808,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796142693.361306,
+   "last_ok": 1796143564.4266825,
    "alerted": false,
    "ctx": {
-    "cursor": 10
+    "cursor": 16
    }
   },
   "kariyernet": {
-   "last_run": 1796141841.7806523,
+   "last_run": 1796143605.699788,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796141841.7806544,
+   "last_ok": 1796143605.6997902,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
-   "last_run": 1796140046.6063204,
+   "last_run": 1796143610.8487782,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796140046.6063232,
+   "last_ok": 1796143610.84878,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796140051.89258,
+   "last_run": 1796143617.2254338,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796140051.8925812,
+   "last_ok": 1796143617.2254348,
    "alerted": false,
    "ctx": {}
   },
