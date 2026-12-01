@@ -16827,6 +16827,35 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4496274866": {
+   "t": 1796121986.791486,
+   "title": "SME - Sales Engineer",
+   "company": "Ruijie Networks",
+   "url": "https://www.linkedin.com/jobs/view/4496274866/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494840040": {
+   "t": 1796121989.455173,
+   "title": "Muhasebe ve Finansal Süreç Uzmanı",
+   "company": "Sis Dental İmplant Teknolojileri",
+   "url": "https://www.linkedin.com/jobs/view/4494840040/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "linkedin:4494820955": {
+   "t": 1796121991.4890206,
+   "title": "Muhasebe ve İdari İşler Sorumlusu",
+   "company": "METİŞ OTOMOTİV END. ÜR. SAN. VE TİC. A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4494820955/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
   }
  },
  "dedupe": {
@@ -18630,17 +18659,20 @@
   "3c1641152fb560a3": "linkedin:4496348124",
   "03002fb6364fa0f0": "kariyernet:4516282",
   "7da12f5b304ed02a": "kariyernet:4319163",
-  "b0b616ecb1447dd5": "kariyernet:4607317"
+  "b0b616ecb1447dd5": "kariyernet:4607317",
+  "6646fbc51167aab3": "linkedin:4496274866",
+  "a600e269d36c4c0f": "linkedin:4494840040",
+  "a7726254858b8b47": "linkedin:4494820955"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796121088.9071512,
+   "last_run": 1796121984.5423615,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796121088.9071527,
+   "last_ok": 1796121984.5423632,
    "alerted": false,
    "ctx": {
-    "cursor": 18
+    "cursor": 4
    }
   },
   "kariyernet": {
@@ -18656,18 +18688,18 @@
    }
   },
   "elemannet": {
-   "last_run": 1796118370.6572313,
+   "last_run": 1796121997.1356053,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796118370.6572332,
+   "last_ok": 1796121997.1356068,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796118375.019532,
+   "last_run": 1796122002.7533126,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796118375.0195332,
+   "last_ok": 1796122002.7533135,
    "alerted": false,
    "ctx": {}
   },
@@ -29535,6 +29567,40 @@
    "track_from": "title",
    "llm": {},
    "description": "Aday Kriterleri: Tecrübe: En çok 5 yıl tecrübeli; Eğitim Seviyesi: Üniversite(Mezun), Yüksek Lisans(Öğrenci), Yüksek Lisans(Mezun)\n\nİLKO İlaç olarak, 50 yılı aşkın köklü birikim ve tecrübemiz; yenilikçi Ar-Ge ile üretim altyapımız, biyoteknoloji, high potent ürünler ile tüketici sağlığı alanlarındaki faaliyetlerimiz, sağlık ve insan odaklı, güvenilir, sürdürülebilir çözümlerimiz ile bilimi üretime, üretimi topluma taşıyor, Türkiye’de ve dünyada daha sağlıklı yarınlar için çalışıyor ve sizleri bu ailenin kıymetli bir parçası olmaya davet ediyoruz.\nGENEL NİTELİKLER\n·Üniversitelerin Kimya, Kimya "
+  },
+  "linkedin:4494840040": {
+   "t": 1796121989.4552133,
+   "source": "linkedin",
+   "title": "Muhasebe ve Finansal Süreç Uzmanı",
+   "company": "Sis Dental İmplant Teknolojileri",
+   "location": "Bayraklı",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "İmplament, kişiye özel implant üzeri protetik parçalar üretmek amacıyla kurulmuş, uluslararası patentli üretim sistemleriyle faaliyet gösteren öncü bir üretim merkezidir. Şirketimizin muhasebe süreçlerini yürütecek bir ekip arkadaşı arıyoruz.\nGENEL NİTELİKLER\nÜniversitelerin ilgili bölümlerinden mezun,\nMuhasebe ve insan kaynakları alanında en az 5 yıl deneyimli,\nTek Düzen Hesap Planı konusunda bilgi sahibi,\nE-fatura, E-arşiv, E-defter mevzuatı ve uygulamalarına hakim,\nTercihen ERP veya SAP sistemlerinde deneyim sahibi,\nERP sistemlerinin işleyişini anlayabilecek, muhasebe süreçlerini sistem üze"
+  },
+  "linkedin:4494820955": {
+   "t": 1796121991.4890716,
+   "source": "linkedin",
+   "title": "Muhasebe ve İdari İşler Sorumlusu",
+   "company": "METİŞ OTOMOTİV END. ÜR. SAN. VE TİC. A.Ş.",
+   "location": "Nilüfer",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "Şirketimiz bünyesinde görevlendirilmek üzere \"\nMuhasebe ve İdari İşler Sorumlusu\n\" arayışımız bulunmaktadır.\nGörev ve Sorumluluklar\nGünlük muhasebe kayıtlarının takibi ve kontrolü\nCari hesap mutabakatlarının yapılması\nFatura, irsaliye ve diğer mali evrak süreçlerinin yönetilmesi\nBanka işlemleri ve ödeme planlarının takibi\nPersonel özlük dosyalarının düzenli tutulması\nSGK, İŞKUR ve ilgili resmi kurum süreçlerinin takibi\nSatın alma ve idari işler süreçlerine destek verilmesi\nAylık raporlamaların hazırlanması ve yönetime sunulması\nOfis yönetimi ve operasyonel süreçlerin koordinasyonu\nAranan Nitel"
   }
  },
  "pending": {}
