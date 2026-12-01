@@ -16722,6 +16722,25 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496589938": {
+   "t": 1796113899.7362587,
+   "title": "CRM & Growth Analytics Specialis / Sr. Specialist",
+   "company": "Hopi",
+   "url": "https://www.linkedin.com/jobs/view/4496589938/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494817666": {
+   "t": 1796113901.5126655,
+   "title": "CRM Uzman Yardımcısı - REF: 26SPACA",
+   "company": "ebebek",
+   "url": "https://www.linkedin.com/jobs/view/4494817666/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -18514,17 +18533,19 @@
   "8d925982b6880630": "linkedin:4494827265",
   "d8eef9aca2142fda": "linkedin:4419260319",
   "3af16601e109310a": "linkedin:4478263917",
-  "1ea9d5c7e19b0dd8": "linkedin:4496584910"
+  "1ea9d5c7e19b0dd8": "linkedin:4496584910",
+  "c2eef06f4d7a4675": "linkedin:4496589938",
+  "b6c73c933160bf56": "linkedin:4494817666"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796112968.6980326,
+   "last_run": 1796113899.7359219,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796112968.6980345,
+   "last_ok": 1796113899.7359235,
    "alerted": false,
    "ctx": {
-    "cursor": 10
+    "cursor": 16
    }
   },
   "kariyernet": {
@@ -18713,7 +18734,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 12
+   "rej_remote": 13
   }
  },
  "details": {
@@ -29317,6 +29338,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Yapay Zekâ ve Veri Analitiği Uzmanı\n2010 yılından bu yana\nBilgi Teknolojileri, Yazılım Geliştirme\nve\nIoT Mühendisliği\nalanlarında yenilikçi çözümler sunuyoruz.\nAnkara'da faaliyet gösteren, sektörünün önde gelen bir müşterimizde görev almak üzere; kurum ve grup şirketlerinin ihtiyaçlarına yönelik\nyapay zekâ, veri analitiği\nve\nmatematiksel optimizasyon\nçözümleri geliştirecek,\nhibrit\nçalışacak bir\nYapay Zekâ ve Veri Analitiği Uzmanı\narıyoruz.\nBu pozisyonda senden neler bekliyoruz?\nİş birimlerinin ihtiyaçlarını analiz ederek\nyapay zekâ ve veri analitiği çözümlerine\ndönüştürmek\nBüyük dil modellerin"
+  },
+  "linkedin:4494817666": {
+   "t": 1796113901.512708,
+   "source": "linkedin",
+   "title": "CRM Uzman Yardımcısı - REF: 26SPACA",
+   "company": "ebebek",
+   "location": "Bostancı",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "Hakkımızda:\nebebek, annenin ve bebeğin, doğum öncesinden başlayıp 4 yaşa kadar uzanan süreçteki tüm ihtiyaçlarını; kaliteli ürünler, güler yüzlü kadro, yüksek hizmet standartları, hesaplı fiyatlar, uzman bilgisi ve satış sonrası desteğiyle günün 24 saati karşılayan bir internet sitesi ve mağazalar zinciridir.\nebebek’te Nelere Değer Veriyoruz?\nİnsan Odaklılık & Empati:\nBebeveynlerin ve bebeklerin mutluluğunu en ön planda tutarak, onların ihtiyaçlarını anlamaya ve en iyi deneyimi sunmaya odaklanıyoruz. Çalışanlarımızın gelişimine destek vererek potansiyellerini en üst seviyeye çıkarmayı hedefliy"
   }
  },
  "pending": {}
