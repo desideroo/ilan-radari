@@ -16653,6 +16653,45 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4494812776": {
+   "t": 1796112092.9209566,
+   "title": "Senior Professional Services Consultant",
+   "company": "ATACOM",
+   "url": "https://www.linkedin.com/jobs/view/4494812776/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494811882": {
+   "t": 1796112095.3542018,
+   "title": "IT Business Partner / Finance",
+   "company": "Nobel İlaç",
+   "url": "https://www.linkedin.com/jobs/view/4494811882/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494829264": {
+   "t": 1796112131.7413561,
+   "title": "Satınalma ve Üretim Planlama Uzmanı",
+   "company": "Halka Grup",
+   "url": "https://www.linkedin.com/jobs/view/4494829264/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "linkedin:4494827265": {
+   "t": 1796112133.534131,
+   "title": "Muhasebe ve Mali Kontrol Birimi İdari Görevli",
+   "company": "Peops İnsan Kaynakları Hiz. ve Dan. Ltd. Şti.",
+   "url": "https://www.linkedin.com/jobs/view/4494827265/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
   }
  },
  "dedupe": {
@@ -18438,17 +18477,21 @@
   "410903066eaa48ca": "linkedin:4494828198",
   "332a9e0dc2ceaa80": "linkedin:4496584862",
   "99779bc880fb16a4": "linkedin:4494200387",
-  "431b90dd257a0f36": "elemannet:4817528"
+  "431b90dd257a0f36": "elemannet:4817528",
+  "65b507b3a4cd2c35": "linkedin:4494812776",
+  "c64d27ac317c715e": "linkedin:4494811882",
+  "894f103ffdda90fb": "linkedin:4494829264",
+  "8d925982b6880630": "linkedin:4494827265"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796111182.4192317,
+   "last_run": 1796112092.9204187,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796111182.4192333,
+   "last_ok": 1796112092.9204206,
    "alerted": false,
    "ctx": {
-    "cursor": 18
+    "cursor": 4
    }
   },
   "kariyernet": {
@@ -18637,7 +18680,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 8
+   "rej_remote": 9
   }
  },
  "details": {
@@ -29139,6 +29182,57 @@
    "track_from": "title",
    "llm": {},
    "description": "Oyuncakların Keyifli Dünyasında Kariyer Yolculuğuna Hazır mısın?\n1985 yılında 60 m²’lik bir ofiste başlayan renkli hikayemiz, bugün 34.000 m²’lik modern merkezimiz, 200’ün üzerinde tedarikçi firmamız, 30’dan fazla özel markamız ve 2.000’i aşkın çalışma arkadaşımızla büyümeye devam ediyor.\n11.000 m²’lik fabrikamız, 28.000 m²’lik depomuz ve Toyzzshop.com dahil olmak üzere 250’nin üzerinde mağazamızla Türkiye’nin 63, Kıbrıs ve Kosova'nın 3 farklı şehrinde çocuklara oyuncaklarla dolu neşeli anlar sunuyoruz.\nBiz oyuncakla mutlu olan ve mutlu eden bir aileyiz.\nSen de enerjini çocukların hayal gücünd"
+  },
+  "linkedin:4494811882": {
+   "t": 1796112095.354244,
+   "source": "linkedin",
+   "title": "IT Business Partner / Finance",
+   "company": "Nobel İlaç",
+   "location": "Ümraniye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "description",
+   "llm": {},
+   "description": "What is the Summary of This Position?\nThis position is responsible for managing SAP S/4HANA Finance processes & non-SAP Financial Applications, supporting business needs and ensuring effective system integration and maintenance.\nWhat You'll Be Doing?\nProactively analyzing the IT needs of Finance Teams,\nCoordinating communication between Finance Teams and external consultants and ensuring effective follow-up,\nDesigning, configuring, implementing and supporting S/4HANA financial solutions in line with SAP best practices and global standards,\nManaging SAP S/4HANA financial modules (FI, FM, TRM, C"
+  },
+  "linkedin:4494829264": {
+   "t": 1796112131.741412,
+   "source": "linkedin",
+   "title": "Satınalma ve Üretim Planlama Uzmanı",
+   "company": "Halka Grup",
+   "location": "Ümraniye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "",
+   "track_from": "title",
+   "llm": {},
+   "description": ""
+  },
+  "linkedin:4494827265": {
+   "t": 1796112133.5341816,
+   "source": "linkedin",
+   "title": "Muhasebe ve Mali Kontrol Birimi İdari Görevli",
+   "company": "Peops İnsan Kaynakları Hiz. ve Dan. Ltd. Şti.",
+   "location": "Manisa, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "İşe alım danışmanlığını yürüttüğümüz, savunma sanayii alanında faaliyet gösteren müşterimizin Manisa yerleşkesinde, Muhasebe ve Mali Kontrol Birimi bünyesinde görev alacak bir ekip arkadaşı arıyoruz. Bu pozisyon, muhasebe evraklarının kayıt ve gönderim süreçlerini, demirbaş ve zimmet takibini, depo stok kontrollerini ve merkez muhasebe ekibiyle yürütülen işlemleri kapsar.\nGörev ve Sorumluluklar\nŞirket içinden ve dışından muhasebe birimine ulaşan evrakları şirket prosedürlerine uygun şekilde hazırlamak, kayıtlarını tamamlamak ve merkez ofise zamanında iletmek.\nDemirbaş kayıtlarını güncel tutmak"
   }
  },
  "pending": {}
