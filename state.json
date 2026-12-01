@@ -17202,6 +17202,74 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4494859515": {
+   "t": 1796139097.0231311,
+   "title": "Satın Alma Finansal Analist Yöneticisi",
+   "company": "Domino's Türkiye",
+   "url": "https://www.linkedin.com/jobs/view/4494859515/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494868300": {
+   "t": 1796139099.4068668,
+   "title": "SATIN ALMA VE MALZEME PLANLAMA SORUMLUSU",
+   "company": "D Shunt",
+   "url": "https://www.linkedin.com/jobs/view/4494868300/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "linkedin:4494870131": {
+   "t": 1796139135.8995044,
+   "title": "Tedarik Zinciri Uzmanı",
+   "company": "Vinzo Yangın Korunum Sistemleri Ltd. Şti.",
+   "url": "https://www.linkedin.com/jobs/view/4494870131/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494862412": {
+   "t": 1796139138.3390803,
+   "title": "Ön Muhasebe Uzmanı",
+   "company": "Pandastic Studio",
+   "url": "https://www.linkedin.com/jobs/view/4494862412/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "linkedin:4494853918": {
+   "t": 1796139140.615795,
+   "title": "Satın Alma ve İdari İşler",
+   "company": "Erdem Büro Mobilyaları San. Tic A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4494853918/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "linkedin:4487939707": {
+   "t": 1796139142.436664,
+   "title": "Software Engineer II with Accounting Experience",
+   "company": "Sezzle",
+   "url": "https://www.linkedin.com/jobs/view/4487939707/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496750821": {
+   "t": 1796139152.2065907,
+   "title": "Junior Full Stack Developer",
+   "company": "ElpaFix",
+   "url": "https://www.linkedin.com/jobs/view/4496750821/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -19045,19 +19113,24 @@
   "55e29655d2b25115": "linkedin:4494860423",
   "48c301e666bc02aa": "elemannet:4818071",
   "29c5aae5862e02a2": "elemannet:4818065",
-  "0b6600596349c6c3": "kariyernet:3999435"
+  "0b6600596349c6c3": "kariyernet:3999435",
+  "acacb29eae72a700": "linkedin:4494859515",
+  "afb4d76de810c5df": "linkedin:4494868300",
+  "804a6bc7194103a0": "linkedin:4494870131",
+  "135591fa8d6bdb8a": "linkedin:4494862412",
+  "6bbbd4d891480f56": "linkedin:4494853918",
+  "6563a4debaaf6398": "linkedin:4487939707",
+  "2ddb3a918b560614": "linkedin:4496750821"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796138191.0518453,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Karaman%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
-   "last_ok": 1796137285.9330423,
+   "last_run": 1796139097.0218174,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796139097.0218189,
    "alerted": false,
    "ctx": {
-    "cursor": 0,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 6
    }
   },
   "kariyernet": {
@@ -19089,10 +19162,10 @@
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796131965.5433989,
+   "last_run": 1796139154.830323,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796131965.5434,
+   "last_ok": 1796139154.8303244,
    "alerted": false,
    "ctx": {}
   }
@@ -19246,7 +19319,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 26
+   "rej_remote": 28
   }
  },
  "details": {
@@ -30263,6 +30336,91 @@
    "track_from": "title",
    "llm": {},
    "description": "GENEL NİTELİKLER\nÜniversitelerin İstatistik, Ekonometri, Mühendislik, İktisat veya İşletme bölümlerinden mezun,\nOfis programlarını ileri derecede kullanabilen, ilişkisel veri tabanı mantığına hakim,\nTercihen orta düzeyde İngilizce bilgisine sahip,\nBenzer pozisyonda minimum 3 yıl deneyimli,\nAnalitik düşünme ve problem çözme becerisi gelişmiş,\nDetaylara önem veren, titiz, dikkatli ve sistematik çalışma prensibine sahip,\nGelişime ve özverili çalışmaya açık,\nAnaliz, raporlama ve sunum konularında tecrübeli.\nİŞ TANIMI\nSatış Etkinlik ve Verimlilik Süreç Yönetiminin sağlanması, buna yönelik periyodik"
+  },
+  "linkedin:4494868300": {
+   "t": 1796139099.4069104,
+   "source": "linkedin",
+   "title": "SATIN ALMA VE MALZEME PLANLAMA SORUMLUSU",
+   "company": "D Shunt",
+   "location": "Gebze",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Direktör",
+   "track_from": "title",
+   "llm": {},
+   "description": "Trafo kazanı imalatı ve çelik konstrüksiyon sektöründe faaliyet gösteren firmamızın bünyesinde görevlendirilmek üzere Satın Alma ve Malzeme Planlama Sorumlusu arayışımız bulunmaktadır.\nİş Tanımı\nÜretim ihtiyaçları doğrultusunda malzeme ve satın alma planlamasının yapılması,\nÜretimden gelen taleplerin değerlendirilerek satın alma süreçlerinin yürütülmesi,\nHammadde, yarı mamul ve sarf malzeme stoklarının takip edilmesi,\nTedarikçilerden fiyat tekliflerinin alınması ve fiyat karşılaştırmalarının yapılması,\nSatın alma siparişlerinin oluşturulması ve termin süreçlerinin takip edilmesi,\nMalzemelerin "
+  },
+  "linkedin:4494862412": {
+   "t": 1796139138.3391166,
+   "source": "linkedin",
+   "title": "Ön Muhasebe Uzmanı",
+   "company": "Pandastic Studio",
+   "location": "Beşiktaş",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "📌\nEkibimize Katıl | Ön Muhasebe Uzmanı\nTürkiye'nin En Mutlu Ajansı (Happy Place to Work 2025 & 2026) olarak, büyüyen ekibimize finansal ve operasyonel süreçlerimizi uçtan uca yönetecek bir\nÖn Muhasebe Uzmanı\narıyoruz.\nÖn muhasebe işlemlerinden ödeme ve tahsilat süreçlerine kadar tüm finansal operasyonları bağımsız şekilde yürütecek, detaylara önem veren ve iş takibi güçlü bir ekip arkadaşı arıyoruz. 🧡\n🎯 Senden Beklediklerimiz\nÜniversitelerin ilgili ön lisans veya lisans bölümlerinden mezun,\nÖn muhasebe alanında en az 3 yıl deneyimli,\nÖn muhasebe süreçlerini uçtan uca bağımsız şekilde yürütebil"
+  },
+  "linkedin:4494853918": {
+   "t": 1796139140.6158392,
+   "source": "linkedin",
+   "title": "Satın Alma ve İdari İşler",
+   "company": "Erdem Büro Mobilyaları San. Tic A.Ş.",
+   "location": "Esenyurt",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "ERDEM BÜRO MOBİLYALARI SN.TİC. AŞ.\nMOBİLYA KOLTUK İMALATI YAPAN FİRMAMIZA SATINALMA VE İDARİ İŞLER SÜREÇLERİNDE GÖREVLENDİRMEK ÜZERE;GÜNLÜK OPERASYONLARIN ETKİN ŞEKİLDE YÜRÜTÜLMESİNE DESTEK  SAĞLAYACAK ,SAHA İŞLERİNİ TAKİP EDEBİLECEK VE SORUMLULUK BİLİNCİYLE HAREKET EDECEK SATINALMA VE İDARİ İŞLER PERSONELİ ARAYIŞIMIZ BULUNMAKTADIR.\nGÖREV VE SORUMLULUKLARI\n-ŞİRKET GÜNLÜK SATINALMA İHTİYAÇLARININ BELİRLENMESİ VE TEMİN SÜREÇLERİNİN YÜRÜTÜLMESİ,\n-TEDARİKÇİLERLE İLETİŞİME GEÇİLMESİ VE FİYAT TEKLİFLERİNİN ALINMASI, KARŞILAŞTIRILMASI VE SİPARİŞ SÜREÇLERİNİN TAKİP EDİLMESİ,\n-SATIN ALINAN ÜRÜN VE MALZ"
+  },
+  "linkedin:4487939707": {
+   "t": 1796139142.4367058,
+   "source": "linkedin",
+   "title": "Software Engineer II with Accounting Experience",
+   "company": "Sezzle",
+   "location": "İstanbul",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "The salary range for this role is $2,800 - $6,000\nper month (Gross in USD)\nAbout Sezzle{{{{~}}}}\nWith a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the fut"
+  },
+  "linkedin:4496750821": {
+   "t": 1796139152.2066264,
+   "source": "linkedin",
+   "title": "Junior Full Stack Developer",
+   "company": "ElpaFix",
+   "location": "İstanbul",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "ElpaFix – Junior Full-Stack Yazılım Geliştirici\nPozisyon bilgileri\n•\nDepartman:\nTeknoloji / Yazılım Geliştirme\n•\nSeviye:\nJunior (yeni mezun veya 1 yıl deneyimli)\n•\nÇalışma şekli:\nTam zamanlı\n•\nÇalışma modeli:\nOfis\n•\nLokasyon:\nİstanbul\nHakkımızda\nElpaFix, yenilenmiş cep telefonu, tablet, akıllı saat ve bilgisayar satan İstanbul merkezli bir teknoloji markasıdır. Satışlarımızı elpafix.com ve kurumsal satış kanalı üzerinden yürütüyor, kullanıcılardan cihaz alımı da yapıyoruz. Operasyonumuzu yöneten iç sistemleri, entegrasyonları ve otomasyonları kendi ihtiyaçlarımıza göre geliştiriyoruz.\nPozisyon"
   }
  },
  "pending": {}
