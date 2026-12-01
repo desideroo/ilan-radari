@@ -16779,6 +16779,16 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494834159": {
+   "t": 1796117482.498973,
+   "title": "Lojistik Süreç Geliştirme ve Veri Analizi Uzmanı",
+   "company": "Lastik Burada",
+   "url": "https://www.linkedin.com/jobs/view/4494834159/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -18577,17 +18587,18 @@
   "8e0538a9987d6fdc": "linkedin:4494827354",
   "2980fe4f8d34c7a4": "kariyernet:4607363",
   "c2163fe4f094fba4": "linkedin:4496273541",
-  "f1e9e63f4a95eaca": "linkedin:4494826312"
+  "f1e9e63f4a95eaca": "linkedin:4494826312",
+  "6ac1e6b3d6ed8685": "linkedin:4494834159"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796116611.4258149,
+   "last_run": 1796117480.6114569,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796116611.4258163,
+   "last_ok": 1796117480.611458,
    "alerted": false,
    "ctx": {
-    "cursor": 8
+    "cursor": 14
    }
   },
   "kariyernet": {
@@ -18619,10 +18630,10 @@
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796110281.5595057,
+   "last_run": 1796117485.3607981,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796110281.5595076,
+   "last_ok": 1796117485.3607998,
    "alerted": false,
    "ctx": {}
   }
@@ -18776,7 +18787,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 15
+   "rej_remote": 16
   }
  },
  "details": {
@@ -29431,6 +29442,23 @@
    "track_from": "description",
    "llm": {},
    "description": "JOB DESCRIPTION\nVerify the accuracy of invoices related to purchase orders by comparing prices, quantities, discounts, and tax information against the corresponding purchase orders.\nEnsure accurate, complete, and timely recording of verified invoices in the system.\nIdentify price discrepancies between invoices and purchase orders and resolve them in collaboration with the Procurement Department.\nSupport the verification of payment request documents, purchase orders, and quotation documents.\nAnalyze processing and waiting times related to purchase orders, deliveries, and invoicing, and contribu"
+  },
+  "linkedin:4494834159": {
+   "t": 1796117482.4990082,
+   "source": "linkedin",
+   "title": "Lojistik Süreç Geliştirme ve Veri Analizi Uzmanı",
+   "company": "Lastik Burada",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "Lojistik Süreç Geliştirme ve Veri Analizi Uzmanı\nLastikburada | İstanbul\nHakkımızda\nLastikburada olarak, lastik sektöründe perakende ve toptan satış faaliyetlerimizi, Türkiye genelindeki geniş dağıtım ağımız ve gelişen lojistik altyapımızla sürdürüyoruz.\nOperasyonel verimliliği artırmayı, süreçlerimizi sürekli geliştirmeyi ve veri odaklı yönetim anlayışımızı güçlendirmeyi hedefliyoruz.\nBu doğrultuda, lojistik operasyonlarımızın analiz edilmesi, performansının geliştirilmesi ve dijitalleşme çalışmalarına katkı sağlamak üzere\nLojistik Süreç Geliştirme ve Veri Analizi Uzmanı\narıyoruz.\nGenel Nitel"
   }
  },
  "pending": {}
