@@ -17117,6 +17117,82 @@
    "status": "dropped",
    "score": 35,
    "msg": null
+  },
+  "linkedin:4494867241": {
+   "t": 1796136389.5500216,
+   "title": "Kıdemli Yazılım Mühendisi",
+   "company": "Gizli",
+   "url": "https://www.linkedin.com/jobs/view/4494867241/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494849681": {
+   "t": 1796136389.5506384,
+   "title": "Senior Fraud Prevention Specialist 'Digital Channel Analytics'",
+   "company": "Yapı Kredi Teknoloji",
+   "url": "https://www.linkedin.com/jobs/view/4494849681/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494878042": {
+   "t": 1796136391.9060044,
+   "title": "Customer Analytics Specialist",
+   "company": "Toyota Türkiye Pazarlama ve Satış A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4494878042/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4489456898": {
+   "t": 1796136393.6512625,
+   "title": "Consulting & Analytics Graduate",
+   "company": "Visa",
+   "url": "https://www.linkedin.com/jobs/view/4489456898/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494840956": {
+   "t": 1796136395.702038,
+   "title": "Hazine Finansal Yapay Zeka Uygulamaları Uzman Yardımcısı / Uzmanı",
+   "company": "QNB Türkiye",
+   "url": "https://www.linkedin.com/jobs/view/4494840956/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494860423": {
+   "t": 1796136397.4155977,
+   "title": "Satış Gücü Etkinliği Uzmanı",
+   "company": "Santa Farma Pharmaceuticals",
+   "url": "https://www.linkedin.com/jobs/view/4494860423/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "elemannet:4818071": {
+   "t": 1796136445.994023,
+   "title": "Mutfak Görevlisi - Konya",
+   "company": "SODEXO",
+   "url": "https://www.eleman.net/is-ilani/mutfak-gorevlisi-konya-i4818071",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "elemannet:4818065": {
+   "t": 1796136448.3629584,
+   "title": "Temizlik Personeli - Konya",
+   "company": "SODEXO",
+   "url": "https://www.eleman.net/is-ilani/temizlik-personeli-konya-i4818065",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -18951,46 +19027,52 @@
   "e16662ad4cab5298": "linkedin:4494850989",
   "efb7030263958323": "linkedin:4494851903",
   "7fbc1d45cb5b6ea8": "kariyernet:4607769",
-  "a227494ccf7b90ae": "linkedin:4496622088"
+  "a227494ccf7b90ae": "linkedin:4496622088",
+  "7882d286df9c0b12": "linkedin:4494867241",
+  "01e6e29bb0ec3b15": "linkedin:4494849681",
+  "1e91a7ba2026c957": "linkedin:4494878042",
+  "b37cde67ab05ecc9": "linkedin:4489456898",
+  "5f79b02bba256184": "linkedin:4494840956",
+  "55e29655d2b25115": "linkedin:4494860423",
+  "48c301e666bc02aa": "elemannet:4818071",
+  "29c5aae5862e02a2": "elemannet:4818065"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796135491.053107,
-   "fails": 2,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Konya%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
-   "last_ok": 1796133709.3264353,
+   "last_run": 1796136389.549699,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796136389.5497005,
    "alerted": false,
    "ctx": {
-    "cursor": 8,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 14
    }
   },
   "kariyernet": {
-   "last_run": 1796133783.4595218,
+   "last_run": 1796136438.5429468,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796133783.459524,
+   "last_ok": 1796136438.5429482,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1796132824.9686158,
+   "last_run": 1796136443.4736202,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796132824.9686177,
+   "last_ok": 1796136443.4736218,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796132829.4951756,
+   "last_run": 1796136454.477275,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796132829.4951777,
+   "last_ok": 1796136454.4772758,
    "alerted": false,
    "ctx": {}
   },
@@ -19152,7 +19234,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 23
+   "rej_remote": 26
   }
  },
  "details": {
@@ -30101,6 +30183,74 @@
     "work_mode": "remote"
    },
    "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for an SAP EWM Consultant based in Turkey.\nWe are looking for an experienced SAP EWM Consultant to support the design, implementation, and optimisation of warehouse management solutions for international clients. In this role, you will contribute to the transformation of supply chain operations by translating complex business requirements into effective SAP solutions. You will be involved throughout the full project lifecycle, from initial requirements gathering and system configuration to testing, go-live, and ongoing support. Working closely with business stakeholders, IT teams, and other functional consultants, you will help ensure seamless integrations and reliable warehouse processes. You will join a multicultural, international consulting environment offering exposure to diverse projects and the latest SAP technologies. This opportunity is ideal for a proactive professional who enjoys solving operational challenges and developing their expertise in enterprise supply chain solutions.\nAccountabilities\nGather, analyse, and document business requirements related to warehouse management processes, translating them into appropriate SAP EWM solutions.\nDesign, configure, and implement SAP EWM functionalities covering inbound and outbound operations, internal warehouse processes, and physical inventory management.\nSupport the full implementation lifecycle, from solution design and configuration through testing, deployment, and post-go-live activities.\nConduct system testing and user acceptance testing (UAT), ensuring that solutions meet business requirements and perform as expected.\nDevelop functional specifications for custom developments, including enhancements, interfaces, and reports, and collaborate with technical teams on their delivery.\nProvide end-user training and prepare clear documentation covering SAP EWM processes, configurations, and operational procedures.\nTroubleshoot and resolve SAP EWM issues, providing ongoing functional support and identifying opportunities for system optimisation.\nCollaborate with business users, IT teams, and other functional consultants to ensure smooth integration with related systems and modules.\nParticipate in project planning, progress reporting, and coordination to ensure milestones are delivered on time and in line with client expectations.\nKeep up to date with SAP EWM developments, new fun"
+  },
+  "linkedin:4494878042": {
+   "t": 1796136391.9060457,
+   "source": "linkedin",
+   "title": "Customer Analytics Specialist",
+   "company": "Toyota Türkiye Pazarlama ve Satış A.Ş.",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "description",
+   "llm": {},
+   "description": "🚗 Career Opportunity at Toyota Turkey! 🚗\nToyota Turkey Marketing and Sales Inc. is an international distributor responsible for the marketing, sales, and after-sales services of Toyota and Lexus branded vehicles in the automotive sector.\nOur employee value proposition is \"We Respect We Kaizen!\", which reflects our two most important values,\n\"Respect for People\"\nand\n\"Kaizen\".\nThe common characteristics of Toyota employees who say\n\"We Respect We Kaizen!\"\nare as follows:\nLove job and do it with passion!\nWork with a smile and have fun!\nMake an effort to create happy environment!\nValue everyone for"
+  },
+  "linkedin:4489456898": {
+   "t": 1796136393.6512961,
+   "source": "linkedin",
+   "title": "Consulting & Analytics Graduate",
+   "company": "Visa",
+   "location": "Greater Istanbul",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "description",
+   "llm": {},
+   "description": "About Us\nVisa is a world leader in payments technology, facilitating transactions between consumers, merchants, financial institutions and government entities across more than 200 countries and territories, dedicated to uplifting everyone, everywhere by being the best way to pay and be paid.\nAt Visa, you'll have the opportunity to create impact at scale — tackling meaningful challenges, growing your skills and seeing your contributions impact lives around the world.\nJoin Visa and do work that matters – to you, to your community, and to the world. Progress starts with you.\nJob Description\nVisa "
+  },
+  "linkedin:4494840956": {
+   "t": 1796136395.7020802,
+   "source": "linkedin",
+   "title": "Hazine Finansal Yapay Zeka Uygulamaları Uzman Yardımcısı / Uzmanı",
+   "company": "QNB Türkiye",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "Hazine Finansal Yapay Zeka Uygulamaları Uzman Yardımcısı / Uzmanı\nHazine Bilanço Yönetimi\nBilanço Yönetimi, bankanın varlık ve yükümlülüklerini bütüncül bir bakışla yöneten birimdir. Faiz oranı ve likidite risklerinin yönetimi, fonlama yapısının planlanması, mevduat ve kredi fiyatlaması ile bilançonun kârlılık, risk ve sermaye dengesinin gözetilmesi birimin temel sorumlulukları arasındadır. Finansal Yapay Zeka birimi, Bilanço Yönetimi altında yer alır ve bu kararları destekleyen sistemleri geliştirir.\nFinansal Yapay Zekanın Rolü\nBirimimizin amacı, bilanço yönetiminde alınan kararların kalitesi"
+  },
+  "linkedin:4494860423": {
+   "t": 1796136397.415634,
+   "source": "linkedin",
+   "title": "Satış Gücü Etkinliği Uzmanı",
+   "company": "Santa Farma Pharmaceuticals",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "GENEL NİTELİKLER\nÜniversitelerin İstatistik, Ekonometri, Mühendislik, İktisat veya İşletme bölümlerinden mezun,\nOfis programlarını ileri derecede kullanabilen, ilişkisel veri tabanı mantığına hakim,\nTercihen orta düzeyde İngilizce bilgisine sahip,\nBenzer pozisyonda minimum 3 yıl deneyimli,\nAnalitik düşünme ve problem çözme becerisi gelişmiş,\nDetaylara önem veren, titiz, dikkatli ve sistematik çalışma prensibine sahip,\nGelişime ve özverili çalışmaya açık,\nAnaliz, raporlama ve sunum konularında tecrübeli.\nİŞ TANIMI\nSatış Etkinlik ve Verimlilik Süreç Yönetiminin sağlanması, buna yönelik periyodik"
   }
  },
  "pending": {}
