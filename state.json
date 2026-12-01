@@ -16856,6 +16856,35 @@
    "score": null,
    "msg": null,
    "why": "alan dışı meslek"
+  },
+  "linkedin:4494848005": {
+   "t": 1796126499.5686238,
+   "title": "Senior Data Engineer",
+   "company": "Avenga",
+   "url": "https://www.linkedin.com/jobs/view/4494848005/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4496278791": {
+   "t": 1796126501.9017801,
+   "title": "Business Analyst",
+   "company": "invent.ai",
+   "url": "https://www.linkedin.com/jobs/view/4496278791/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496719186": {
+   "t": 1796126503.721285,
+   "title": "Data & AI Engineer",
+   "company": "Circle Games",
+   "url": "https://www.linkedin.com/jobs/view/4496719186/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -18662,31 +18691,32 @@
   "b0b616ecb1447dd5": "kariyernet:4607317",
   "6646fbc51167aab3": "linkedin:4496274866",
   "a600e269d36c4c0f": "linkedin:4494840040",
-  "a7726254858b8b47": "linkedin:4494820955"
+  "a7726254858b8b47": "linkedin:4494820955",
+  "2a1273e7a944c358": "linkedin:4494848005",
+  "7e549522c41b5b94": "linkedin:4496278791",
+  "d794c63ff6b5c72d": "linkedin:4496719186"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796125585.7808516,
-   "fails": 3,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=ERP&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796122879.007509,
-   "alerted": true,
+   "last_run": 1796126498.040557,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796126499.5679688,
+   "alerted": false,
    "ctx": {
-    "cursor": 8,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 14
    }
   },
   "kariyernet": {
-   "last_run": 1796124728.8547933,
+   "last_run": 1796126547.0651414,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796124728.8547955,
+   "last_ok": 1796126547.0651438,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
@@ -18863,7 +18893,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 16
+   "rej_remote": 18
   }
  },
  "details": {
@@ -29603,6 +29633,40 @@
    "track_from": "title",
    "llm": {},
    "description": "Şirketimiz bünyesinde görevlendirilmek üzere \"\nMuhasebe ve İdari İşler Sorumlusu\n\" arayışımız bulunmaktadır.\nGörev ve Sorumluluklar\nGünlük muhasebe kayıtlarının takibi ve kontrolü\nCari hesap mutabakatlarının yapılması\nFatura, irsaliye ve diğer mali evrak süreçlerinin yönetilmesi\nBanka işlemleri ve ödeme planlarının takibi\nPersonel özlük dosyalarının düzenli tutulması\nSGK, İŞKUR ve ilgili resmi kurum süreçlerinin takibi\nSatın alma ve idari işler süreçlerine destek verilmesi\nAylık raporlamaların hazırlanması ve yönetime sunulması\nOfis yönetimi ve operasyonel süreçlerin koordinasyonu\nAranan Nitel"
+  },
+  "linkedin:4496278791": {
+   "t": 1796126501.9018147,
+   "source": "linkedin",
+   "title": "Business Analyst",
+   "company": "invent.ai",
+   "location": "Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Geçerli Değil",
+   "track_from": "title",
+   "llm": {},
+   "description": "We are invent.ai!\ninvent.ai\nis a fast-growing company providing AI-Decisioning for Inventory, Merchandising and Pricing Optimization Solutions to retailers around the world. This is an exciting time at\ninvent.ai\n, as we are growing our client base, our product portfolio, and our teams to revolutionize the supply chain planning industry.\nWe are a group of bright, kind, and goal-oriented people working together to make retail better. We take pride in what we do. As a provider of award-winning enterprise-AI SaaS solutions that serve a growing international business with customers across the U.S.,"
+  },
+  "linkedin:4496719186": {
+   "t": 1796126503.721321,
+   "source": "linkedin",
+   "title": "Data & AI Engineer",
+   "company": "Circle Games",
+   "location": "İstanbul",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Geçerli Değil",
+   "track_from": "title",
+   "llm": {},
+   "description": "At Circle Games, we believe that great games come from an obsession with the details and the people behind them. We build games with intention, giving every person the space, trust, and autonomy to do their best work.\nWe are looking for a\nData & AI Engineer\nto join our team. You will collect, store, process and analyze large volumes of game and marketing data, and use AI to turn that data into tools the team uses every day. You will work closely with game developers and marketing to do what’s best for our games.\nEvery team member has a real chance to contribute to the final product and make an"
   }
  },
  "pending": {}
