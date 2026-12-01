@@ -16634,6 +16634,25 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494200387": {
+   "t": 1796111184.1612134,
+   "title": "İnsan Kaynakları Operasyon Asistanı",
+   "company": "Toyzz Shop",
+   "url": "https://www.linkedin.com/jobs/view/4494200387/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "elemannet:4817528": {
+   "t": 1796111233.7276042,
+   "title": "Baskı Elemanı",
+   "company": "Butkon Asansör",
+   "url": "https://www.eleman.net/is-ilani/baski-elemani-i4817528",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -18417,44 +18436,46 @@
   "2e65923030af3d7d": "linkedin:4494818605",
   "b865399e3861eae0": "linkedin:4494814589",
   "410903066eaa48ca": "linkedin:4494828198",
-  "332a9e0dc2ceaa80": "linkedin:4496584862"
+  "332a9e0dc2ceaa80": "linkedin:4496584862",
+  "99779bc880fb16a4": "linkedin:4494200387",
+  "431b90dd257a0f36": "elemannet:4817528"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796110273.9614973,
+   "last_run": 1796111182.4192317,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796110273.9614992,
+   "last_ok": 1796111182.4192333,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 18
    }
   },
   "kariyernet": {
-   "last_run": 1796109398.7151601,
+   "last_run": 1796111226.4347026,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796109398.7151623,
+   "last_ok": 1796111226.4347043,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0
+    "cur_konya": 8,
+    "cur_remote": 4
    }
   },
   "elemannet": {
-   "last_run": 1796107608.2509625,
+   "last_run": 1796111231.8872645,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796107608.250964,
+   "last_ok": 1796111231.8872662,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796107612.6342697,
+   "last_run": 1796111241.788114,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796107612.634271,
+   "last_ok": 1796111241.7881157,
    "alerted": false,
    "ctx": {}
   },
@@ -29101,6 +29122,23 @@
    "track_from": "title",
    "llm": {},
    "description": "AI & Data Science Specialist\nİstanbul | Hibrit\n*Haftada 3 gün ofis\nİş Tanımı\nYapay zekâ, veri analitiği ve matematiksel optimizasyon alanlarında yenilikçi çözümler geliştirecek, büyük veri setleri üzerinde çalışarak iş süreçlerinin iyileştirilmesine katkı sağlayacak Yapay Zekâ ve Veri Analitiği Uzmanı arıyoruz.\nGörev ve Sorumluluklar\nİş birimlerinin ihtiyaçlarını analiz ederek yapay zekâ ve veri analitiği çözümlerine dönüştürmek.\nBüyük veri modellerini (LLM) kullanarak kurumsal uygulamalar ve iş akışı otomasyonları geliştirmek.\nRAG ve anlamsal arama yaklaşımlarını kullanarak veri ve sistemlere"
+  },
+  "linkedin:4494200387": {
+   "t": 1796111184.1612525,
+   "source": "linkedin",
+   "title": "İnsan Kaynakları Operasyon Asistanı",
+   "company": "Toyzz Shop",
+   "location": "Çayırova",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "Oyuncakların Keyifli Dünyasında Kariyer Yolculuğuna Hazır mısın?\n1985 yılında 60 m²’lik bir ofiste başlayan renkli hikayemiz, bugün 34.000 m²’lik modern merkezimiz, 200’ün üzerinde tedarikçi firmamız, 30’dan fazla özel markamız ve 2.000’i aşkın çalışma arkadaşımızla büyümeye devam ediyor.\n11.000 m²’lik fabrikamız, 28.000 m²’lik depomuz ve Toyzzshop.com dahil olmak üzere 250’nin üzerinde mağazamızla Türkiye’nin 63, Kıbrıs ve Kosova'nın 3 farklı şehrinde çocuklara oyuncaklarla dolu neşeli anlar sunuyoruz.\nBiz oyuncakla mutlu olan ve mutlu eden bir aileyiz.\nSen de enerjini çocukların hayal gücünd"
   }
  },
  "pending": {}
