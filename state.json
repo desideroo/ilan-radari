@@ -18223,40 +18223,42 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796092278.7234333,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1796093185.892041,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=business+intelligence&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
    "last_ok": 1796092278.7234344,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 18,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
-   "last_run": 1796091395.1912246,
+   "last_run": 1796093230.0552769,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796091395.1912267,
+   "last_ok": 1796093230.055279,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
-   "last_run": 1796089615.8627422,
+   "last_run": 1796093235.7446582,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796089615.862744,
+   "last_ok": 1796093235.7446604,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796089620.5782738,
+   "last_run": 1796093241.9671974,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796089620.5782747,
+   "last_ok": 1796093241.9671984,
    "alerted": false,
    "ctx": {}
   },
