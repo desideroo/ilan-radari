@@ -18666,13 +18666,13 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796124686.7938638,
-   "fails": 2,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=test+engineer&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
+   "last_run": 1796125585.7808516,
+   "fails": 3,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=ERP&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
    "last_ok": 1796122879.007509,
-   "alerted": false,
+   "alerted": true,
    "ctx": {
-    "cursor": 2,
+    "cursor": 8,
     "first_run": false,
     "all_keywords": false
    }
@@ -18690,18 +18690,18 @@
    }
   },
   "elemannet": {
-   "last_run": 1796121997.1356053,
+   "last_run": 1796125593.315513,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796121997.1356068,
+   "last_ok": 1796125593.3155143,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796122002.7533126,
+   "last_run": 1796125598.738688,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796122002.7533135,
+   "last_ok": 1796125598.7386894,
    "alerted": false,
    "ctx": {}
   },
