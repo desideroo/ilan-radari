@@ -16474,6 +16474,15 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "kariyernet:4607182": {
+   "t": 1796104017.421377,
+   "title": "Kısmi Zamanlı Platform Tester (Engelli)",
+   "company": "Turkcell Global Bilgi",
+   "url": "https://www.kariyer.net/is-ilani/turkcell-global-bilgi-kismi-zamanli-platform-tester-engelli-4607182",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -18240,44 +18249,45 @@
   "f81ab4b99376f6d8": "linkedin:4470004359",
   "94cf60d10b0cfdbc": "kariyernet:4597710",
   "ee259f76102451d0": "linkedin:4496560944",
-  "bc65a68d2827c77d": "linkedin:4494815338"
+  "bc65a68d2827c77d": "linkedin:4494815338",
+  "15d38db1b09c8fc1": "kariyernet:4607182"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796103099.7895272,
+   "last_run": 1796103973.6383903,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796103099.7895286,
+   "last_ok": 1796103973.6383917,
    "alerted": false,
    "ctx": {
-    "cursor": 4
+    "cursor": 10
    }
   },
   "kariyernet": {
-   "last_run": 1796102201.3808374,
+   "last_run": 1796104017.4187644,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796102201.380839,
+   "last_ok": 1796104017.4187658,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
-   "last_run": 1796100418.7809563,
+   "last_run": 1796104023.5473826,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796100418.7809577,
+   "last_ok": 1796104023.5473838,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796100423.4888098,
+   "last_run": 1796104029.3755236,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796100423.4888108,
+   "last_ok": 1796104029.3755248,
    "alerted": false,
    "ctx": {}
   },
