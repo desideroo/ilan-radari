@@ -16455,6 +16455,25 @@
    "score": null,
    "msg": null,
    "why": "alan dışı meslek"
+  },
+  "linkedin:4496560944": {
+   "t": 1796099484.2504423,
+   "title": "Forward Deployed Engineer",
+   "company": "Metric Maestro",
+   "url": "https://www.linkedin.com/jobs/view/4496560944/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494815338": {
+   "t": 1796099486.5222552,
+   "title": "Trafik Mühendisi",
+   "company": "ISSD Bilişim Elektronik A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4494815338/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -18219,17 +18238,19 @@
   "73214d0900dec53f": "linkedin:4494536381",
   "a6cd99c010000985": "linkedin:4487323559",
   "f81ab4b99376f6d8": "linkedin:4470004359",
-  "94cf60d10b0cfdbc": "kariyernet:4597710"
+  "94cf60d10b0cfdbc": "kariyernet:4597710",
+  "ee259f76102451d0": "linkedin:4496560944",
+  "bc65a68d2827c77d": "linkedin:4494815338"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796098592.660939,
+   "last_run": 1796099481.784081,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796098592.6609402,
+   "last_ok": 1796099481.7840827,
    "alerted": false,
    "ctx": {
-    "cursor": 14
+    "cursor": 0
    }
   },
   "kariyernet": {
@@ -18418,7 +18439,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 1
+   "rej_remote": 2
   }
  },
  "details": {
@@ -28767,6 +28788,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Aday Kriterleri: Tecrübe: 1 - 3 yıl arası; Eğitim Seviyesi: Lise(Mezun), Ön Lisans(Öğrenci), Ön Lisans(Mezun), Üniversite(Mezun)\n\nALOSBİ (ALİAĞA KİMYA İHTİSAS VE KARMA ORGANİZE SANAYİ BÖLGESİ) 'de kurulu Alüminyum geri dönüşüm ve döküm tesisimizde  görevlendirilmek üzere, İndiksiyon Ocağında  çalışabilecek\nAlüminyum Döküm Ustası arıyoruz.\nGenel Nitelikler\nAlüminyum Ergitme ve döküm konusunda Deneyimli\nİndiksiyon Ocağı Kullanımı konusunda tecrübeli,\nAlüminyum alaşımları ve seri bilgisine sahip,\nAlaşım hazırlama ,kimyasal analiz ve metal kompoziyonu takibi yapabilen\nErgitme ,cüruf alma ,gaz gide"
+  },
+  "linkedin:4496560944": {
+   "t": 1796099484.250476,
+   "source": "linkedin",
+   "title": "Forward Deployed Engineer",
+   "company": "Metric Maestro",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "description",
+   "llm": {},
+   "description": "About Metric Maestro\nMetric Maestro is the measurement layer for security. We help CISOs turn data from their security tools into clear KPIs and risk indicators that boards and executives can act on. Customers run it in their own environment, and we work with enterprises across Turkey and the GCC.\nStart measuring this week. Automate as you go.\nThe role\nYou'll be the engineer customers know by name. You'll own every engagement from the first proof of concept to steady operation: installing the platform, connecting it to the customer's security stack, agreeing with their security leaders what to"
   }
  },
  "pending": {}
