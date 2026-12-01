@@ -16587,6 +16587,53 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494819380": {
+   "t": 1796110273.9620008,
+   "title": "Senior Backend Software Engineer - Delivery Domain",
+   "company": "StartupHeroes",
+   "url": "https://www.linkedin.com/jobs/view/4494819380/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494818605": {
+   "t": 1796110273.9623835,
+   "title": "Solutions Architect",
+   "company": "Pluxee Türkiye",
+   "url": "https://www.linkedin.com/jobs/view/4494818605/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494814589": {
+   "t": 1796110273.9628978,
+   "title": "Müşteri Analitiği ve Kampanya Yönetimi Uzmanı / Kıdemli Uzmanı",
+   "company": "Eminevim",
+   "url": "https://www.linkedin.com/jobs/view/4494814589/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494828198": {
+   "t": 1796110276.2144217,
+   "title": "Fullstack .Net Developer",
+   "company": "Kafein Technology Solutions",
+   "url": "https://www.linkedin.com/jobs/view/4494828198/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496584862": {
+   "t": 1796110278.6765342,
+   "title": "AI & Data Science Specialist | Hibrit",
+   "company": "Tein Technology",
+   "url": "https://www.linkedin.com/jobs/view/4496584862/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -18365,17 +18412,22 @@
   "d0d8478a8cb83c13": "linkedin:4494812657",
   "b3b3284e6e25e517": "linkedin:4494825077",
   "7b92c327b7fd90eb": "linkedin:4494819358",
-  "f803d74fb599262d": "linkedin:4496593671"
+  "f803d74fb599262d": "linkedin:4496593671",
+  "82021521865e7536": "linkedin:4494819380",
+  "2e65923030af3d7d": "linkedin:4494818605",
+  "b865399e3861eae0": "linkedin:4494814589",
+  "410903066eaa48ca": "linkedin:4494828198",
+  "332a9e0dc2ceaa80": "linkedin:4496584862"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796109356.6234257,
+   "last_run": 1796110273.9614973,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796109356.6234274,
+   "last_ok": 1796110273.9614992,
    "alerted": false,
    "ctx": {
-    "cursor": 6
+    "cursor": 12
    }
   },
   "kariyernet": {
@@ -18407,10 +18459,10 @@
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796103103.0764067,
+   "last_run": 1796110281.5595057,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796103103.0764084,
+   "last_ok": 1796110281.5595076,
    "alerted": false,
    "ctx": {}
   }
@@ -18564,7 +18616,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 6
+   "rej_remote": 8
   }
  },
  "details": {
@@ -29015,6 +29067,40 @@
    "track_from": "title",
    "llm": {},
    "description": "QUALIFICATIONS AND JOB DESCRIPTION\nEkin is a 28-year young technology company operating in 40 countries with a growing team of 250+ people. We are shaping the future of smart cities and public safety with cutting-edge AI technologies.\nQUALIFICATIONS\nBachelor's degree in Computer Engineering, Software Engineering or a related field,\nMinimum 2 years of professional experience in software development,\nHands-on experience with at least one of the following: Node.js, NestJS, Angular, React or Next.js,\nKnowledge of NoSQL databases, particularly MongoDB; hands-on experience is a plus,\nFamiliarity wit"
+  },
+  "linkedin:4494828198": {
+   "t": 1796110276.2144675,
+   "source": "linkedin",
+   "title": "Fullstack .Net Developer",
+   "company": "Kafein Technology Solutions",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "📌\nWho Are We?\nSince 2005, Kafein Technology Solutions has been delivering services, solutions, and products to meet the software and technology management needs of its national and international customers in the technology, banking, telecommunications, tourism, services, retail, and insurance sectors. The company has successfully implemented projects in areas such as mobile payment systems, e-commerce, and telecommunications, as well as advanced fields like big data analytics, KVKK compliance, cybersecurity, and mobile application development. These projects are utilized by leading institution"
+  },
+  "linkedin:4496584862": {
+   "t": 1796110278.676582,
+   "source": "linkedin",
+   "title": "AI & Data Science Specialist | Hibrit",
+   "company": "Tein Technology",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "AI & Data Science Specialist\nİstanbul | Hibrit\n*Haftada 3 gün ofis\nİş Tanımı\nYapay zekâ, veri analitiği ve matematiksel optimizasyon alanlarında yenilikçi çözümler geliştirecek, büyük veri setleri üzerinde çalışarak iş süreçlerinin iyileştirilmesine katkı sağlayacak Yapay Zekâ ve Veri Analitiği Uzmanı arıyoruz.\nGörev ve Sorumluluklar\nİş birimlerinin ihtiyaçlarını analiz ederek yapay zekâ ve veri analitiği çözümlerine dönüştürmek.\nBüyük veri modellerini (LLM) kullanarak kurumsal uygulamalar ve iş akışı otomasyonları geliştirmek.\nRAG ve anlamsal arama yaklaşımlarını kullanarak veri ve sistemlere"
   }
  },
  "pending": {}
