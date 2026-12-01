@@ -17391,6 +17391,35 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4488385684": {
+   "t": 1796150796.8890173,
+   "title": "S/4HANA Credit Management Solution Architect",
+   "company": "Talan",
+   "url": "https://www.linkedin.com/jobs/view/4488385684/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4494875966": {
+   "t": 1796150806.225309,
+   "title": "Sistem ve Network Uzmanı",
+   "company": "CSL Teknoloji",
+   "url": "https://www.linkedin.com/jobs/view/4494875966/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494871065": {
+   "t": 1796150815.1948824,
+   "title": "Muhasebe Personeli",
+   "company": "Erdem Büro Mobilyaları San. Tic A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4494871065/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
   }
  },
  "dedupe": {
@@ -19254,44 +19283,47 @@
   "f2504e9cd0e8598f": "linkedin:4479963574",
   "655a5b4b4063984f": "linkedin:4496632253",
   "92b0ac073bd5eb77": "linkedin:4496622755",
-  "de3dc15e8739d516": "linkedin:4494853930"
+  "de3dc15e8739d516": "linkedin:4494853930",
+  "75077db996ce6eed": "linkedin:4488385684",
+  "248f6d0ea07f0d08": "linkedin:4494875966",
+  "a98e51a963b42860": "linkedin:4494871065"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796149899.4263382,
+   "last_run": 1796150796.8881984,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796149899.4263399,
+   "last_ok": 1796150796.8882003,
    "alerted": false,
    "ctx": {
-    "cursor": 18
+    "cursor": 4
    }
   },
   "kariyernet": {
-   "last_run": 1796149036.538939,
+   "last_run": 1796150854.9901583,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796149036.5389407,
+   "last_ok": 1796150854.99016,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0
+    "cur_konya": 8,
+    "cur_remote": 4
    }
   },
   "elemannet": {
-   "last_run": 1796147212.3014066,
+   "last_run": 1796150860.4885502,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796147212.3014083,
+   "last_ok": 1796150860.4885511,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796147218.5288274,
+   "last_run": 1796150865.5752256,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796147218.5288284,
+   "last_ok": 1796150865.5752263,
    "alerted": false,
    "ctx": {}
   },
@@ -19453,7 +19485,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 31
+   "rej_remote": 32
   }
  },
  "details": {
@@ -30654,6 +30686,40 @@
    "track_from": "title",
    "llm": {},
    "description": "We are invent.ai!\ninvent.ai\nis a fast-growing company providing AI-Decisioning for Inventory, Merchandising and Pricing Optimization Solutions to retailers around the world. This is an exciting time at\ninvent.ai\n, as we are growing our client base, our product portfolio, and our teams to revolutionize the supply chain planning industry.\nWe are a group of bright, kind, and goal-oriented people working together to make retail better. We take pride in what we do. As a provider of award-winning enterprise-AI SaaS solutions that serve a growing international business with customers across the U.S.,"
+  },
+  "linkedin:4494875966": {
+   "t": 1796150806.225346,
+   "source": "linkedin",
+   "title": "Sistem ve Network Uzmanı",
+   "company": "CSL Teknoloji",
+   "location": "Çekmeköy",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "Sistem ve Network Uzmanı Arıyoruz\nBüyümekte olan şirketimize\nkesintisiz ve kaliteli teknik destek anlayışıyla\nkatkı sağlayacak,\nSistem ve Network Destek Uzmanı\npozisyonunda çalışacak bir takım arkadaşı arıyoruz.\nAranan Nitelikler\nAlanında\nen az 1 yıl deneyim\nsahibi,\nTercihen\nsanallaştırma ürünleri\n(VMware, Hyper-V, KVM vb.) hakkında bilgi sahibi veya deneyimli,\nWindows Server\nve servisleri (AD, File Server, Exchange vb.) konusunda kurulum, migration gibi işlemleri gerçekleştirebilecek bilgi ve deneyime sahip,\nTercihen\nLinux sistemler\nhakkında bilgi sahibi,\nTemel network\nbilgisine sahip ve netw"
+  },
+  "linkedin:4494871065": {
+   "t": 1796150815.1949272,
+   "source": "linkedin",
+   "title": "Muhasebe Personeli",
+   "company": "Erdem Büro Mobilyaları San. Tic A.Ş.",
+   "location": "Esenyurt",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "MUHASEBE PERSONELİ ARIYORUZ.\nMOBİLYA VE DEKORASYON SEKTÖRÜNDE FAALİYET GÖSTEREN FİRMAMIZIN MUHASEBE DEPERTMANINDA GÖREVLENDİRİLMEK ÜZERE MUHASEBE PERSONELİ ARAYIŞIMIZ BULUNMAKTADIR.\nGENEL NİTELİKLER;\n-ÜNİVERSİTELERİN İLGİLİ BÖLÜMLERİNDEN MEZUN (İŞLETME -İKTİSAT-MUHASEBE)\n-EN AZ 3 YIL MUHASEBE TECRÜBESİ OLAN\n-GENEL MUHASEBE VE ÖN MUHASEBE SÜREÇLERİNE HAKİM\n-MİCRO MUHASEBE PROGRAMLARINI AKTİF KULLANABİLEN\n-İHRACAT İŞLEMLERİ KONUSUNDA DENEYİMLİ\n-(GÜMRÜK BEYANNAMESİ, İHRACAT FATURASI, NAVLUN, DÖVİZLİ İŞLEMLER, MUHASEBELEŞTİRME)\n-E-FATURA, E-ARŞİV,E-İRSALİYE UYGULAMALARINA HAKİM\n-FATURA ,İRSALİYE,C"
   }
  },
  "pending": {}
