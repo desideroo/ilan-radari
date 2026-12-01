@@ -19322,13 +19322,13 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796165179.4569788,
+   "last_run": 1796166099.9674149,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796165179.4569805,
+   "last_ok": 1796166099.9674163,
    "alerted": false,
    "ctx": {
-    "cursor": 0
+    "cursor": 6
    }
   },
   "kariyernet": {
@@ -19521,40 +19521,6 @@
   }
  },
  "details": {
-  "linkedin:4444916955": {
-   "t": 1794956486.423917,
-   "source": "linkedin",
-   "title": "Kasko & Filo Yönetimi Uzmanı/Uzman Yardımcısı",
-   "company": "AXA Türkiye",
-   "location": "Greater Istanbul",
-   "work_mode": "Uzaktan",
-   "posted": "2026-11-16",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "2+ yıl deneyim",
-   "warnings": [],
-   "seniority": "Geçerli Değil",
-   "track_from": "description",
-   "llm": {},
-   "description": "Dünyada AXA\nAXA, dünyanın önde gelen sigorta şirketlerinden biri olarak 51 ülkede 145.000’den fazla çalışanıyla 93 milyon müşterisine hizmet veriyor. İnsanlığın gelişmesi adına değerli olanı koruma misyonu,\n“İlerlemek için Önemsiyor & Cesaretlendiriyoruz”\ninsan stratejisi ile çalışanlar, müşteriler ve toplum için değerli olanı empati odağı ile güvence altına alıyor; yenilik, cesaret ve gelişim odaklı adımlar atıyor. Hasar ödemesinin ötesine geçerek müşterilerin çözüm ortağı olma vizyonuyla geleceği risk olarak görmekten çıkarıyor; teknolojisini sürekli geliştirerek sigortacılığın geleceğini ta"
-  },
-  "linkedin:4491133981": {
-   "t": 1794956488.2626793,
-   "source": "linkedin",
-   "title": "BÜTÇE RAPORLAMA UZMANI",
-   "company": "Yeniköy Kemerköy Elektrik Üretim ve Ticaret A.Ş.",
-   "location": "Milas",
-   "work_mode": "",
-   "posted": "2026-11-17",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Uzman",
-   "track_from": "",
-   "llm": {},
-   "description": "Kemerköy ile Yeniköy Termik Santralleri'nin 18.04.2014 tarihinde özelleştirme ihalesi gerçekleştirilmiş olup, IC Enerji-LİMAK Enerji tarafından 23 Aralık 2014 tarihi itibari ile işletilmek üzere devralınmıştır. Yeniköy Termik Santrali 2 ünitesi ile 420 MW ve Kemerköy Termik Santrali de 3 ünitesi ile 699 MW olmak üzere toplamda 1119 MW kurulu gücü ile Türkiye’nin elektrik ihtiyacının yaklaşık %2,19'unu karşılayan Yeniköy-Kemerköy Elektrik Üretim ve Ticaret A.Ş. Ege Bölgesi’nde yer alan önemli bir ekonomik faktördür. Teknik ve çevre standartlarına uygun olarak işletilmekte olan santralin yanı sı"
-  },
   "kariyernet:4587993": {
    "t": 1794960127.3828297,
    "source": "kariyernet",
