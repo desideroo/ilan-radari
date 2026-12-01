@@ -16568,6 +16568,25 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4494819358": {
+   "t": 1796109356.6240451,
+   "title": "Kurumsal Satış Danışmanı – ERP ve Yapay Zekâ Çözümleri",
+   "company": "Panda",
+   "url": "https://www.linkedin.com/jobs/view/4494819358/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4496593671": {
+   "t": 1796109359.133644,
+   "title": "Full Stack Engineer",
+   "company": "Ekin Smart City",
+   "url": "https://www.linkedin.com/jobs/view/4496593671/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -18344,29 +18363,31 @@
   "1d2e76f2f58dad29": "kariyernet:4607212",
   "b3bde28fd61ca0bf": "linkedin:4485097319",
   "d0d8478a8cb83c13": "linkedin:4494812657",
-  "b3b3284e6e25e517": "linkedin:4494825077"
+  "b3b3284e6e25e517": "linkedin:4494825077",
+  "7b92c327b7fd90eb": "linkedin:4494819358",
+  "f803d74fb599262d": "linkedin:4496593671"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796108514.7577093,
+   "last_run": 1796109356.6234257,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796108514.757711,
+   "last_ok": 1796109356.6234274,
    "alerted": false,
    "ctx": {
-    "cursor": 0
+    "cursor": 6
    }
   },
   "kariyernet": {
-   "last_run": 1796107599.1540084,
+   "last_run": 1796109398.7151601,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796107599.1540103,
+   "last_ok": 1796109398.7151623,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
@@ -18543,7 +18564,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 5
+   "rej_remote": 6
   }
  },
  "details": {
@@ -28977,6 +28998,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Aday Kriterleri: Tecrübe: 3 - 5 yıl arası; Eğitim Seviyesi: Üniversite(Mezun), Yüksek Lisans(Öğrenci), Yüksek Lisans(Mezun)\n\nOdak Kodlama Hakkında\nOdak Kodlama Sistemleri, 1998 yılından bu yana endüstriyel kodlama ve markalama teknolojileri alanında faaliyet göstermekte; ürün satışı, kiralama, teknik servis ve sarf malzeme çözümleriyle endüstriyel üretim yapan firmalara hizmet vermektedir.\nTürkiye ve yakın coğrafyada faaliyetlerini sürdüren şirketimizin büyüyen satış organizasyonunda, aşağıda belirtilen bölgelerden birinde görevlendirilmek üzere “Saha Satış Uzmanı” arıyoruz:\nİstanbul\nBursa\nAnk"
+  },
+  "linkedin:4496593671": {
+   "t": 1796109359.1336777,
+   "source": "linkedin",
+   "title": "Full Stack Engineer",
+   "company": "Ekin Smart City",
+   "location": "Ankara, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "QUALIFICATIONS AND JOB DESCRIPTION\nEkin is a 28-year young technology company operating in 40 countries with a growing team of 250+ people. We are shaping the future of smart cities and public safety with cutting-edge AI technologies.\nQUALIFICATIONS\nBachelor's degree in Computer Engineering, Software Engineering or a related field,\nMinimum 2 years of professional experience in software development,\nHands-on experience with at least one of the following: Node.js, NestJS, Angular, React or Next.js,\nKnowledge of NoSQL databases, particularly MongoDB; hands-on experience is a plus,\nFamiliarity wit"
   }
  },
  "pending": {}
