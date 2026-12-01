@@ -16808,6 +16808,25 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "kariyernet:4319163": {
+   "t": 1796121136.1475527,
+   "title": "Üretim Uzman Yardımcısı",
+   "company": "İlko İlaç San. ve Tic. A.Ş.",
+   "url": "https://www.kariyer.net/is-ilani/ilko-ilac-san-ve-tic-a-s-uretim-uzman-yardimcisi-4319163",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "kariyernet:4607317": {
+   "t": 1796121140.420016,
+   "title": "Anketör",
+   "company": "SEDAR ARAŞTIRMA DANIŞMANLIK TELEKOMÜNİKASYON ORGANİZASYON REKLAMCILIK GIDA TEMİZLİK TİCARET LİMİTED ŞİRKETİ",
+   "url": "https://www.kariyer.net/is-ilani/sedar-arastirma-danismanlik-telekomunikasyon-organ-anketor-4607317",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -18609,29 +18628,31 @@
   "f1e9e63f4a95eaca": "linkedin:4494826312",
   "6ac1e6b3d6ed8685": "linkedin:4494834159",
   "3c1641152fb560a3": "linkedin:4496348124",
-  "03002fb6364fa0f0": "kariyernet:4516282"
+  "03002fb6364fa0f0": "kariyernet:4516282",
+  "7da12f5b304ed02a": "kariyernet:4319163",
+  "b0b616ecb1447dd5": "kariyernet:4607317"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796120175.6690001,
+   "last_run": 1796121088.9071512,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796120175.6690018,
+   "last_ok": 1796121088.9071527,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 18
    }
   },
   "kariyernet": {
-   "last_run": 1796119335.273802,
+   "last_run": 1796121132.2658918,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796119335.273804,
+   "last_ok": 1796121132.2658932,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
@@ -29497,6 +29518,23 @@
    "track_from": "title",
    "llm": {},
    "description": "KONUM: İKİTELLİ / OSB TRİKO CENTER.\n\"\nBÖLGEYE YAKIN İKAMET VE ULAŞIM SORUNU OLMAYAN ADAYLAR DEĞERLENDİRİLECEKTİR\n.\"\nKURUMSAL KÜLTÜRE SAHİP, İLETİŞİME ÖNEM VEREN ÖN MUHASEBE TECRÜBESİ OLAN\n35 YAŞ SINIRI.\nE-ARŞİV-E-FATURA SİSTEMİNE HAKİM.\nLUCANET MUHASEBE PROGRAMINI İYİ BİLEN.\nMICROSOFT OFFICE PROGRAMINA HAKİM.\nİŞ TAKİBİ KONUSUNDA SORUNSUZ.\nGÜNLÜK MUHASEBE KAYITLARININ YAPILMASI KONUSUNDA AKSAKLIK OLMAYACAK ŞEKİLDE ÇALIŞAN.\nTEK DÜZEN HESAP PLANINA VAKIF.\nCARİ TAHSİLAT TAKİBİ ve MÜTABAKAT YÖNETİMİ.,\nEKİP ÇALIŞMASINA UYUMLU."
+  },
+  "kariyernet:4319163": {
+   "t": 1796121136.1475868,
+   "source": "kariyernet",
+   "title": "Üretim Uzman Yardımcısı",
+   "company": "İlko İlaç San. ve Tic. A.Ş.",
+   "location": "Konya",
+   "work_mode": "İş Yerinde",
+   "posted": "1 saat",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "",
+   "track_from": "title",
+   "llm": {},
+   "description": "Aday Kriterleri: Tecrübe: En çok 5 yıl tecrübeli; Eğitim Seviyesi: Üniversite(Mezun), Yüksek Lisans(Öğrenci), Yüksek Lisans(Mezun)\n\nİLKO İlaç olarak, 50 yılı aşkın köklü birikim ve tecrübemiz; yenilikçi Ar-Ge ile üretim altyapımız, biyoteknoloji, high potent ürünler ile tüketici sağlığı alanlarındaki faaliyetlerimiz, sağlık ve insan odaklı, güvenilir, sürdürülebilir çözümlerimiz ile bilimi üretime, üretimi topluma taşıyor, Türkiye’de ve dünyada daha sağlıklı yarınlar için çalışıyor ve sizleri bu ailenin kıymetli bir parçası olmaya davet ediyoruz.\nGENEL NİTELİKLER\n·Üniversitelerin Kimya, Kimya "
   }
  },
  "pending": {}
