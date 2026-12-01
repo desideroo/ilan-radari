@@ -17288,6 +17288,25 @@
    "status": "dropped",
    "score": 10,
    "msg": null
+  },
+  "linkedin:4496771132": {
+   "t": 1796140900.9539676,
+   "title": "Satış Elemanı",
+   "company": "Anew Clinic",
+   "url": "https://www.linkedin.com/jobs/view/4496771132/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "linkedin:4494808964": {
+   "t": 1796140903.3091846,
+   "title": "Kalite Uzmanı-4",
+   "company": "ALTAY Yazılım Savunma Endüstriyel Sanayi ve Ticaret Anonim Şirketi",
+   "url": "https://www.linkedin.com/jobs/view/4494808964/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -19140,19 +19159,19 @@
   "6563a4debaaf6398": "linkedin:4487939707",
   "2ddb3a918b560614": "linkedin:4496750821",
   "12b9d0333b7a669a": "kariyernet:2410097",
-  "e83cc7fc8c985e54": "kariyernet:4607832"
+  "e83cc7fc8c985e54": "kariyernet:4607832",
+  "b74664b7dd44f217": "linkedin:4496771132",
+  "eeb4ba138f4bc0e0": "linkedin:4494808964"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796139994.0236573,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=veri+analisti&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796139097.0218189,
+   "last_run": 1796140899.0098288,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796140899.0098305,
    "alerted": false,
    "ctx": {
-    "cursor": 12,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 18
    }
   },
   "kariyernet": {
@@ -30474,6 +30493,23 @@
     "work_mode": "onsite"
    },
    "description": "Aday Kriterleri: Tecrübe: 1 - 10 yıl arası; Eğitim Seviyesi: Üniversite(Mezun), Yüksek Lisans(Mezun); Askerlik Durumu: Yapıldı; Yabancı Dil: İngilizce(Okuma : Orta, Yazma : Orta, Konuşma : Orta); Ehliyet: B sınıfı\n\nŞimşek Bisküvi ve Gıda San. A.Ş., 1996 yılında Karaman’da kurulmuş, bisküvi, çikolata, kek, gofret, kraker ve kruvasan gibi gıda ve atıştırmalık ürünlerinin üretim ve satışını gerçekleştiren bir şirkettir. Karaman Organize Sanayi Bölgesi’ndeki modern tesislerinde, kalite ve gıda güvenliğini esas alarak üretim yapar; ISO 9001 ve ISO 22000 belgelerine sahiptir. Ürünlerini yurt içi ve yurt dışı pazarlara sunan şirket, teknolojiye ve sürekli iyileştirmeye odaklı yaklaşımıyla büyüyen bir organizasyon olarak faaliyetlerini sürdürmektedir.\nGıda üretimi sektöründe faaliyet gösteren fabrikamızın İhracat Departmanı bünyesinde görevlendirilmek üzere ihracat operasyonları ve gümrükleme süreçlerinde deneyimli ekip arkadaşları arıyoruz.\nGenel Nitelikler\nÜniversitelerin tercihen İşletme, Dış Ticaret, Uluslararası Ticaret, Lojistik, İktisat, Uluslararası İlişkiler veya ilgili lisans / önlisans bölümlerinden mezun,\nİthalat ve/veya ihracat operasyonlarında en az 1–5 yıl deneyimli,\nİthalat, ihracat, dış ticaret ve gümrük mevzuatı hakkında bilgi sahibi,\nIncoterms teslim ve ödeme şekilleri, uluslararası nakliye ve lojistik süreçlerine hâkim,\nİhracat işlemleri\nne ait operasyon akışına hâkim,\nMS Office programlarını, özellikle\nExcel / MS Office / SAP\netkin kullanabilen,\nAnalitik düşünme, problem çözme ve raporlama becerileri gelişmiş,\nTakım çalışmasına yatkın, iletişim yönü güçlü, iş takibi ve zaman yönetimi kuvvetli,\nDetaylara önem veren, sonuç ve çözüm odaklı çalışma anlayışına sahip.\nErkek adaylar için askerlik görevini tamamlamış ve B sınıfı ehliyeti olan\nİş Tanımı\nİthalat ve ihracat evraklarının şirket prosedürlerine ve mevzuata uygun şekilde hazırlanması, kontrol edilmesi ve ilgili taraflarla paylaşmak,\nGümrük müşavirleri, lojistik firmaları ve nakliye şirketleri ile gümrükleme, nakliye ve sevkiyat süreçlerinin koordinasyonunu yapmak"
+  },
+  "linkedin:4496771132": {
+   "t": 1796140900.9540014,
+   "source": "linkedin",
+   "title": "Satış Elemanı",
+   "company": "Anew Clinic",
+   "location": "Küçükçekmece",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "International Patient Sales Consultant (Health Tourism) - Remote / Full-Time\nAbout the Role\nWe are looking for a highly experienced International Patient Sales Consultant to join our growing health tourism team.\nThis role is fully remote and full-time, focused on rapid follow-up and conversion of Meta Ads leads from international patients, mainly from the UK and Europe.\nKey Responsibilities\n• Responding quickly and professionally to incoming Meta Ads leads\n• Communicating confidently with international patients via WhatsApp, phone calls, and written messages\n• Providing clear information about"
   }
  },
  "pending": {}
