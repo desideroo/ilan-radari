@@ -16789,6 +16789,25 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496348124": {
+   "t": 1796119292.6597517,
+   "title": "Ön Muhasebe",
+   "company": "KART SİSTEM BİLİŞİM VE OFİS SİS. SAN. TİC. LTD. ŞTİ.",
+   "url": "https://www.linkedin.com/jobs/view/4496348124/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "kariyernet:4516282": {
+   "t": 1796119335.2770379,
+   "title": "Satış Pazarlama Uzmanı",
+   "company": "ARVESAN YAPAY ZEKA YAZILIM VE DİJİTAL PAZARLAMA TEKNOLOJİLERİ ANONİM ŞİRKETİ",
+   "url": "https://www.kariyer.net/is-ilani/arvesan-yapay-zeka-yazilim-ve-dijital-pazarlama-te-satis-pazarlama-uzmani-4516282",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -18588,29 +18607,31 @@
   "2980fe4f8d34c7a4": "kariyernet:4607363",
   "c2163fe4f094fba4": "linkedin:4496273541",
   "f1e9e63f4a95eaca": "linkedin:4494826312",
-  "6ac1e6b3d6ed8685": "linkedin:4494834159"
+  "6ac1e6b3d6ed8685": "linkedin:4494834159",
+  "3c1641152fb560a3": "linkedin:4496348124",
+  "03002fb6364fa0f0": "kariyernet:4516282"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796118365.5425453,
+   "last_run": 1796119290.0696971,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796118365.542547,
+   "last_ok": 1796119290.0696988,
    "alerted": false,
    "ctx": {
-    "cursor": 0
+    "cursor": 6
    }
   },
   "kariyernet": {
-   "last_run": 1796116660.7418942,
+   "last_run": 1796119335.273802,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796116660.7418964,
+   "last_ok": 1796119335.273804,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
@@ -29459,6 +29480,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Lojistik Süreç Geliştirme ve Veri Analizi Uzmanı\nLastikburada | İstanbul\nHakkımızda\nLastikburada olarak, lastik sektöründe perakende ve toptan satış faaliyetlerimizi, Türkiye genelindeki geniş dağıtım ağımız ve gelişen lojistik altyapımızla sürdürüyoruz.\nOperasyonel verimliliği artırmayı, süreçlerimizi sürekli geliştirmeyi ve veri odaklı yönetim anlayışımızı güçlendirmeyi hedefliyoruz.\nBu doğrultuda, lojistik operasyonlarımızın analiz edilmesi, performansının geliştirilmesi ve dijitalleşme çalışmalarına katkı sağlamak üzere\nLojistik Süreç Geliştirme ve Veri Analizi Uzmanı\narıyoruz.\nGenel Nitel"
+  },
+  "linkedin:4496348124": {
+   "t": 1796119292.6597989,
+   "source": "linkedin",
+   "title": "Ön Muhasebe",
+   "company": "KART SİSTEM BİLİŞİM VE OFİS SİS. SAN. TİC. LTD. ŞTİ.",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Geçerli Değil",
+   "track_from": "title",
+   "llm": {},
+   "description": "KONUM: İKİTELLİ / OSB TRİKO CENTER.\n\"\nBÖLGEYE YAKIN İKAMET VE ULAŞIM SORUNU OLMAYAN ADAYLAR DEĞERLENDİRİLECEKTİR\n.\"\nKURUMSAL KÜLTÜRE SAHİP, İLETİŞİME ÖNEM VEREN ÖN MUHASEBE TECRÜBESİ OLAN\n35 YAŞ SINIRI.\nE-ARŞİV-E-FATURA SİSTEMİNE HAKİM.\nLUCANET MUHASEBE PROGRAMINI İYİ BİLEN.\nMICROSOFT OFFICE PROGRAMINA HAKİM.\nİŞ TAKİBİ KONUSUNDA SORUNSUZ.\nGÜNLÜK MUHASEBE KAYITLARININ YAPILMASI KONUSUNDA AKSAKLIK OLMAYACAK ŞEKİLDE ÇALIŞAN.\nTEK DÜZEN HESAP PLANINA VAKIF.\nCARİ TAHSİLAT TAKİBİ ve MÜTABAKAT YÖNETİMİ.,\nEKİP ÇALIŞMASINA UYUMLU."
   }
  },
  "pending": {}
