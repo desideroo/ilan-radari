@@ -16759,6 +16759,26 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4496273541": {
+   "t": 1796116613.5104887,
+   "title": "Purchasing Specialist (Flavor Raw Materials)",
+   "company": "Seluz Fragrance & Flavor Company",
+   "url": "https://www.linkedin.com/jobs/view/4496273541/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494826312": {
+   "t": 1796116615.4738426,
+   "title": "Supply Chain Invoice Analyst",
+   "company": "Orkom Madencilik",
+   "url": "https://www.linkedin.com/jobs/view/4494826312/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -18555,31 +18575,31 @@
   "c2eef06f4d7a4675": "linkedin:4496589938",
   "b6c73c933160bf56": "linkedin:4494817666",
   "8e0538a9987d6fdc": "linkedin:4494827354",
-  "2980fe4f8d34c7a4": "kariyernet:4607363"
+  "2980fe4f8d34c7a4": "kariyernet:4607363",
+  "c2163fe4f094fba4": "linkedin:4496273541",
+  "f1e9e63f4a95eaca": "linkedin:4494826312"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796115697.644056,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Konya%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
-   "last_ok": 1796114770.5854318,
+   "last_run": 1796116611.4258149,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796116611.4258163,
    "alerted": false,
    "ctx": {
-    "cursor": 2,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 8
    }
   },
   "kariyernet": {
-   "last_run": 1796114811.8160658,
+   "last_run": 1796116660.7418942,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796114811.8160672,
+   "last_ok": 1796116660.7418964,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0
+    "cur_konya": 8,
+    "cur_remote": 4
    }
   },
   "elemannet": {
@@ -18756,7 +18776,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 13
+   "rej_remote": 15
   }
  },
  "details": {
@@ -29377,6 +29397,40 @@
    "track_from": "title",
    "llm": {},
    "description": "Hakkımızda:\nebebek, annenin ve bebeğin, doğum öncesinden başlayıp 4 yaşa kadar uzanan süreçteki tüm ihtiyaçlarını; kaliteli ürünler, güler yüzlü kadro, yüksek hizmet standartları, hesaplı fiyatlar, uzman bilgisi ve satış sonrası desteğiyle günün 24 saati karşılayan bir internet sitesi ve mağazalar zinciridir.\nebebek’te Nelere Değer Veriyoruz?\nİnsan Odaklılık & Empati:\nBebeveynlerin ve bebeklerin mutluluğunu en ön planda tutarak, onların ihtiyaçlarını anlamaya ve en iyi deneyimi sunmaya odaklanıyoruz. Çalışanlarımızın gelişimine destek vererek potansiyellerini en üst seviyeye çıkarmayı hedefliy"
+  },
+  "linkedin:4496273541": {
+   "t": 1796116613.5105228,
+   "source": "linkedin",
+   "title": "Purchasing Specialist (Flavor Raw Materials)",
+   "company": "Seluz Fragrance & Flavor Company",
+   "location": "Silivri",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "description",
+   "llm": {},
+   "description": "Seluz, Beyond the Senses!\nAs\nSeluz Fragrance & Flavor Company\n, we are inspired by the most special moments of the life and the human spirit since our establishment; we blend the unprecedented richness of nature with our never-ending passion in our dynamic, innovative and creative world, and continue to bring the most special fragrances and flavors into life.\nWe are looking for an experienced\nPurchasing Specialist – (Flavor Raw Materials)\nto manage the purchasing operations of raw materials used in flavor production.\nIn this role, you will:\nCreate and follow up raw material purchase orders in "
+  },
+  "linkedin:4494826312": {
+   "t": 1796116615.473889,
+   "source": "linkedin",
+   "title": "Supply Chain Invoice Analyst",
+   "company": "Orkom Madencilik",
+   "location": "Sarıyer",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "description",
+   "llm": {},
+   "description": "JOB DESCRIPTION\nVerify the accuracy of invoices related to purchase orders by comparing prices, quantities, discounts, and tax information against the corresponding purchase orders.\nEnsure accurate, complete, and timely recording of verified invoices in the system.\nIdentify price discrepancies between invoices and purchase orders and resolve them in collaboration with the Procurement Department.\nSupport the verification of payment request documents, purchase orders, and quotation documents.\nAnalyze processing and waiting times related to purchase orders, deliveries, and invoicing, and contribu"
   }
  },
  "pending": {}
