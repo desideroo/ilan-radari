@@ -17005,6 +17005,15 @@
    "score": null,
    "msg": null,
    "why": "alan dışı meslek"
+  },
+  "kariyernet:4607611": {
+   "t": 1796130172.9241867,
+   "title": "Bahçeşehir Üniversitesi - Kariyer.Netle Mülakat 101",
+   "company": "Kariyer Etkinlikleri",
+   "url": "https://www.kariyer.net/is-ilani/kariyer-etkinlikleri-bahcesehir-universitesi-kariyer-netle-mulakat-10-4607611",
+   "status": "dropped",
+   "score": 0,
+   "msg": null
   }
  },
  "dedupe": {
@@ -18827,29 +18836,30 @@
   "3667df8549cbbb70": "linkedin:4487943640",
   "510d2fffbd857f8e": "linkedin:4494835680",
   "d543dbb3dde3a6f5": "linkedin:4496281946",
-  "2f923181b3b4460c": "linkedin:4494853716"
+  "2f923181b3b4460c": "linkedin:4494853716",
+  "7f16a9d61e10b407": "kariyernet:4607611"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796129200.2673564,
+   "last_run": 1796130093.4689822,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796129200.267358,
+   "last_ok": 1796130093.468984,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 18
    }
   },
   "kariyernet": {
-   "last_run": 1796128318.3191736,
+   "last_run": 1796130135.9299028,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796128318.319176,
+   "last_ok": 1796130135.9299045,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
@@ -19021,8 +19031,8 @@
   },
   "2026-12-01": {
    "sent": 0,
-   "dropped": 0,
-   "candidates": 0,
+   "dropped": 1,
+   "candidates": 1,
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
@@ -29851,6 +29861,34 @@
    "track_from": "title",
    "llm": {},
    "description": "Müşterileri için en iyi değeri ve mobilite çözümlerini yaratan lider otomotiv şirketi olma yolculuğumuzda bize eşlik edecek çalışma arkadaşları arıyoruz.\nBu pozisyonda çalışmak üzere aramıza katılacak olan arkadaşımız, Mali Direktörlük, Endüstriyel Kontrol Müdürlüğü bünyesine bağlı olarak görev yapacaktır.\nPozisyonun amacı;\nTüm ürünlerin maliyetlerinin tespiti ve analizi, kontrat prensiplerine uygun fiyatlarının hesaplanması ve yeni ürün fizibilitelerini hazırlanması, Tofaş'ın bütçe planlaması, performans takibi, varyans analizleri ve finansal raporlama gibi görevleri de içerir. Tofaş’ın endüs"
+  },
+  "kariyernet:4607611": {
+   "t": 1796130172.9243104,
+   "source": "kariyernet",
+   "title": "Bahçeşehir Üniversitesi - Kariyer.Netle Mülakat 101",
+   "company": "Kariyer Etkinlikleri",
+   "location": "Adana",
+   "work_mode": "Uzaktan",
+   "posted": "1 saat",
+   "tracks": [
+    "fullstack"
+   ],
+   "rule_score": 45,
+   "reject": "",
+   "warnings": [],
+   "seniority": "",
+   "track_from": "description",
+   "llm": {
+    "score": 0,
+    "cv": "06_Genel",
+    "summary": "Bu duyuru bir istihdam ilanı değil, CV hazırlama ve mülakat teknikleri üzerine düzenlenen bir online seminer etkinliğidir. Bahçeşehir Üniversitesi iş birliğiyle gerçekleştirilen kariyer eğitimini içerir.",
+    "why": "Bir iş pozisyonu veya istihdam fırsatı içermeyip yalnızca mülakat hazırlık webinardır.",
+    "gaps": "Gerçek bir iş ilanı değildir.",
+    "military_required": false,
+    "min_years": 0,
+    "work_mode": "remote"
+   },
+   "description": "Aday Kriterleri: Tecrübe: Tecrübeli / Tecrübesiz; Eğitim Seviyesi: Ön Lisans(Öğrenci), Ön Lisans(Mezun), Üniversite(Öğrenci), Üniversite(Mezun), Yüksek Lisans(Öğrenci), Yüksek Lisans(Mezun), Doktora(Öğrenci), Doktora(Mezun)\n\n'Kariyer.net'le Mülakat 101'\nkonulu online eğitimiyle Kariyer.net, şimdi seninle!\nProfesyonel ve etkili özgeçmiş (CV) hazırlama teknikleri\nİnsan kaynakları uzmanlarının özgeçmişte önem verdikleri noktalar\nFarklı mülakat yöntemleri neler?\nMülakat öncesinde, anında ve sonrasında yapılması gerekenler neler?\nMülakatlarda beden dilini nasıl daha etkin kullanabilirsin?\nHepsi ve daha fazlası için  '\nKariyer.net'le Mülakat 101\n'\nonline seminerine katıl, aklına takılan soruları canlı yayında sor, kariyerinde fark yarat!\nKariyer yolculuğun boyunca Kariyer.net her zaman seninle!\nHadi hemen ilana başvur ve yol arkadaşlığımızı başlat!\nTarih:\n7 Aralık\n2026, Pazartesi\nSaat:\n18:30"
   }
  },
  "pending": {}
