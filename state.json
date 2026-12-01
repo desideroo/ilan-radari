@@ -19248,25 +19248,25 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796148121.8817432,
+   "last_run": 1796148978.7862017,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796148121.8817446,
+   "last_ok": 1796148978.7862031,
    "alerted": false,
    "ctx": {
-    "cursor": 6
+    "cursor": 12
    }
   },
   "kariyernet": {
-   "last_run": 1796147206.6344197,
+   "last_run": 1796149036.538939,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796147206.6344216,
+   "last_ok": 1796149036.5389407,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
