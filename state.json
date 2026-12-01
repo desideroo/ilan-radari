@@ -19311,42 +19311,40 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796157086.339679,
+   "last_run": 1796157984.4818046,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796157086.3396804,
+   "last_ok": 1796157984.4818063,
    "alerted": false,
    "ctx": {
-    "cursor": 6
+    "cursor": 12
    }
   },
   "kariyernet": {
-   "last_run": 1796156186.433279,
-   "fails": 1,
-   "last_error": "https://www.kariyer.net/is-ilanlari/karaman -> HTTP 403",
-   "last_ok": 1796154430.9307826,
+   "last_run": 1796158026.9549482,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796158026.9549499,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4,
-    "first_run": false,
-    "all_keywords": false
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1796154436.972985,
+   "last_run": 1796158032.8608835,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796154436.9729867,
+   "last_ok": 1796158032.860885,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796154442.2431214,
+   "last_run": 1796158037.9362354,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796154442.2431223,
+   "last_ok": 1796158037.9362366,
    "alerted": false,
    "ctx": {}
   },
