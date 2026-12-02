@@ -17759,6 +17759,73 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4495195028": {
+   "t": 1796212891.551877,
+   "title": "Model Validasyon Kıdemli Uzmanı",
+   "company": "AgeSA Hayat ve Emeklilik",
+   "url": "https://www.linkedin.com/jobs/view/4495195028/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4485819563": {
+   "t": 1796212891.5522914,
+   "title": "Process Quality Senior Specialist",
+   "company": "NoCompany",
+   "url": "https://www.linkedin.com/jobs/view/4485819563/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495192078": {
+   "t": 1796212891.552568,
+   "title": "Bulut Altyapı Yöneticisi",
+   "company": "FLO Group",
+   "url": "https://www.linkedin.com/jobs/view/4495192078/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495158762": {
+   "t": 1796212893.2995453,
+   "title": "Production Planning & Warehouse Executive",
+   "company": "Wyser",
+   "url": "https://www.linkedin.com/jobs/view/4495158762/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4495175770": {
+   "t": 1796212895.7251215,
+   "title": "OTOMOTİV KALİTE SİSTEMLERİ MÜHENDİSİ",
+   "company": "Otom",
+   "url": "https://www.linkedin.com/jobs/view/4495175770/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4495174995": {
+   "t": 1796212898.275277,
+   "title": "Fiber Optik Ek ve Sonlandırma Teknisyeni",
+   "company": "OnNet Fiber",
+   "url": "https://www.linkedin.com/jobs/view/4495174995/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "linkedin:4495183505": {
+   "t": 1796212900.4407268,
+   "title": "IT Support Specialist",
+   "company": "Appsilon Diamond Technologies",
+   "url": "https://www.linkedin.com/jobs/view/4495183505/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -19661,29 +19728,36 @@
   "0a28a02419988650": "kariyernet:4608355",
   "f57c1f2cc1a86903": "linkedin:4495182540",
   "cdb76b2a3e3323e4": "linkedin:4497613239",
-  "5862f9ba730b52a7": "linkedin:4497607688"
+  "5862f9ba730b52a7": "linkedin:4497607688",
+  "1ec51221f6642b82": "linkedin:4495195028",
+  "78ee7328116001d8": "linkedin:4485819563",
+  "77fecc52bf37799d": "linkedin:4495192078",
+  "2152ae939c2c1b9d": "linkedin:4495158762",
+  "5a63a310c2ba4b3d": "linkedin:4495175770",
+  "dafb467f19533109": "linkedin:4495174995",
+  "9aba9669870c2768": "linkedin:4495183505"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796211993.66442,
+   "last_run": 1796212891.551583,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796211993.664421,
+   "last_ok": 1796212891.5515845,
    "alerted": false,
    "ctx": {
-    "cursor": 14
+    "cursor": 0
    }
   },
   "kariyernet": {
-   "last_run": 1796211149.8349166,
+   "last_run": 1796212968.3426507,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796211149.8349187,
+   "last_ok": 1796212968.3426523,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
@@ -19869,27 +19943,10 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 11
+   "rej_remote": 14
   }
  },
  "details": {
-  "kariyernet:4090688": {
-   "t": 1795003343.0784376,
-   "source": "kariyernet",
-   "title": "Satış Uzmanı - Türkiye Geneli",
-   "company": "SİNPAŞ TASARRUF FİNANSMAN A.Ş.",
-   "location": "Karaman +63 il daha",
-   "work_mode": "İş Yerinde",
-   "posted": "1 gün",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "",
-   "track_from": "title",
-   "llm": {},
-   "description": "Aday Kriterleri: Tecrübe: En az 3 yıl tecrübeli; Eğitim Seviyesi: Ön Lisans(Öğrenci), Ön Lisans(Mezun), Üniversite(Öğrenci), Üniversite(Mezun); Askerlik Durumu: Yapıldı, Muaf, Tecilli\n\nGENEL NİTELİKLER VE İŞ TANIMI\nSinpaş Holding’in güçlü markası\nSinpaş Yapı Tasarruf Sandığı\nolarak, Tasarruf Finansman Sektörü’nde Türkiye genelindeki şubelerimizle\nfaizsiz finansman\nçözümleri sunuyor; hızla büyüyen yapımızla satış ekiplerimizi güçlendirmeye devam ediyoruz.\nSatışta iddialıyım, hedef koyarım ve o hedefi mutlaka tuttururum\ndiyorsan;\nBaşarının\nprimle ödüllendirildiği\n, performansının\nkazanca dönüştü"
-  },
   "linkedin:4490894149": {
    "t": 1795004172.8416066,
    "source": "linkedin",
@@ -29390,6 +29447,74 @@
    "track_from": "title",
    "llm": {},
    "description": "Outsource kaynak hizmeti verdiğimiz Türkiye'nin önde gelen Bankalarından biri için Leasing ve faktoring iş süreçlerinde deneyimli Business Analyst arayışımız vardır.\nResponsibilities\nLeasing ve faktoring kaynak sistemlerini (sözleşme, ödeme planı, faturalama, temlik, limit-risk, teminat, tahsilat, muhasebe) veri seviyesinde analiz etmek\nSource-to-target mapping (STM) dokümanlarını hazırlamak, iş kurallarını ve dönüşüm mantığını yazılı hale getirmek\nBoyut ve fact tablolarının tasarımına iş tarafından girdi vermek: tanecik seviyesi (grain), tarihsel saklama (SCD), kilit iş anahtarları\nVeri kalit"
+  },
+  "linkedin:4495158762": {
+   "t": 1796212893.2995784,
+   "source": "linkedin",
+   "title": "Production Planning & Warehouse Executive",
+   "company": "Wyser",
+   "location": "Kocaeli, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "description",
+   "llm": {},
+   "description": "Wyser is an international executive search and selection company within Gi Group Holding, specializing in middle and senior management recruitment.\nWe are looking for a\n\"\nProduction Planning & Warehouse Executive\"\nfor our partner.\nResponsibilities:\nConduct order-based machine production, ink/chemical production, and international procurement planning based on customer orders, inventory levels, collection/priority status, and R&D recipes.\nTrack lead times in domestic and international procurement processes, foresee delay risks, and develop alternative action plans.\nPlan inventory and order requ"
+  },
+  "linkedin:4495175770": {
+   "t": 1796212895.7251549,
+   "source": "linkedin",
+   "title": "OTOMOTİV KALİTE SİSTEMLERİ MÜHENDİSİ",
+   "company": "Otom",
+   "location": "Serdivan",
+   "work_mode": "",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "description",
+   "llm": {},
+   "description": "OTOM Teknik Tekstil Endüstri A.Ş. olarak otomotiv teknik tekstilleri, araç içi döşeme sistemleri ve koltuk kılıfları alanında tasarım, ürün geliştirme ve üretim faaliyetleri yürütüyoruz.\nOtomotiv ana sanayisi ile Tier 1 ve Tier 2 tedarikçilerine yönelik projelerimizin kalite süreçlerini yönetmek, IATF 16949 kalite yönetim sisteminin kurulması ve belgelendirilmesi çalışmalarını yürütmek üzere Otomotiv Proje ve Kalite Sistemleri Mühendisi arıyoruz.\nİş Tanımı\n·  IATF 16949 Otomotiv Kalite Yönetim Sistemi’nin kurulması, uygulanması, belgelendirilmesi ve sürekliliğinin sağlanması çalışmalarının yür"
+  },
+  "linkedin:4495174995": {
+   "t": 1796212898.2753117,
+   "source": "linkedin",
+   "title": "Fiber Optik Ek ve Sonlandırma Teknisyeni",
+   "company": "OnNet Fiber",
+   "location": "İzmir, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "İş İlanı: Fiber Optik Ek ve Sonlandırma Teknisyeni (DK / GPON / AirPON)\nŞirket Hakkında:\nTelekomünikasyon ve fiber optik altyapı projelerinde faaliyet gösteren ekibimize, saha operasyonlarında aktif rol alacak deneyimli\nFiber Optik Teknisyeni\narıyoruz.\nÇalışma Bölgesi: Ege Bölgesi / İzmir ve çevresi\nİş Tanımı:\nYeraltı (menhol/ek odası) ve bina içi güzergahlarda fiber optik kabloların füzyon (ek) ve sonlandırma işlemlerini yapmak,\nArıza ve imalat süreçlerinde görev almak,\nDK (Dağıtım Kutusu)\n,\nGPON\nve\nAirPON\nsistemlerinde ek, splitter bağlantısı ve kutu montajlarını standartlara uygun gerçekleş"
+  },
+  "linkedin:4495183505": {
+   "t": 1796212900.440761,
+   "source": "linkedin",
+   "title": "IT Support Specialist",
+   "company": "Appsilon Diamond Technologies",
+   "location": "Gebze",
+   "work_mode": "",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "We're looking for an IT Specialist to run day-to-day IT at our Gebze site and keep our office, engineering, and production teams connected, secure, and productive. You'll manage our network, Microsoft 365 tenant, computers, and backups. You'll also be the first point of contact for IT issues and own each case through to resolution. Beyond that, you'll help teams plan equipment needs, prepare new work areas, and turn recurring problems into practical improvements.\nKey Responsibilities\nProvide on-site and remote support. Log incidents and service requests, assess their urgency and impact on oper"
   }
  },
  "pending": {}
