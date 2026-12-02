@@ -18041,6 +18041,24 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4495195845": {
+   "t": 1796230889.1127713,
+   "title": "Telecom Lead Engineer",
+   "company": "Alstom",
+   "url": "https://www.linkedin.com/jobs/view/4495195845/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495401692": {
+   "t": 1796230889.1128774,
+   "title": "Senior Network Security Engineer",
+   "company": "Talentra",
+   "url": "https://www.linkedin.com/jobs/view/4495401692/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -19973,17 +19991,19 @@
   "3233fec9f682f0d6": "linkedin:4489646260",
   "da1a117b5804c42c": "linkedin:4489643159",
   "7e49fa7169e7f9be": "linkedin:4489628906",
-  "d6fe898501423b79": "linkedin:4489626981"
+  "d6fe898501423b79": "linkedin:4489626981",
+  "4c891b50744f2a8e": "linkedin:4495195845",
+  "eeef88eedfd8a443": "linkedin:4495401692"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796229959.825056,
+   "last_run": 1796230889.112141,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796229959.8250577,
+   "last_ok": 1796230889.1121423,
    "alerted": false,
    "ctx": {
-    "cursor": 14
+    "cursor": 0
    }
   },
   "kariyernet": {
