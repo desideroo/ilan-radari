@@ -17449,6 +17449,15 @@
    "score": null,
    "msg": null,
    "why": "alan dışı meslek"
+  },
+  "linkedin:4487934824": {
+   "t": 1796175955.447562,
+   "title": "Senior Software Engineer, Security Platform",
+   "company": "Sezzle",
+   "url": "https://www.linkedin.com/jobs/view/4487934824/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -19318,44 +19327,45 @@
   "a98e51a963b42860": "linkedin:4494871065",
   "f9969f503375c587": "linkedin:4488371512",
   "493dd05f419c8b53": "linkedin:4497041241",
-  "a17e75f4a149d73b": "kariyernet:4607401"
+  "a17e75f4a149d73b": "kariyernet:4607401",
+  "beb1c2d717a11e58": "linkedin:4487934824"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796175078.9244232,
+   "last_run": 1796175955.4466598,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796175078.9244244,
+   "last_ok": 1796175955.446662,
    "alerted": false,
    "ctx": {
-    "cursor": 6
+    "cursor": 12
    }
   },
   "kariyernet": {
-   "last_run": 1796174196.2141426,
+   "last_run": 1796175998.3471322,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796174196.2141438,
+   "last_ok": 1796175998.3471348,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
-   "last_run": 1796172397.053291,
+   "last_run": 1796176004.3732333,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796172397.0532925,
+   "last_ok": 1796176004.3732352,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796172402.0027347,
+   "last_run": 1796176009.4518173,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796172402.0027359,
+   "last_ok": 1796176009.4518185,
    "alerted": false,
    "ctx": {}
   },
@@ -19521,23 +19531,6 @@
   }
  },
  "details": {
-  "kariyernet:4597525": {
-   "t": 1794965512.797146,
-   "source": "kariyernet",
-   "title": "Jcb Operatörü",
-   "company": "GP PROJE MÜHENDİSLİK MÜŞAVİRLİK A.Ş.",
-   "location": "Karaman +81 il daha",
-   "work_mode": "İş Yerinde",
-   "posted": "2 gün",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "",
-   "track_from": "title",
-   "llm": {},
-   "description": "Aday Kriterleri: Tecrübe: En az 3 yıl tecrübeli; Eğitim Seviyesi: İlk Öğretim(Mezun); Askerlik Durumu: Yapıldı\n\nAnkara'da bulunan şantiyelerimizde çalıştırılmak üzere;\n-En az 3 yıl deneyimli\n-Jcb (kırıcılı) kepçe kullanımında deneyimli\n-İlgili belge ve sertifikalara sahip (Operatörlük belgesi ve mesleki yeterlilik MYK)\n-Makinanın bakımlarını ve temizliğini yapabilecek\n-Vardiyalı çalışmada herhangi bir engeli bulunmayan\n-Erkek adaylar için askerlik hizmetini tamamlamış operatörler aramaktayız."
-  },
   "kariyernet:4594925": {
    "t": 1794979913.7084436,
    "source": "kariyernet",
