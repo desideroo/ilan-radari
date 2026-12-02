@@ -17673,6 +17673,62 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4485829241": {
+   "t": 1796211095.3602278,
+   "title": "SAP Industrial Process Development Senior Specialist",
+   "company": "MARTUR FOMPAK International",
+   "url": "https://www.linkedin.com/jobs/view/4485829241/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495167653": {
+   "t": 1796211095.3604796,
+   "title": "Satınalma Müdürü",
+   "company": "VORNE Window & Door Systems",
+   "url": "https://www.linkedin.com/jobs/view/4495167653/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495159695": {
+   "t": 1796211095.3606677,
+   "title": "Performans Pazarlama Uzmanı",
+   "company": "Umran Oto Ekspertiz",
+   "url": "https://www.linkedin.com/jobs/view/4495159695/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495182447": {
+   "t": 1796211095.3613017,
+   "title": "Ödeme Sistemleri Kıdemli Yazılım Mühendisi",
+   "company": "ICterra Bilgi ve İletişim Teknolojileri",
+   "url": "https://www.linkedin.com/jobs/view/4495182447/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4497607950": {
+   "t": 1796211097.2911074,
+   "title": "Satın Alma Baş Uzman",
+   "company": "IC İçtaş Nükleer ve Endüstriyel Tesisler Yapım A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4497607950/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "kariyernet:4608355": {
+   "t": 1796211153.6150382,
+   "title": "Online İngilizce Öğretmeni (Esnek Saatler)",
+   "company": "Exam English",
+   "url": "https://www.kariyer.net/is-ilani/exam-english-online-ingilizce-ogretmeni-esnek-saatler-4608355",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
   }
  },
  "dedupe": {
@@ -19566,31 +19622,35 @@
   "25f15d17ff82a30c": "linkedin:4494861490",
   "80ae64abb3d1bad6": "linkedin:4495183041",
   "a36fb6ebd83d6389": "linkedin:4497621281",
-  "602ff9805e2cd87b": "linkedin:4495178203"
+  "602ff9805e2cd87b": "linkedin:4495178203",
+  "0ceb076b2b03b2a9": "linkedin:4485829241",
+  "76927dd8630086a2": "linkedin:4495167653",
+  "9206d2ad2216b773": "linkedin:4495159695",
+  "9f2bbbf17299321d": "linkedin:4495182447",
+  "8f0543474cec509a": "linkedin:4497607950",
+  "0a28a02419988650": "kariyernet:4608355"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796210185.6943493,
-   "fails": 2,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Konya%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
-   "last_ok": 1796208423.1291533,
+   "last_run": 1796211095.3598826,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796211095.3598847,
    "alerted": false,
    "ctx": {
-    "cursor": 2,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 8
    }
   },
   "kariyernet": {
-   "last_run": 1796209346.2317977,
+   "last_run": 1796211149.8349166,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796209346.2317996,
+   "last_ok": 1796211149.8349187,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0
+    "cur_konya": 8,
+    "cur_remote": 4
    }
   },
   "elemannet": {
@@ -19780,23 +19840,6 @@
   }
  },
  "details": {
-  "linkedin:4492006908": {
-   "t": 1795001491.3080726,
-   "source": "linkedin",
-   "title": "Ticari Faaliyetler Analiz ve Raporlama Uzmanı",
-   "company": "iGA Istanbul Airport",
-   "location": "İstanbul, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-18",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Uzman",
-   "track_from": "title",
-   "llm": {},
-   "description": "İGA İstanbul Havalimanı,\nTürkiye Cumhuriyeti tarihinin en büyük altyapı projelerinden biri olarak 29 Ekim 2018 tarihinde faaliyete geçmiştir.\nTürkiye’nin dünyaya açılan kapısı\nolan havalimanı, Asya, Afrika ve Avrupa kıtalarını birbirine bağlayan önemli bir\nküresel merkez\nolarak faaliyet göstermektedir.\n76,5 milyon metrekarelik\nbir alana kurulu olan havalimanı, yıllık 90 milyon yolcuya hizmet veren terminaliyle toplamda\n200 milyon yolcu\nkapasitesine ulaşacak şekilde planlanmıştır.\nSkytrax tarafından “\n2023’ün En İyi Havalimanı\n”, “\nDünyanın En İyi Havalimanı Alışverişi\n” ve “\nDünyanın En İyi Ai"
-  },
   "kariyernet:4090688": {
    "t": 1795003343.0784376,
    "source": "kariyernet",
@@ -29229,6 +29272,40 @@
    "track_from": "title",
    "llm": {},
    "description": "Yazılım projelerinin test aşamalarında görevlendirilmek üzere, yazılım test süreçlerinde deneyimli, test otomasyonu konusunda deneyim sahibi ekip arkadaşları arıyoruz.\nGenel Nitelikler\nÜniversitelerin Bilgisayar Mühendisliği, Yazılım Mühendisliği, Matematik Mühendisliği veya ilgili bölümlerinden mezun,\nBankacılık ve finans sektöründe proje deneyimine sahip,\nYazılım test metodolojileri ve yazılım geliştirme yaşam döngüsü (SDLC) konusunda bilgi sahibi,\nTest senaryolarının hazırlanması, test verilerinin oluşturulması ve test sonuçlarının raporlanması konularında yetkin,\nSelenium, Playwright, Cypr"
+  },
+  "linkedin:4497607950": {
+   "t": 1796211097.2911508,
+   "source": "linkedin",
+   "title": "Satın Alma Baş Uzman",
+   "company": "IC İçtaş Nükleer ve Endüstriyel Tesisler Yapım A.Ş.",
+   "location": "Gülnar",
+   "work_mode": "",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Geçerli Değil",
+   "track_from": "title",
+   "llm": {},
+   "description": "IC İçtaş Nükleer ve Endüstriyel Tesisler Yapım A.Ş. (ICN)\nolarak ülkemizde aynı anda 4 reaktörün birden inşa edildiği ilk nükleer santral olan toplam 4800 MW kapasiteli Akkuyu Nükleer Güç Santrali ile ülkemizin enerji bağımsızlığını güçlendirmekle birlikte bölgesel, sosyal ve ekonomik kalkınmaya da katkıda bulunmayı amaçlamaktayız.\nİnşaat endüstrisinin geleceğini şekillendirerek ilham vermek ve liderlik etmek hususundaki hassasiyetimizle paydaşlarımızın memnuniyetini önceliklendiren, özenli çalışmayı ilke edinmiş, alanında uzman profesyonellerle kadromuzu büyütmekteyiz.\nBu doğrultuda şirketimi"
+  },
+  "kariyernet:4608355": {
+   "t": 1796211153.615087,
+   "source": "kariyernet",
+   "title": "Online İngilizce Öğretmeni (Esnek Saatler)",
+   "company": "Exam English",
+   "location": "Ankara",
+   "work_mode": "Uzaktan / Remote",
+   "posted": "1 saat",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "",
+   "track_from": "title",
+   "llm": {},
+   "description": "Aday Kriterleri: Tecrübe: En az 2 yıl tecrübeli; Eğitim Seviyesi: Üniversite(Öğrenci), Üniversite(Mezun); Yabancı Dil: İngilizce(Okuma : İleri, Yazma : İleri, Konuşma : İleri)\n\nGENEL NİTELİKLER VE İŞ TANIMI\nExam English\n, yetişkinlere\ntamamen online\nİngilizce eğitimi veren bir eğitim kurumudur. Derslerimizi birebir veya en fazla 5 kişilik küçük gruplar hâlinde, kendi online eğitim platformumuz üzerinden yapıyoruz. Öğrencilerimizin büyük kısmı\nkabin memurluğu, pilotluk gibi havacılık sektöründe kariyer hedefleyen\nya da bu alanda çalışan yetişkinlerdir; bu nedenle konuşma odaklı dersler önceliği"
   }
  },
  "pending": {}
