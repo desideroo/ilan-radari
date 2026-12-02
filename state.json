@@ -18059,6 +18059,16 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4488386205": {
+   "t": 1796231779.732653,
+   "title": "S4/HANA Consultant Logistic",
+   "company": "Talan",
+   "url": "https://www.linkedin.com/jobs/view/4488386205/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -19993,29 +20003,30 @@
   "7e49fa7169e7f9be": "linkedin:4489628906",
   "d6fe898501423b79": "linkedin:4489626981",
   "4c891b50744f2a8e": "linkedin:4495195845",
-  "eeef88eedfd8a443": "linkedin:4495401692"
+  "eeef88eedfd8a443": "linkedin:4495401692",
+  "92f5b210f7ef9e56": "linkedin:4488386205"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796230889.112141,
+   "last_run": 1796231759.2855272,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796230889.1121423,
+   "last_ok": 1796231759.285529,
    "alerted": false,
    "ctx": {
-    "cursor": 0
+    "cursor": 6
    }
   },
   "kariyernet": {
-   "last_run": 1796230001.9286668,
+   "last_run": 1796231822.9607832,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796230001.928669,
+   "last_ok": 1796231822.9607852,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
@@ -20201,7 +20212,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 19
+   "rej_remote": 20
   }
  },
  "details": {
@@ -29722,6 +29733,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Responsibilities：\n1. Responsible for mobile phone special modules such as function, performance, power\nconsumption, stability test, we will match the specific position with your professional skills;\n2. Can write test cases independently, maintain and design test schemes;\n3. Analyzed project requirements, designed, developed and maintained functions of related Android modules;\n4. Organize test reports and track problem resolution.\nRequirements：\n1. Bachelor degree or above in software engineering, electronic engineering, computer related majors;\n2. Have rich experience in testing Android mobile "
+  },
+  "linkedin:4488386205": {
+   "t": 1796231779.7326865,
+   "source": "linkedin",
+   "title": "S4/HANA Consultant Logistic",
+   "company": "Talan",
+   "location": "İstanbul",
+   "work_mode": "",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "Company Description\nTalan – Positive Innovation\nTalan is an international consulting group specializing in innovation and business transformation through technology. With over 7,200 consultants in 21 countries and a turnover of €850M, we are committed to delivering impactful, future-ready solutions.\nTalan at a Glance\nHeadquartered in Paris and operating globally, Talan combines technology, innovation, and empowerment to deliver measurable results for our clients. Over the past 22 years, we’ve built a strong presence in the IT and consulting landscape, and we’re on track to reach €1 billion in "
   }
  },
  "pending": {}
