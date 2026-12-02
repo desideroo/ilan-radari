@@ -19363,25 +19363,27 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796194907.6225562,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1796195770.721594,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Konya%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
    "last_ok": 1796194907.6225576,
    "alerted": false,
    "ctx": {
-    "cursor": 14
+    "cursor": 14,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
-   "last_run": 1796194023.168941,
+   "last_run": 1796195812.9396822,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796194023.168944,
+   "last_ok": 1796195812.9396858,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
@@ -19571,23 +19573,6 @@
   }
  },
  "details": {
-  "linkedin:4490841676": {
-   "t": 1794986169.8984094,
-   "source": "linkedin",
-   "title": "Yazılım Geliştirme Uzmanı-MES",
-   "company": "Coşkunöz Holding",
-   "location": "Bursa, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-18",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "",
-   "llm": {},
-   "description": "Coşkunöz Holding, 3000 çalışanıyla otomotiv, havacılık ve lojistik sektörlerinde faaliyet gösteriyor. Hem yurt içinde hem de yurt dışında toplamda 9 şirketimiz ve 14 üretim tesisimiz bulunuyor.\n1950'den beri, yer aldığımız tüm sektörlerde dünya çapındaki müşterilerimize en iyi ürün ve hizmetleri sunarak, sanayi tecrübemizi tüm paydaşlarımız için bir değere dönüştürüyoruz.\nSiz de geleceğe değer katan bu ekibin parçası olmak isterseniz,\nCoşkunöz Holding\nbünyesindeki\nYazılım Geliştirme Uzmanı\npozisyonumuz size göre olabilir.\nGenel Nitelikler\nÜniversitelerin Bilgisayar, Yazılım, Elektrik-Elektroni"
-  },
   "kariyernet:4277667": {
    "t": 1794987113.0358262,
    "source": "kariyernet",
