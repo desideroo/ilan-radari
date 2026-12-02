@@ -17618,6 +17618,15 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "isbul:101213": {
+   "t": 1796204790.036721,
+   "title": "Endüstriyel Çamaşırhane Makineleri için Teknisyen",
+   "company": "GÖKTUĞ MAKİNA VE EKİPMANLARI SATIŞ SRV.HİZ.TİC.LTD ŞTİ",
+   "url": "https://isbul.net/is-ilani/goktug-makina-endustriyel-camasirhane-makineleri-teknisyen-101213",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -19505,15 +19514,16 @@
   "092b2da2c98bedee": "linkedin:4491626258",
   "724430b598f25521": "linkedin:4495144837",
   "33e678e864514ded": "linkedin:4495158245",
-  "03c33869051c54a1": "kariyernet:4475534"
+  "03c33869051c54a1": "kariyernet:4475534",
+  "b07ad04eb299f1d9": "isbul:101213"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796203054.8560233,
-   "fails": 2,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=business+intelligence&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
+   "last_run": 1796204777.7367096,
+   "fails": 3,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Karaman%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
    "last_ok": 1796201198.9544146,
-   "alerted": false,
+   "alerted": true,
    "ctx": {
     "cursor": 16,
     "first_run": false,
@@ -19533,26 +19543,26 @@
    }
   },
   "elemannet": {
-   "last_run": 1796201259.9297576,
+   "last_run": 1796204784.540379,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796201259.929759,
+   "last_ok": 1796204784.540381,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796201264.3469045,
+   "last_run": 1796204790.0362806,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796201264.3469052,
+   "last_ok": 1796204790.0362823,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796196745.7756083,
+   "last_run": 1796204792.6327698,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796196745.7756104,
+   "last_ok": 1796204792.632771,
    "alerted": false,
    "ctx": {}
   }
@@ -19719,91 +19729,6 @@
   }
  },
  "details": {
-  "linkedin:4491791748": {
-   "t": 1794994273.7151415,
-   "source": "linkedin",
-   "title": "Sistem Uzmanı",
-   "company": "Keskinoğlu",
-   "location": "Akhisar",
-   "work_mode": "",
-   "posted": "2026-11-18",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Uzman",
-   "track_from": "",
-   "llm": {},
-   "description": "Biz Kimiz ?\nMatlı Şirketler Grubu olarak yaklaşık 60 yıldır içindeyiz. Topraktan sofraya uzanan yolculuğumuzda; yemden yumurtaya, piliç etinden süt ve süt ürünlerine, gıda ve unlu mamullere kadar farklı alanlarda büyüyor, bugün 11 sektörde faaliyet gösteriyoruz.\nBu yolculuğun merkezinde, birlikte üreten ve gelişen çalışma arkadaşlarımız yer alıyor. Farklı deneyimlerin, yeni fikirlerin ve güçlü iş birliklerinin geleceğimizi şekillendirdiğine inanıyor; çalışma kültürümüzü de bu anlayışla geliştiriyoruz.\nKeskinoğlu Tavukçuluk\nbünyesinde görev almak üzere;\nSistem Uzmanı\nolarak ekibimize katılacak "
-  },
-  "linkedin:4490879001": {
-   "t": 1794994275.9151757,
-   "source": "linkedin",
-   "title": "Sistem ve Network Uzmanı",
-   "company": "MSC Mediterranean Shipping Company",
-   "location": "İstanbul, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-18",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Uzman",
-   "track_from": "",
-   "llm": {},
-   "description": "İş İlanı Hakkında\nMSC Grubu olarak Kara, Demir, Deniz Yolu Taşımacılığı, Depolama, Gemicilik, Limancılık, Bilgi Teknolojileri alanlarında gösterdiğimiz faaliyetler ve entegre lojistik hizmetleri ile sektörün öncüsü konumundayız. Hizmetlerimizin boyut ve çeşitliliğine rağmen, insana odaklı yaklaşımımızdan asla vazgeçmeyip ihtiyaca yönelik özel çözümler sunarken sistemlerle desteklediğimiz teknik bilgi ve becerilerimizi müşterilerimizle paylaşmaktan heyecan duyuyoruz.\nMedtec Bilgi Teknolojileri\nşirketimizin\nZincirlikuyu lokasyonunda\nbizimle birlikte çalışabilecek\n“Sistem ve Network Uzmanı”\narıyo"
-  },
-  "linkedin:4490864627": {
-   "t": 1794994278.3577015,
-   "source": "linkedin",
-   "title": "ERP SAHA VE DESTEK UZMANI",
-   "company": "BSS Teknoloji",
-   "location": "İstanbul, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-18",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "",
-   "llm": {},
-   "description": "İş Açıklaması\nKadromuza katılacak olan takım arkadaşımız, Ambalaj Sektörü’nde ( kağıt, teneke, plastik, ahşap)\nfaaliyet gösteren müşterilerimize çözüm ürettiğimiz sektörel ERP yazılım programı kapsamında ERP Saha ve Destek Uzmanı pozisyonunda görev alacaktır. Müşterilerimize yerinde servis ile saha desteği ve eğitimi, sistem kurulumu, müşteri istekleri doğrultusunda talep analizleri gerçekleştirilecektir.\nİstenen Yetenek ve Uzmanlıklar\nÜniversitenin ilgili bölümlerden Mezun, (tercihen Endüstri Mühendisliği)\nMS SQL bilgisine sahip (olması tercih edilebilirliği arttıracaktır),\nBenzer pozisyonlar"
-  },
-  "linkedin:4490863754": {
-   "t": 1794994280.9977639,
-   "source": "linkedin",
-   "title": "Ön Muhasebeci",
-   "company": "Green Pi Enerji π",
-   "location": "Ankara, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-18",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "",
-   "llm": {},
-   "description": "📢\nÖN MUHASEBE UZMANI ARIYORUZGreen Pi\nEnerji bünyesinde görevlendirilmek üzere, ön muhasebe süreçlerine hakim ve\nLOGO ERP programını aktif olarak kullanabilen\nekip arkadaşı arıyoruz.Aranan Nitelikler\n• Ön muhasebe alanında deneyimli,\n•\nLOGO ERP programını iyi seviyede kullanabilen\n,\n• Tercihen\nLOGO Bulut ERP\nuygulamalarına hakim,\n• E-Fatura, E-Arşiv Fatura ve E-İrsaliye süreçlerini bilen,\n• Alış ve satış faturalarının sisteme girişini ve kontrolünü yapabilen,\n• Cari hesap takibi ve cari hesap mutabakatlarını gerçekleştirebilen,\n• Banka, kasa ve kredi kartı hareketlerinin takibini yapabilen,\n• "
-  },
-  "kariyernet:4572853": {
-   "t": 1794994330.8324726,
-   "source": "kariyernet",
-   "title": "Saha Satış Elemanı",
-   "company": "GI GROUP AND WYSER TURKEY SEÇME VE YERLEŞTİRME A.Ş.",
-   "location": "Karaman +6 il daha",
-   "work_mode": "İş Yerinde",
-   "posted": "1 saat",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "",
-   "track_from": "title",
-   "llm": {},
-   "description": "Aday Kriterleri: Tecrübe: 1 - 5 yıl arası; Eğitim Seviyesi: Lise(Öğrenci), Lise(Mezun), Ön Lisans(Öğrenci), Ön Lisans(Mezun), Üniversite(Öğrenci)\n\nGi Group, iş gücü piyasasının gelişimi için hizmet veren, dünyanın önde gelen şirketlerinden biridir. Hizmet verdiği lokasyonlarda; dönemsel ve sürekli iş ilişkileri, seçme ve yerleştirme, insan kaynakları danışmanlığı, eğitim ve birçok ilgili tamamlayıcı alanda faaliyet göstermektedir.\nDanışmanlığını yapmakta olduğumuz Finansal Hizmetler sektöründe faaliyet gösteren firmamız için\nSaha Satış Elemanı\narayışımız mevcuttur.\nGenel Nitelikler\n• Tercihen "
-  },
   "linkedin:4490873526": {
    "t": 1794996101.385032,
    "source": "linkedin",
