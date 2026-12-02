@@ -18005,6 +18005,42 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4489646260": {
+   "t": 1796226357.0691934,
+   "title": "Senior Software Engineer - Digital Workplace",
+   "company": "Canonical",
+   "url": "https://www.linkedin.com/jobs/view/4489646260/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4489643159": {
+   "t": 1796226357.0694456,
+   "title": "Senior Software Engineer - MAAS",
+   "company": "Canonical",
+   "url": "https://www.linkedin.com/jobs/view/4489643159/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4489628906": {
+   "t": 1796226357.0698314,
+   "title": "Senior Software Engineer (Backend)",
+   "company": "Canonical",
+   "url": "https://www.linkedin.com/jobs/view/4489628906/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4489626981": {
+   "t": 1796226357.070147,
+   "title": "Senior Software Engineer - Python/Golang - Kubernetes",
+   "company": "Canonical",
+   "url": "https://www.linkedin.com/jobs/view/4489626981/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -19933,52 +19969,56 @@
   "8e5e4091dce0998a": "linkedin:4495183897",
   "8f81fa8d0704e6df": "kariyernet:4608548",
   "7dd4ef52084281c6": "linkedin:4495408061",
-  "9de1a5d95909e05e": "linkedin:4497668193"
+  "9de1a5d95909e05e": "linkedin:4497668193",
+  "3233fec9f682f0d6": "linkedin:4489646260",
+  "da1a117b5804c42c": "linkedin:4489643159",
+  "7e49fa7169e7f9be": "linkedin:4489628906",
+  "d6fe898501423b79": "linkedin:4489626981"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796225512.549186,
+   "last_run": 1796226357.0688574,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796225512.5491877,
+   "last_ok": 1796226357.0688593,
    "alerted": false,
    "ctx": {
-    "cursor": 4
+    "cursor": 10
    }
   },
   "kariyernet": {
-   "last_run": 1796224619.0670679,
+   "last_run": 1796226400.6358597,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796224619.0670705,
+   "last_ok": 1796226400.6358619,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
-   "last_run": 1796222802.781678,
+   "last_run": 1796226405.7775092,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796222802.7816796,
+   "last_ok": 1796226405.7775102,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796222808.4251745,
+   "last_run": 1796226410.1935155,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796222808.425176,
+   "last_ok": 1796226410.1935167,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796219219.215515,
+   "last_run": 1796226412.8452802,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796219219.215516,
+   "last_ok": 1796226412.8452814,
    "alerted": false,
    "ctx": {}
   }
@@ -20145,23 +20185,6 @@
   }
  },
  "details": {
-  "isbul:100953": {
-   "t": 1795015951.7165809,
-   "source": "isbul",
-   "title": "İspanyolca Öğretmeni",
-   "company": "ONUR ERDOĞAN - Let's Go Academy Dil Ve Kariyer Merkezi",
-   "location": "Konya · Selçuklu",
-   "work_mode": "",
-   "posted": "2026-11-18",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "",
-   "track_from": "title",
-   "llm": {},
-   "description": "·      Üniversitelerin ilgili bölümlerinden mezun,\n·      Alanında deneyime sahip,\n·      Eğitim teknolojilerini etkin kullanabilen,\n·      Takım çalışmasına yatkın ve yenilikçi,\nÖğrencilerle iletişimine dikkat eden,\nDil öğretimini misyon edinmiş,\nİspanyolca bilen takım arkadaşı aramaktayız."
-  },
   "linkedin:4492052772": {
    "t": 1795023097.6689723,
    "source": "linkedin",
