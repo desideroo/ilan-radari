@@ -17845,6 +17845,24 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4489628899": {
+   "t": 1796217355.1068347,
+   "title": "Senior Software Engineer - Python/MongoDB",
+   "company": "Canonical",
+   "url": "https://www.linkedin.com/jobs/view/4489628899/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4487858836": {
+   "t": 1796217355.1070428,
+   "title": "Senior Site Reliability Engineer",
+   "company": "Canonical",
+   "url": "https://www.linkedin.com/jobs/view/4487858836/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -19756,29 +19774,31 @@
   "dafb467f19533109": "linkedin:4495174995",
   "9aba9669870c2768": "linkedin:4495183505",
   "6b23cf25fde331e3": "linkedin:4496908226",
-  "5f1c8c9a10e1b54e": "linkedin:4495188013"
+  "5f1c8c9a10e1b54e": "linkedin:4495188013",
+  "5b908472f16cbeee": "linkedin:4489628899",
+  "8e9613f2b403d0f4": "linkedin:4487858836"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796216477.0932398,
+   "last_run": 1796217355.106309,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796216477.0932415,
+   "last_ok": 1796217355.1063104,
    "alerted": false,
    "ctx": {
-    "cursor": 4
+    "cursor": 10
    }
   },
   "kariyernet": {
-   "last_run": 1796214800.9116986,
+   "last_run": 1796217397.725234,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796214800.9117007,
+   "last_ok": 1796217397.7252355,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0
+    "cur_konya": 8,
+    "cur_remote": 4
    }
   },
   "elemannet": {
