@@ -17513,6 +17513,63 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4495157531": {
+   "t": 1796200309.1049309,
+   "title": "Satınalma Görevlisi",
+   "company": "TigerTech",
+   "url": "https://www.linkedin.com/jobs/view/4495157531/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4497295879": {
+   "t": 1796200309.1054578,
+   "title": "Business Intelligence Team Lead",
+   "company": "WTECHIN Yazılım Bilişim ve Danışmanlık",
+   "url": "https://www.linkedin.com/jobs/view/4497295879/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4497606521": {
+   "t": 1796200318.390097,
+   "title": "Data Scientist",
+   "company": "Bigger Games",
+   "url": "https://www.linkedin.com/jobs/view/4497606521/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494536673": {
+   "t": 1796200320.2790666,
+   "title": "Agricultural Engineer",
+   "company": "KYBERRY ANTALYA",
+   "url": "https://www.linkedin.com/jobs/view/4494536673/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4495155387": {
+   "t": 1796200322.4148853,
+   "title": "Elektro-Optik Sistemler Test ve Doğrulama Mühendisi (Optik ve Opto-mekanik)",
+   "company": "Aselsan",
+   "url": "https://www.linkedin.com/jobs/view/4495155387/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4495161303": {
+   "t": 1796200324.4114642,
+   "title": "Proses Kalite Uzmanı",
+   "company": "TOFAŞ Türk Otomobil Fabrikası A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4495161303/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -19389,19 +19446,23 @@
   "d50bb07687d43e55": "linkedin:4497290935",
   "2b2e11edcd4a4eb6": "elemannet:4818227",
   "26dccee2a7f7732f": "isbul:101214",
-  "ba3da5c34f9fc573": "isbul:101157"
+  "ba3da5c34f9fc573": "isbul:101157",
+  "563402f29cdf5e7b": "linkedin:4495157531",
+  "449774d0f62a1f6b": "linkedin:4497295879",
+  "771e3d6f4b286545": "linkedin:4497606521",
+  "4a71a693db4a6849": "linkedin:4494536673",
+  "3f4f758d136b5a78": "linkedin:4495155387",
+  "91c4d973bc40995a": "linkedin:4495161303"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796199421.9008,
-   "fails": 4,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Python&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796194907.6225576,
-   "alerted": true,
+   "last_run": 1796200307.4577658,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796200309.1045914,
+   "alerted": false,
    "ctx": {
-    "cursor": 12,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 18
    }
   },
   "kariyernet": {
@@ -19599,27 +19660,10 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 1
+   "rej_remote": 4
   }
  },
  "details": {
-  "kariyernet:2409743": {
-   "t": 1794990718.3038855,
-   "source": "kariyernet",
-   "title": "Saha Satış Uzmanı",
-   "company": "Happy İnsan Kaynakları",
-   "location": "Karaman +69 il daha",
-   "work_mode": "İş Yerinde",
-   "posted": "2 gün",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "",
-   "track_from": "title",
-   "llm": {},
-   "description": "Aday Kriterleri: Tecrübe: Tecrübeli / Tecrübesiz; Eğitim Seviyesi: Ön Lisans(Öğrenci), Ön Lisans(Mezun), Üniversite(Mezun), Üniversite(Öğrenci), Yüksek Lisans(Öğrenci), Yüksek Lisans(Mezun), Lise(Mezun); Askerlik Durumu: Yapıldı, Muaf, Tecilli, Yapılmadı\n\nDanışmanlığını yapmakta olduğumuz Türkiye'nin hizmet ve finans sektörlerinde lider kurumsal müşterilerimiz için \"\nSaha Satış Uzmanları\n\" arıyoruz.\nÜniversite/MYO mezunu veya devam zorunluluğu bulunmayan bir lisans bölümünde son sınıf öğrencisi,\nBankacılık / Sigortacılık sektöründe kariyer hedefleyen,\nPerformansa dayalı yüksek gelir hedefi ola"
-  },
   "linkedin:4490860747": {
    "t": 1794992487.6868706,
    "source": "linkedin",
@@ -29137,6 +29181,57 @@
    "track_from": "title",
    "llm": {},
    "description": "Job Description:\nCollect, process, and analyze data to provide actionable insights that support business decisions.\nDevelop and maintain dashboards, reports, and data visualization tools to track key performance indicators (KPIs).\nWork closely with cross-functional teams to identify data trends, patterns, and opportunities for process improvement.\nClean, validate, and interpret large datasets from multiple sources to ensure data accuracy and consistency.\nAssist in developing predictive models and automation tools to enhance data-driven decision-making.\nPresent findings and recommendations to m"
+  },
+  "linkedin:4497606521": {
+   "t": 1796200318.390133,
+   "source": "linkedin",
+   "title": "Data Scientist",
+   "company": "Bigger Games",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "We're looking for a\nData Scientist\nwho thrives on solving complex problems and uncovering insights that drive top-performing games. In this role, you'll collaborate closely with the Marketing, Development, and Product teams to analyze player behaviour, optimize game performance, and turn data into actionable strategies. Your expertise in statistical analysis, machine learning, and data visualization will play a key role in shaping our games and enhancing player experiences.\nABOUT THIS ROLE:\nExtract insights from large datasets to identify trends and opportunities.\nDevelop and implement data mo"
+  },
+  "linkedin:4494536673": {
+   "t": 1796200320.279103,
+   "source": "linkedin",
+   "title": "Agricultural Engineer",
+   "company": "KYBERRY ANTALYA",
+   "location": "Antalya, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "description",
+   "llm": {},
+   "description": "Company Description\nKYBERRY TARIM TEKNOLOJİ S.T.L.Ş. is an agricultural company based in the Kundu area of Antalya, Türkiye, specializing in greenhouse, soilless strawberry production. The company operates across a total area of 26 dönüms, focusing on modern cultivation techniques to optimize yield and quality. With an emphasis on controlled-environment agriculture, KYBERRY Tarım Teknoloji integrates technology into daily farming operations. The team is committed to sustainable practices, efficient resource use, and delivering high-quality products to the market.\nRole Description\nWe offer full"
+  },
+  "linkedin:4495155387": {
+   "t": 1796200322.4149349,
+   "source": "linkedin",
+   "title": "Elektro-Optik Sistemler Test ve Doğrulama Mühendisi (Optik ve Opto-mekanik)",
+   "company": "Aselsan",
+   "location": "Ankara, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "description",
+   "llm": {},
+   "description": "ASELSAN Mikroelektronik ve Elektro-Optik Sistemler (MEOS) Sektör Başkanlığı bünyesinde Akyurt yerleşkesindeki faaliyetlerimizde bize güç katacak;\nüniversitelerin Elektronik, Elektrik-Elektronik, Makine, Mekatronik, Fizik\nMühendisliği bölümlerinden mezun\nElektro-Optik Sistemler Test ve Doğrulama Mühendisi (Optik ve Opto-mekanik)\nçalışma arkadaşları arıyoruz.\nBU POZİSYONDA EN ÖNEM VERDİĞİMİZ YETKİNLİKLER VE DENEYİMLER\nElektro-optik ve/veya mikroelektronik sistemler (kamera sistemleri, IR sensörler, lazer sistemleri vb.) konusunda bilgi sahibi,\nOptik ve optomekanik sistemler konusunda deneyimli,\n"
   }
  },
  "pending": {}
