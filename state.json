@@ -17872,6 +17872,53 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4495191539": {
+   "t": 1796219158.8971832,
+   "title": "Quality Section Head",
+   "company": "Bel",
+   "url": "https://www.linkedin.com/jobs/view/4495191539/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4487140007": {
+   "t": 1796219158.8973722,
+   "title": "Senior Network Security Engineer",
+   "company": "OnBT",
+   "url": "https://www.linkedin.com/jobs/view/4487140007/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4497660437": {
+   "t": 1796219160.7355967,
+   "title": "Mekanik Tasarım Mühendisi - Rig Test Sistemleri Geliştirme",
+   "company": "TEITECH",
+   "url": "https://www.linkedin.com/jobs/view/4497660437/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "linkedin:4495197144": {
+   "t": 1796219162.6201255,
+   "title": "Network&Cyber Security Administrator",
+   "company": "TAV Technologies",
+   "url": "https://www.linkedin.com/jobs/view/4495197144/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "elemannet:4818722": {
+   "t": 1796219211.0194316,
+   "title": "Mağaza Müdürü",
+   "company": "File Mağazaları",
+   "url": "https://www.eleman.net/is-ilani/magaza-muduru-i4818722",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -19786,52 +19833,57 @@
   "5f1c8c9a10e1b54e": "linkedin:4495188013",
   "5b908472f16cbeee": "linkedin:4489628899",
   "8e9613f2b403d0f4": "linkedin:4487858836",
-  "d44b10756d478b9f": "linkedin:4495185786"
+  "d44b10756d478b9f": "linkedin:4495185786",
+  "7ffd6219de978e79": "linkedin:4495191539",
+  "f0ad8c0e0f6e9fcc": "linkedin:4487140007",
+  "d63c5adc64d84060": "linkedin:4497660437",
+  "c004199adebebb40": "linkedin:4495197144",
+  "9bb17d0cbe79c58a": "elemannet:4818722"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796218273.5262938,
+   "last_run": 1796219158.8966534,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796218273.5262957,
+   "last_ok": 1796219158.8966548,
    "alerted": false,
    "ctx": {
-    "cursor": 16
+    "cursor": 2
    }
   },
   "kariyernet": {
-   "last_run": 1796217397.725234,
+   "last_run": 1796219205.2784073,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796217397.7252355,
+   "last_ok": 1796219205.2784095,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1796215585.4651432,
+   "last_run": 1796219211.0192986,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796215585.4651456,
+   "last_ok": 1796219211.0192997,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796215590.6108556,
+   "last_run": 1796219216.1618922,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796215590.6108577,
+   "last_ok": 1796219216.1618934,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796212020.293082,
+   "last_run": 1796219219.215515,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796212020.2930832,
+   "last_ok": 1796219219.215516,
    "alerted": false,
    "ctx": {}
   }
@@ -19994,7 +20046,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 15
+   "rej_remote": 16
   }
  },
  "details": {
@@ -29515,6 +29567,40 @@
    "track_from": "title",
    "llm": {},
    "description": "B2B platformumuz ile ERP programları arasında yürüyen entegrasyon süreçlerinde görev alacak; SQL Server tarafı çok güçlü, ERP mantığını bilen ve aynı zamanda C# (.NET) ile entegrasyon servisleri/uygulamaları geliştirebilecek ekip arkadaşı arıyoruz. Bu rolde; stok, sipariş, cari, fiyat, depo/ambar, irsaliye/fatura gibi temel ERP süreçlerinin B2B’ye doğru, izlenebilir ve performanslı şekilde aktarılması ana sorumluluk olacak.\nNe Yapacaksınız?\nERP ↔ B2B entegrasyonlarında uçtan uca veri akışlarını analiz etmek, tasarlamak ve geliştirmek\nSQL Server (T-SQL) tarafında:\nStored procedure / function / "
+  },
+  "linkedin:4497660437": {
+   "t": 1796219160.735637,
+   "source": "linkedin",
+   "title": "Mekanik Tasarım Mühendisi - Rig Test Sistemleri Geliştirme",
+   "company": "TEITECH",
+   "location": "Eskişehir, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "TEI Teknoloji A.Ş. (TEITECH) olarak havacılık motorları ve güç sistemleri alanında özgün teknolojiler geliştirirken; ileri mühendislik, malzeme teknolojileri ve araştırma ve geliştirme yetkinliklerimizi ortak bir hedef doğrultusunda ileri taşıyoruz.\nTF35000 ve TS3000 motor programlarından yardımcı güç ünitelerine, malzeme teknolojilerinden araştırma ve geliştirme çalışmalarına uzanan geniş yetkinlik alanlarımızla, Türkiye'nin özgün havacılık motoru geliştirme kapasitesine yeni bir ivme kazandırıyoruz.\nGüçlü araştırma ve geliştirme altyapımız ve nitelikli insan kaynağımızla birlikte özgün motor"
+  },
+  "linkedin:4495197144": {
+   "t": 1796219162.620162,
+   "source": "linkedin",
+   "title": "Network&Cyber Security Administrator",
+   "company": "TAV Technologies",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "Are you ready to join TAV Technologies family and create the aviation of tomorrow ?\nNow It is your time to be a part of future !\nWho We Are?\nTAV Technologies, a subsidiary of TAV Airports Holding which is a member of Groupe ADP, is a leading technology brand; designing, developing, and implementing aviation software solutions and services globally. TAV Technologies provides technology solutions to the aviation industry across 4 continents and over 20 countries, serving over 50 airports with a diverse portfolio of 40+ products and services.\nWhat We Do:\nWe bring unparalleled levels of efficiency"
   }
  },
  "pending": {}
