@@ -17863,6 +17863,15 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4495185786": {
+   "t": 1796218273.5274794,
+   "title": "SENIOR AI ENGINEER / SENIOR AI AGENT DEVELOPER",
+   "company": "QNB Türkiye",
+   "url": "https://www.linkedin.com/jobs/view/4495185786/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -19776,17 +19785,18 @@
   "6b23cf25fde331e3": "linkedin:4496908226",
   "5f1c8c9a10e1b54e": "linkedin:4495188013",
   "5b908472f16cbeee": "linkedin:4489628899",
-  "8e9613f2b403d0f4": "linkedin:4487858836"
+  "8e9613f2b403d0f4": "linkedin:4487858836",
+  "d44b10756d478b9f": "linkedin:4495185786"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796217355.106309,
+   "last_run": 1796218273.5262938,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796217355.1063104,
+   "last_ok": 1796218273.5262957,
    "alerted": false,
    "ctx": {
-    "cursor": 10
+    "cursor": 16
    }
   },
   "kariyernet": {
