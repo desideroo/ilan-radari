@@ -19332,40 +19332,40 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796178677.926179,
+   "last_run": 1796179578.887156,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796178677.9261806,
+   "last_ok": 1796179578.8871572,
    "alerted": false,
    "ctx": {
-    "cursor": 10
+    "cursor": 16
    }
   },
   "kariyernet": {
-   "last_run": 1796177825.9700983,
+   "last_run": 1796179620.1686203,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796177825.9701,
+   "last_ok": 1796179620.1686215,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1796176004.3732333,
+   "last_run": 1796179625.9112988,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796176004.3732352,
+   "last_ok": 1796179625.9113002,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796176009.4518173,
+   "last_run": 1796179630.535837,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796176009.4518185,
+   "last_ok": 1796179630.535838,
    "alerted": false,
    "ctx": {}
   },
