@@ -17486,6 +17486,33 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "elemannet:4818227": {
+   "t": 1796197582.9409015,
+   "title": "Tır Şoförü Uluslararası (Avrupa)",
+   "company": "Barsan Global Lojistik",
+   "url": "https://www.eleman.net/is-ilani/tir-soforu-uluslararasi-avrupa-i4818227",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "isbul:101214": {
+   "t": 1796197589.0366757,
+   "title": "Sporcu Asistanı.",
+   "company": "OKA TENIS KULUBU",
+   "url": "https://isbul.net/is-ilani/beykoz-tenis-kulubu-sporcu-asistani-101214",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "isbul:101157": {
+   "t": 1796197589.0367975,
+   "title": "Kalite Güvence Personeli",
+   "company": "CONALT İLAÇ SAN. TİC. LTD. ŞTİ.",
+   "url": "https://isbul.net/is-ilani/conalt-ilac-san-tic-kalite-guvence-personeli-101157",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -19359,7 +19386,10 @@
   "beb1c2d717a11e58": "linkedin:4487934824",
   "50bed9934e634a9a": "linkedin:4495146278",
   "05b25543763a3474": "elemannet:4818140",
-  "d50bb07687d43e55": "linkedin:4497290935"
+  "d50bb07687d43e55": "linkedin:4497290935",
+  "2b2e11edcd4a4eb6": "elemannet:4818227",
+  "26dccee2a7f7732f": "isbul:101214",
+  "ba3da5c34f9fc573": "isbul:101157"
  },
  "sources": {
   "linkedin": {
@@ -19375,30 +19405,30 @@
    }
   },
   "kariyernet": {
-   "last_run": 1796195812.9396822,
+   "last_run": 1796197576.7368772,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796195812.9396858,
+   "last_ok": 1796197576.7368793,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
-   "last_run": 1796194028.5950675,
+   "last_run": 1796197582.9402516,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796194028.595069,
+   "last_ok": 1796197582.940254,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796194034.5134041,
+   "last_run": 1796197589.0361543,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796194034.5134053,
+   "last_ok": 1796197589.0361555,
    "alerted": false,
    "ctx": {}
   },
@@ -19573,40 +19603,6 @@
   }
  },
  "details": {
-  "linkedin:4490856854": {
-   "t": 1794987957.6580648,
-   "source": "linkedin",
-   "title": "Ağ Yönetimi Uzmanı | İstanbul/Hibrit",
-   "company": "Tein Technology",
-   "location": "İstanbul, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-18",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "",
-   "llm": {},
-   "description": "Ağ Yönetimi Uzmanı Arıyoruz!\nLokasyon: İstanbul (Hibrit)\nDeneyim: Minimum 5 Yıl\nBankacılık ve finans sektöründe görev alacak Ağ Yönetimi Uzmanı arıyoruz.\n🔴 Öncelikli ve Zorunlu Kriterler:\nBankacılık sektöründe ağ altyapısı deneyimi\nCisco Collaboration (CUCM, IPT, IP santral ve video konferans sistemleri)\nCisco ACI / APIC\nCisco ISE\nCisco SD-WAN\nF5 Load Balancer\nGenel Nitelikler\nBankacılık ve finans sektöründe ağ yönetimi deneyimine sahip\nCisco ağ teknolojileri (Switch, Router, Wireless vb.) ile çalışma deneyimli\nWAN/LAN ağ altyapılarının yönetimi, sürekliliğinin sağlanması ve iyileştirilmesi ko"
-  },
-  "linkedin:4490848801": {
-   "t": 1794987959.5416346,
-   "source": "linkedin",
-   "title": "Sistem Yönetimi Uzmanı (Çevresel Sistemler) | Finans Sektörü",
-   "company": "Tein Technology",
-   "location": "İstanbul, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-18",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "",
-   "llm": {},
-   "description": "Sistem Yönetimi Uzmanı (Çevresel Sistemler)\nFinans sektörünün önde gelen kurumlarından biri için deneyimli bir\nÇevresel Sistemler Yönetimi Uzmanı\narıyoruz.\nLokasyon:\nİstanbul\nÇalışma Modeli:\nHibrit\nDeneyim:\n+5 yıl\nSorumluluklar\nActive Directory ve yan servislerinin (KMS, DNS, GPO, DHCP, RDS, WDS, CA, BitLocker, NTP vb.) kurulum, yönetim, bakım, destek ve izleme işlemlerini yürütmek\nExchange Server, Veritas Enterprise Vault, CodeTwo, Microsoft Teams ve SMTP sistemlerinin yönetimini sağlamak\nFileOrbis, File Server ve Print Server yapılarının kurulum, bakım ve desteğini yapmak\nSystem Center Suite"
-  },
   "linkedin:4490860678": {
    "t": 1794988876.4618719,
    "source": "linkedin",
