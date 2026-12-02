@@ -17995,6 +17995,16 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4497668193": {
+   "t": 1796224578.0309489,
+   "title": "Test Engineer",
+   "company": "Hydsoft CO., LTD",
+   "url": "https://www.linkedin.com/jobs/view/4497668193/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -19922,29 +19932,30 @@
   "33e2f94bedc4d94a": "linkedin:4495407029",
   "8e5e4091dce0998a": "linkedin:4495183897",
   "8f81fa8d0704e6df": "kariyernet:4608548",
-  "7dd4ef52084281c6": "linkedin:4495408061"
+  "7dd4ef52084281c6": "linkedin:4495408061",
+  "9de1a5d95909e05e": "linkedin:4497668193"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796223727.5942616,
+   "last_run": 1796224575.8783894,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796223727.5942633,
+   "last_ok": 1796224575.878391,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 18
    }
   },
   "kariyernet": {
-   "last_run": 1796222797.3211112,
+   "last_run": 1796224619.0670679,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796222797.3211133,
+   "last_ok": 1796224619.0670705,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
@@ -20130,27 +20141,10 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 18
+   "rej_remote": 19
   }
  },
  "details": {
-  "kariyernet:4600290": {
-   "t": 1795014139.8752153,
-   "source": "kariyernet",
-   "title": "Sınıf Öğretmeni",
-   "company": "Doğa Koleji",
-   "location": "Karaman +81 il daha",
-   "work_mode": "İş Yerinde",
-   "posted": "1 saat",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "",
-   "track_from": "title",
-   "llm": {},
-   "description": "Aday Kriterleri: Tecrübe: En az 2 yıl tecrübeli; Eğitim Seviyesi: Üniversite(Mezun)\n\nTürkiye’nin En İtibarlı Özel Okulu Doğa Koleji, Öğretmenleriyle Büyümeye Devam Ediyor!\n100’ü Aşkın Kampüs, Çeyrek Asırlık Deneyim ve Türkiye’nin En Güçlü Eğitim Ağı\nEğitim yolculuğumuzun merkezinde yalnızca akademik başarı değil; gelişim, karakter inşası ve geleceğe hazır bireyler yetiştirme sorumluluğu var.\nBu vizyonu birlikte büyüteceğimiz öğretmenlerle Türkiye’nin Doğa’sında eğitim kadromuzu genişletmek istiyoruz.\nKimleri Arıyoruz?\nÜniversitelerin '\nSınıf Öğretmenliği\n' veya '\nÜstün Zekalılar Öğretmenliği\n'"
-  },
   "linkedin:4492040221": {
    "t": 1795015895.654123,
    "source": "linkedin",
@@ -29685,6 +29679,23 @@
    "track_from": "description",
    "llm": {},
    "description": "At ING we encourage you to `\nDo Your Thing\n` to do more of what you love. We’re on a journey that’s centered around our customers, powered by technology and digital environment, driven by smart, determined people. Our customers feel our people are empowering them to stay a step ahead in life and in business. We’re proud of that!\nWe want you to discover and develop yourself while developing others, be creative, be successful, excel at your career life, work agile so new ideas come to life faster! Interested?\nWhat We Offer:\nAt ING, we believe your work should inspire and fulfill you. That’s why "
+  },
+  "linkedin:4497668193": {
+   "t": 1796224578.0309858,
+   "source": "linkedin",
+   "title": "Test Engineer",
+   "company": "Hydsoft CO., LTD",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Geçerli Değil",
+   "track_from": "title",
+   "llm": {},
+   "description": "Responsibilities：\n1. Responsible for mobile phone special modules such as function, performance, power\nconsumption, stability test, we will match the specific position with your professional skills;\n2. Can write test cases independently, maintain and design test schemes;\n3. Analyzed project requirements, designed, developed and maintained functions of related Android modules;\n4. Organize test reports and track problem resolution.\nRequirements：\n1. Bachelor degree or above in software engineering, electronic engineering, computer related majors;\n2. Have rich experience in testing Android mobile "
   }
  },
  "pending": {}
