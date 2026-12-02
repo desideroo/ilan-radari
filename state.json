@@ -17729,6 +17729,36 @@
    "score": null,
    "msg": null,
    "why": "alan dışı meslek"
+  },
+  "linkedin:4495182540": {
+   "t": 1796212002.677089,
+   "title": "Full-Stack Yazılım Geliştirici (Yapay Zekâ Destekli Geliştirme)",
+   "company": "CO2Notr",
+   "url": "https://www.linkedin.com/jobs/view/4495182540/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4497613239": {
+   "t": 1796212005.2616246,
+   "title": "Müşteri Analitiği Veri Bilimi - Bireysel Bankacılık Veri ve İleri Analitik",
+   "company": "Garanti BBVA",
+   "url": "https://www.linkedin.com/jobs/view/4497613239/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4497607688": {
+   "t": 1796212007.6721032,
+   "title": "Business Analyst (Leasing & Factoring)",
+   "company": "Twiser",
+   "url": "https://www.linkedin.com/jobs/view/4497607688/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -19628,17 +19658,20 @@
   "9206d2ad2216b773": "linkedin:4495159695",
   "9f2bbbf17299321d": "linkedin:4495182447",
   "8f0543474cec509a": "linkedin:4497607950",
-  "0a28a02419988650": "kariyernet:4608355"
+  "0a28a02419988650": "kariyernet:4608355",
+  "f57c1f2cc1a86903": "linkedin:4495182540",
+  "cdb76b2a3e3323e4": "linkedin:4497613239",
+  "5862f9ba730b52a7": "linkedin:4497607688"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796211095.3598826,
+   "last_run": 1796211993.66442,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796211095.3598847,
+   "last_ok": 1796211993.664421,
    "alerted": false,
    "ctx": {
-    "cursor": 8
+    "cursor": 14
    }
   },
   "kariyernet": {
@@ -19654,26 +19687,26 @@
    }
   },
   "elemannet": {
-   "last_run": 1796208452.4564285,
+   "last_run": 1796212012.8600042,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796208452.4564304,
+   "last_ok": 1796212012.8600051,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796208456.2454748,
+   "last_run": 1796212017.380879,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796208456.2454762,
+   "last_ok": 1796212017.3808796,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796204792.6327698,
+   "last_run": 1796212020.293082,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796204792.632771,
+   "last_ok": 1796212020.2930832,
    "alerted": false,
    "ctx": {}
   }
@@ -19836,7 +19869,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 8
+   "rej_remote": 11
   }
  },
  "details": {
@@ -29306,6 +29339,57 @@
    "track_from": "title",
    "llm": {},
    "description": "Aday Kriterleri: Tecrübe: En az 2 yıl tecrübeli; Eğitim Seviyesi: Üniversite(Öğrenci), Üniversite(Mezun); Yabancı Dil: İngilizce(Okuma : İleri, Yazma : İleri, Konuşma : İleri)\n\nGENEL NİTELİKLER VE İŞ TANIMI\nExam English\n, yetişkinlere\ntamamen online\nİngilizce eğitimi veren bir eğitim kurumudur. Derslerimizi birebir veya en fazla 5 kişilik küçük gruplar hâlinde, kendi online eğitim platformumuz üzerinden yapıyoruz. Öğrencilerimizin büyük kısmı\nkabin memurluğu, pilotluk gibi havacılık sektöründe kariyer hedefleyen\nya da bu alanda çalışan yetişkinlerdir; bu nedenle konuşma odaklı dersler önceliği"
+  },
+  "linkedin:4495182540": {
+   "t": 1796212002.6771255,
+   "source": "linkedin",
+   "title": "Full-Stack Yazılım Geliştirici (Yapay Zekâ Destekli Geliştirme)",
+   "company": "CO2Notr",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "Biz kimiz\nSDG Danışmanlık Mühendislik ve Eğitim Hizmetleri A.Ş., kurumların karbon ayak izini ölçen, raporlayan ve azaltmasına yardımcı olan bir iklim teknolojisi girişimidir. Yazılım ailemiz:\nCO₂Notr, CO₂Notr+, Carbonize, MyCarbon\nve otellere yönelik sürdürülebilirlik yönetim platformu\nGreenTurGO\n. GSTC (Global Sustainable Tourism Council) üyesiyiz; turizm, sanayi ve kurumsal müşterilerle çalışıyoruz.\nEkibimize, ürünlerimizi uçtan uca geliştirecek ve yapay zekâ araçlarını günlük işinin doğal bir parçası olarak kullanan bir yazılımcı arıyoruz.\nPozisyon\nFull-Stack Yazılım Geliştirici (Yapay Zek"
+  },
+  "linkedin:4497613239": {
+   "t": 1796212005.2616668,
+   "source": "linkedin",
+   "title": "Müşteri Analitiği Veri Bilimi - Bireysel Bankacılık Veri ve İleri Analitik",
+   "company": "Garanti BBVA",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "Yeteneklerin Parladığı Yere Davetlisin\nGaranti BBVA’da yetenek; sahip olduğun bilgi ve deneyimin yanı sıra bakış açın, merakın, güçlü yönlerin ve birlikte yarattığın etki demek. Burada yetenekler değer görür, gelişir ve parlar! Uluslararası bir grubun parçası olarak farklı perspektiflerden öğrenir, dünyadaki iyi uygulamalardan besleniriz.\nBirlikte Yaparız\nyaklaşımıyla farklı ekiplerin ve uzmanlıkların gücünü bir araya getirir, geleceği şekillendiren fikirleri hayata geçiririz. Sen de yeteneğini ortaya koyabileceğin, kapsayıcı bir kültürde üretebileceğin, dünyaya açık bir çalışma ortamında geli"
+  },
+  "linkedin:4497607688": {
+   "t": 1796212007.6721354,
+   "source": "linkedin",
+   "title": "Business Analyst (Leasing & Factoring)",
+   "company": "Twiser",
+   "location": "Gebze",
+   "work_mode": "",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "Outsource kaynak hizmeti verdiğimiz Türkiye'nin önde gelen Bankalarından biri için Leasing ve faktoring iş süreçlerinde deneyimli Business Analyst arayışımız vardır.\nResponsibilities\nLeasing ve faktoring kaynak sistemlerini (sözleşme, ödeme planı, faturalama, temlik, limit-risk, teminat, tahsilat, muhasebe) veri seviyesinde analiz etmek\nSource-to-target mapping (STM) dokümanlarını hazırlamak, iş kurallarını ve dönüşüm mantığını yazılı hale getirmek\nBoyut ve fact tablolarının tasarımına iş tarafından girdi vermek: tanecik seviyesi (grain), tarihsel saklama (SCD), kilit iş anahtarları\nVeri kalit"
   }
  },
  "pending": {}
