@@ -19842,13 +19842,13 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796219158.8966534,
+   "last_run": 1796220104.9446366,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796219158.8966548,
+   "last_ok": 1796220104.9446385,
    "alerted": false,
    "ctx": {
-    "cursor": 2
+    "cursor": 8
    }
   },
   "kariyernet": {
@@ -20050,40 +20050,6 @@
   }
  },
  "details": {
-  "linkedin:4490887775": {
-   "t": 1795010488.8574457,
-   "source": "linkedin",
-   "title": "SAP FI/CO Uzmanı",
-   "company": "HD Holding",
-   "location": "Sarıyer",
-   "work_mode": "",
-   "posted": "2026-11-18",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "title",
-   "llm": {},
-   "description": "Lezzetin gücüne inanan, enerjisiyle fark yaratan bir takıma katılmaya hazır mısın?\nHD Holding, “hakkıyla dışarıda yemek deneyimini herkes için ulaşılabilir kılmak” vizyonuyla Türkiye’nin dört bir yanında HD İskender, Pidem, Makarnam ve KFC markalarıyla lezzet yolculuğunu sürdürüyor.\n300’ü aşkın restoranımız ve 4.000’i aşkın ekip arkadaşımızla, Türkiye’nin en büyük yerli restoran zinciriyiz!\nBaşarımızın ardında;\nTemsil ettiğimiz mutfakların lideri olmak hedefimiz, birlikte büyüyen güçlü ekiplerimiz ve lezzeti bir yaşam biçimi haline getiren marka değerlerimiz var.\nŞimdi bu heyecana sen de ortak"
-  },
-  "linkedin:4490899103": {
-   "t": 1795010498.5181,
-   "source": "linkedin",
-   "title": "SAP Module Executive/Expert – SD",
-   "company": "Hayat",
-   "location": "İstanbul, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-18",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Uzman",
-   "track_from": "title",
-   "llm": {},
-   "description": "Founded in 1987, Hayat operates in the fast-moving consumer goods (FMCG) sector, serving millions of consumers globally with 16 powerful brands. Hayat’s portfolio includes\nMolfix\nand\nBebem Natural\nin baby care;\nMolped\nin feminine care;\nJoly\n,\nEvony\n, and\nGoodcare\nin personal healthcare;\nBingo\n,\nGleen\n,\nTest\n, and\nHas\nin home care;\nPapia\n,\nFamilia\n,\nTeno\n, and\nFocus\nin tissue paper; and\nSholk\nin pet care. As the 4th largest branded diaper manufacturer in the world and the leading tissue producer in the Middle East, Eastern Europe, and Africa, Hayat employs over 10.000 people across its operatio"
-  },
   "linkedin:4490891465": {
    "t": 1795011361.7680151,
    "source": "linkedin",
