@@ -19499,13 +19499,15 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796201198.9544134,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1796202098.8491025,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=yaz%C4%B1l%C4%B1m+geli%C5%9Ftirici&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
    "last_ok": 1796201198.9544146,
    "alerted": false,
    "ctx": {
-    "cursor": 4
+    "cursor": 10,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
@@ -19707,40 +19709,6 @@
   }
  },
  "details": {
-  "linkedin:4490860747": {
-   "t": 1794992487.6868706,
-   "source": "linkedin",
-   "title": "ÖN MUHASEBE PERSONELİ",
-   "company": "AYDEMİR PASLANMAZ GIDA MAKİNALARI",
-   "location": "Konya, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-18",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "Başlangıç Seviye",
-   "track_from": "title",
-   "llm": {},
-   "description": "Aydemir Paslanmaz Gıda Makinaları bünyesinde çalışmak üzere,\nön muhasebe\nalanında\ndeneyimli\npersonel arıyoruz.\nAranan Nitelikler:\nÖn muhasebe alanında\ndeneyimli\n.\nAKINSOFT\nprogramını iyi derecede kullanabilen.\nAlış ve satış faturaları konusunda bilgi sahibi.\nCari hesap, kasa ve banka takibini yapabilen.\nE-Fatura ve E-Arşiv işlemlerine hâkim.\nMS Office programlarını kullanabilen.\nDüzenli, dikkatli ve sorumluluk sahibi.\nKonya'da ikamet eden.\nÇalışma Bilgileri:\nÇalışma Yeri:\nKOBİSAN 4 SANAYİ SİTESİ\nHafta sonları tatildir.\nResmî tatillerde çalışma yoktur.\nİlgilenen adayların başvurularını bekliyor"
-  },
-  "linkedin:4490882005": {
-   "t": 1794992490.0753388,
-   "source": "linkedin",
-   "title": "Reasürans Raporlama Uzmanı",
-   "company": "Gizli Şirket",
-   "location": "İstanbul, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-18",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "",
-   "llm": {},
-   "description": "Genel Nitelikler\nÜniversitelerin Bilgisayar Mühendisliği, Endüstri Mühendisliği, Yönetim Bilişim Sistemleri veya İstatistik bölümlerinden mezun,\nSigorta sektöründe; BT, İş Zekası (BI), Veri Yönetimi veya Raporlama departmanlarında en az 3 yıl deneyimli,\nRaporlama ve veri analizi ihtiyaçlarını karşılayabilecek ileri düzeyde SQL bilgisine sahip (Büyük veri setleri üzerinde analiz yapabilecek, ilişkisel veri tabanı mantığına hakim ve ileri seviye sorgulama tekniklerini kullanabilen)\nSigortacılık, reasürans işlemleri ve ay kapama süreçlerinin veri akış mantığına hakim,\nTercihen uçtan uca) sistem e"
-  },
   "linkedin:4491791748": {
    "t": 1794994273.7151415,
    "source": "linkedin",
