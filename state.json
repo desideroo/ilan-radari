@@ -20008,13 +20008,13 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796233556.6205647,
+   "last_run": 1796234497.6462166,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796233556.6205664,
+   "last_ok": 1796234497.6462185,
    "alerted": false,
    "ctx": {
-    "cursor": 18
+    "cursor": 4
    }
   },
   "kariyernet": {
@@ -20056,7 +20056,7 @@
  },
  "tg_offset": 985447703,
  "paused": false,
- "last_summary": "2026-12-01",
+ "last_summary": "2026-12-02",
  "daily": {
   "2026-11-17": {
    "sent": 19,
