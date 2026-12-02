@@ -18069,6 +18069,25 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4484322728": {
+   "t": 1796247082.2046967,
+   "title": "Satış Danışmanı",
+   "company": "YAR-KİM",
+   "url": "https://www.linkedin.com/jobs/view/4484322728/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "kariyernet:4608735": {
+   "t": 1796247127.8306565,
+   "title": "İş Güvenliği Uzmanı",
+   "company": "Bursagöz Ortak Sağlık ve Güvenlik Birimi",
+   "url": "https://www.kariyer.net/is-ilani/bursagoz-ortak-saglik-ve-guvenlik-birimi-is-guvenligi-uzmani-4608735",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "3+ yıl deneyim"
   }
  },
  "dedupe": {
@@ -20004,31 +20023,31 @@
   "d6fe898501423b79": "linkedin:4489626981",
   "4c891b50744f2a8e": "linkedin:4495195845",
   "eeef88eedfd8a443": "linkedin:4495401692",
-  "92f5b210f7ef9e56": "linkedin:4488386205"
+  "92f5b210f7ef9e56": "linkedin:4488386205",
+  "6a08f440f979b618": "linkedin:4484322728",
+  "5a8390da30904746": "kariyernet:4608735"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796245347.0376885,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Python&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796244387.8444264,
+   "last_run": 1796247082.2040486,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796247082.2040496,
    "alerted": false,
    "ctx": {
-    "cursor": 10,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 16
    }
   },
   "kariyernet": {
-   "last_run": 1796244428.9988177,
+   "last_run": 1796247124.4745178,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796244428.9988194,
+   "last_ok": 1796247124.4745193,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
@@ -20215,26 +20234,18 @@
    "saved": 0,
    "irrelevant": 0,
    "rej_remote": 20
+  },
+  "2026-12-03": {
+   "sent": 0,
+   "dropped": 0,
+   "candidates": 0,
+   "applied": 0,
+   "saved": 0,
+   "irrelevant": 0,
+   "rej_exp": 1
   }
  },
  "details": {
-  "linkedin:4490865719": {
-   "t": 1795037492.6385925,
-   "source": "linkedin",
-   "title": "E-ticaret Uzmanı",
-   "company": "DECORIUM",
-   "location": "Pendik",
-   "work_mode": "",
-   "posted": "2026-11-18",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Başlangıç Seviye",
-   "track_from": "description",
-   "llm": {},
-   "description": "Şirketimizin e-ticaret operasyonlarını büyütme hedefi doğrultusunda, E-Ticaret Uzmanı arayışımız bulunmaktadır.\nGenel Nitelikler\nÜniversitelerin ilgili bölümlerinden mezun,\nE-ticaret operasyon ve site yönetiminde\nen az 3 yıl aktif deneyimli\n(Senior adaylarda daha ileri seviye deneyim tercih sebebidir),\nMS Office programlarını iyi seviyede kullanabilen, tercihen\nMİKRO MRP bilgisine sahip\n,\nE-ticaret altyapı sağlayıcıları ile teknik süreçleri yönetebilecek,\nShopify, Beymen, Boyner, Trendyol, Hepsiburada ve Amazon\nplatformlarının altyapılarına hakim ve aktif kullanmış,\nXML entegrasyon süreçlerine"
-  },
   "linkedin:4491343321": {
    "t": 1795043770.152522,
    "source": "linkedin",
@@ -29718,6 +29729,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Company Description\nTalan – Positive Innovation\nTalan is an international consulting group specializing in innovation and business transformation through technology. With over 7,200 consultants in 21 countries and a turnover of €850M, we are committed to delivering impactful, future-ready solutions.\nTalan at a Glance\nHeadquartered in Paris and operating globally, Talan combines technology, innovation, and empowerment to deliver measurable results for our clients. Over the past 22 years, we’ve built a strong presence in the IT and consulting landscape, and we’re on track to reach €1 billion in "
+  },
+  "kariyernet:4608735": {
+   "t": 1796247127.830694,
+   "source": "kariyernet",
+   "title": "İş Güvenliği Uzmanı",
+   "company": "Bursagöz Ortak Sağlık ve Güvenlik Birimi",
+   "location": "Bursa",
+   "work_mode": "Uzaktan",
+   "posted": "1 gün",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "3+ yıl deneyim",
+   "warnings": [],
+   "seniority": "",
+   "track_from": "description",
+   "llm": {},
+   "description": "Aday Kriterleri: Tecrübe: 3 - 10 yıl arası; Eğitim Seviyesi: Ön Lisans(Mezun), Üniversite(Mezun), Yüksek Lisans(Öğrenci), Yüksek Lisans(Mezun); Askerlik Durumu: Yapıldı; Ehliyet: B sınıfı\n\nİŞ GÜVENLİĞİ UZMANI ARIYORUZ\nGÖZ OSGB bünyesinde, Bursa’daki projelerimizde değerlendirilmek üzere İş Güvenliği Uzmanı arıyoruz.\nÜniversitelerin İş Sağlığı ve Güvenliği, Mühendislik veya ilgili lisans / ön lisans bölümlerinden mezun,\nÇalışma ve Sosyal Güvenlik Bakanlığı onaylı\nA/B/C sınıfı İş Güvenliği Uzmanı\nbelgesine sahip,\nTercihen üretim, ağır sanayi, inşaat, sağlık veya hizmet sektöründe İSG alanında de"
   }
  },
  "pending": {}
