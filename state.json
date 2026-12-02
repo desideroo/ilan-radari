@@ -17458,6 +17458,15 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4495146278": {
+   "t": 1796189535.9907682,
+   "title": "Specialist, Business Consultant",
+   "company": "Danfoss",
+   "url": "https://www.linkedin.com/jobs/view/4495146278/",
+   "status": "sent",
+   "score": 48,
+   "msg": 86
   }
  },
  "dedupe": {
@@ -19328,19 +19337,18 @@
   "f9969f503375c587": "linkedin:4488371512",
   "493dd05f419c8b53": "linkedin:4497041241",
   "a17e75f4a149d73b": "kariyernet:4607401",
-  "beb1c2d717a11e58": "linkedin:4487934824"
+  "beb1c2d717a11e58": "linkedin:4487934824",
+  "50bed9934e634a9a": "linkedin:4495146278"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796188574.8891084,
-   "fails": 2,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Karaman%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
-   "last_ok": 1796186805.54842,
+   "last_run": 1796189503.6240807,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796189503.6240828,
    "alerted": false,
    "ctx": {
-    "cursor": 18,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 4
    }
   },
   "kariyernet": {
@@ -19372,10 +19380,10 @@
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796182315.984057,
+   "last_run": 1796189509.2951016,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796182315.9840586,
+   "last_ok": 1796189509.295104,
    "alerted": false,
    "ctx": {}
   }
@@ -19530,26 +19538,17 @@
    "saved": 0,
    "irrelevant": 0,
    "rej_remote": 33
+  },
+  "2026-12-02": {
+   "sent": 1,
+   "dropped": 0,
+   "candidates": 1,
+   "applied": 0,
+   "saved": 0,
+   "irrelevant": 0
   }
  },
  "details": {
-  "kariyernet:4594925": {
-   "t": 1794979913.7084436,
-   "source": "kariyernet",
-   "title": "Saha Satış Uzmanı - Banka / Sigorta",
-   "company": "ParlaRC Consulting",
-   "location": "Karaman +39 il daha",
-   "work_mode": "Hibrit",
-   "posted": "7 saat",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "",
-   "track_from": "title",
-   "llm": {},
-   "description": "Aday Kriterleri: Tecrübe: Tecrübeli / Tecrübesiz; Eğitim Seviyesi: Ön Lisans(Öğrenci), Ön Lisans(Mezun), Üniversite(Öğrenci), Üniversite(Mezun), Yüksek Lisans(Öğrenci), Yüksek Lisans(Mezun); Askerlik Durumu: Tecilli, Yapıldı\n\nDanışmanlığını yapmakta olduğumuz Türkiye'nin lider Banka - Sigorta ve FinTECH şirketleri arasında olan iş ortaklarımızın kadrolarında görevlendirilmek üzere; banka / sigorta ürünlerinin satışını sahada gerçekleştirecek, satış alanında kariyer hedefleyen ''Saha Satış Uzmanları'' arayışımız bulunmaktadır.\nGENEL NİTELİKLER\nFinans sektöründe kariyer hedefleyen,\nEn az önlisan"
-  },
   "linkedin:4490843774": {
    "t": 1794981706.9337337,
    "source": "linkedin",
@@ -29275,6 +29274,36 @@
    "track_from": "title",
    "llm": {},
    "description": "Aday Kriterleri: Tecrübe: 3 - 99 yıl arası; Eğitim Seviyesi: Lise(Mezun), Ön Lisans(Mezun), Üniversite(Mezun)\n\nSabah Emaye Soba Dayanıklı Tüketim Malları San.Ti, Akşehir Organize Sanayi Bölgesi’nde şömine sobası üretimi yapan; dökümhane, emaye, montaj ve sevkiyat bölümleriyle entegre bir üretim yapılanmasına sahip bir şirkettir. Bu yapıyı güçlendirmek üzere, SolidWorks konusunda uzman bir\nCAD / CAM Sorumlusu\narıyoruz.\nGenel Nitelikler\nTercihen Meslek Lisesi, Teknik Lise veya Meslek Yüksekokullarının Makine, Mekatronik, CAD/CAM, Teknik Resim vb. bölümlerinden mezun,\nSolidWorks’ü ileri seviyede "
+  },
+  "linkedin:4495146278": {
+   "t": 1796189535.9908729,
+   "source": "linkedin",
+   "title": "Specialist, Business Consultant",
+   "company": "Danfoss",
+   "location": "Greater Istanbul",
+   "work_mode": "Uzaktan",
+   "posted": "2026-12-02",
+   "tracks": [
+    "erp"
+   ],
+   "rule_score": 40,
+   "reject": "",
+   "warnings": [
+    "Dil: ileri/akıcı İngilizce isteniyor (sende B2)"
+   ],
+   "seniority": "Geçerli Değil",
+   "track_from": "description",
+   "llm": {
+    "score": 48,
+    "cv": "05_ERP_SAP",
+    "summary": "Danfoss bünyesinde küresel ölçekte SAP SD süreçlerinin iyileştirilmesi ve iş ihtiyaçlarının SAP çözümlerine dönüştürülmesi hedeflenmektedir. SAP Satış ve Dağıtım (SD), siparişten tahsilata (order-to-cash) ve süreç analizi çalışmaları yürütülecektir.",
+    "why": "Adayın ERP ve iş süreçlerine güçlü ilgisi, Odoo ERP deneyimi, SAP eğitimleri ve pozisyonun uzaktan çalışmaya açık olması role temel bir uyum sağlamaktadır.",
+    "gaps": "SAP SD modülü üzerinde güçlü/uygulamalı proje tecrübesi ve uzman seviyesinde danışmanlık deneyimi eksiktir.",
+    "military_required": false,
+    "min_years": 0,
+    "work_mode": "remote"
+   },
+   "description": "The Impact You'll Make\nAs a Business Consultant specializing in SAP Sales & Distribution (SAP SD), you will help shape how Danfoss serves customers across a global business environment. Your work will improve sales and order-to-cash processes, enabling teams to operate more efficiently while supporting a consistent experience for customers worldwide.\nYou will act as the link between business needs and technology solutions, transforming complex requirements into practical SAP capabilities that drive business value. By helping standardize and simplify processes, you will contribute to scalable solutions that support Danfoss' continued growth and digital transformation journey.\nWorking with colleagues across regions, functions, and cultures, you will play a key role in delivering improvements that make daily work easier, more effective, and more connected.\nWhat You’ll Be Doing\nPartner with business stakeholders to understand process challenges and deliver solutions that improve sales and distribution outcomes.\nTranslate business requirements into SAP solutions that support efficient, scalable, and sustainable ways of working.\nLead process improvement initiatives that simplify operations, strengthen data quality, and increase automation.\nSupport global projects and system enhancements to ensure successful implementation and business adoption.\nCollaborate across functions and regions to solve complex challenges and deliver end-to-end business value\nWhat We're Looking For\nStrong experience with SAP Sales & Distribution (SAP SD) and related business processes.\nGood understanding of end-to-end sales, order-to-cash, and service processes.\nExperience improving business processes and supporting SAP projects or enhancements.\nAbility to analyze business needs and translate them into practical, compliant, and sustainable solutions.\nStrong communication and stakeholder management skills, with the ability to work effectively in a global environment and communicate fluently in English.\nWhat You'll Get From Us\nAt Danfoss, you will have the opportunity to make a meaningful impact in a global organization focused on innovation, sustainability, and continuous improvement.\nYou Can Expect To\nWork on global initiatives that influence how business processes evolve across regions.\nCollaborate with diverse teams and experienced professionals across business and technology functions.\nExpand your expertise through challenging projects, continuous learning, and knowledge sharing.\nContr"
   }
  },
  "pending": {}
