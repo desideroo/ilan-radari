@@ -18695,6 +18695,25 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4396952138": {
+   "t": 1796312807.6428375,
+   "title": "Ön Muhasebe Uzmanı",
+   "company": "Hemsi Tarım Ürünleri Ticaret ve Sanayi A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4396952138/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "kariyernet:4609461": {
+   "t": 1796312848.0006182,
+   "title": "İşe Alım Asistanı (Engelli)",
+   "company": "Gizli Firma",
+   "url": "https://www.kariyer.net/is-ilani/gizli-firma-ise-alim-asistani-engelli-4609461",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -20696,52 +20715,54 @@
   "0f8bd666e3ac1fec": "linkedin:4497198232",
   "36e12d1ee36631cd": "kariyernet:4609361",
   "040d000d60af8618": "linkedin:4498179247",
-  "36e80d057b367bbb": "linkedin:4498165729"
+  "36e80d057b367bbb": "linkedin:4498165729",
+  "54d4ac1d08da941f": "linkedin:4396952138",
+  "f40ed56b982b963e": "kariyernet:4609461"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796311885.5732937,
+   "last_run": 1796312786.4083474,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796311885.5732949,
+   "last_ok": 1796312786.4083486,
    "alerted": false,
    "ctx": {
-    "cursor": 18
+    "cursor": 4
    }
   },
   "kariyernet": {
-   "last_run": 1796311003.0429296,
+   "last_run": 1796312847.9983594,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796311003.042932,
+   "last_ok": 1796312847.9983616,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1796309225.750879,
+   "last_run": 1796312853.5258307,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796309225.75088,
+   "last_ok": 1796312853.525833,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796309232.1861038,
+   "last_run": 1796312858.773566,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796309232.1861048,
+   "last_ok": 1796312858.7735672,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796305593.9123402,
+   "last_run": 1796312861.2890465,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796305593.9123414,
+   "last_ok": 1796312861.2890475,
    "alerted": false,
    "ctx": {}
   }
@@ -20918,40 +20939,6 @@
   }
  },
  "details": {
-  "kariyernet:4596893": {
-   "t": 1795102321.3102038,
-   "source": "kariyernet",
-   "title": "Satın Alma Uzmanı",
-   "company": "ETAP KOZMETİK KİMYA SANAYİ VE DIŞ TİCARET ANONİM ŞİRKETİ",
-   "location": "Konya",
-   "work_mode": "İş Yerinde",
-   "posted": "6 gün",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "",
-   "track_from": "title",
-   "llm": {},
-   "description": "Aday Kriterleri: Tecrübe: En az 3 yıl tecrübeli; Eğitim Seviyesi: Ön Lisans(Mezun), Üniversite(Mezun), Yüksek Lisans(Öğrenci), Yüksek Lisans(Mezun); Yabancı Dil: İngilizce(Okuma : İyi, Yazma : İyi, Konuşma : İyi)\n\nETAP KOZMETİK KİMYA SAN. VE DIŞ TİC. A.Ş., %100 yerli sermayesiyle Konya'daki üretim tesisinde toz, sıvı, asit, kapsül deterjan ve kozmetik ürünlerinin yerli üretimini gerçekleştiren, sektörünün öncü firmalarından biridir.\nSatın Alma\nekibimizde görevlendirilmek üzere Satın Alma Uzmanı arıyoruz.\nGörev tanımı:\nYurtiçi ve yurtdışı tedarikçilerden, üretim ve planlamaların doğrultusunda b"
-  },
-  "linkedin:4490438808": {
-   "t": 1795103182.329098,
-   "source": "linkedin",
-   "title": "IT Engineer - Specialization EDI",
-   "company": "HUGO BOSS",
-   "location": "Gaziemir",
-   "work_mode": "",
-   "posted": "2026-11-17",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Geçerli Değil",
-   "track_from": "description",
-   "llm": {},
-   "description": "Our vision is to establish HUGO BOSS as the leading premium tech-driven fashion platform worldwide and to be one of the top 100 global brands. At HUGO BOSS, we work as a team to apply our knowledge, skills and experience together and create a diversity of ideas and solutions. What unites us? We love fashion, we change fashion!\nAt HUGO BOSS, you have the opportunity to contribute your personality, ideas and creativity — because only when we break new ground together can we create something unique. Become part of our team of more than 19.000 employees worldwide and shape your future at HUGO BOSS"
-  },
   "linkedin:4492177799": {
    "t": 1795115768.58496,
    "source": "linkedin",
@@ -30383,6 +30370,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Hiroba Games develops and publishes mobile and PC games. We're looking for a\nData Analyst\nto help us understand our players, improve our mobile games, and make better decisions about growth and monetization.\nYou'll work closely with our product, performance marketing, publishing, and development teams. Your work will help answer practical questions: Where do players drop off? Which campaigns bring valuable players? What should we improve, test, or invest in next?\nThis is a fully on-site position at our office in Ahlatlıbel, Ankara. Remote and hybrid arrangements are not available.\nWhat You'll "
+  },
+  "linkedin:4396952138": {
+   "t": 1796312807.6428766,
+   "source": "linkedin",
+   "title": "Ön Muhasebe Uzmanı",
+   "company": "Hemsi Tarım Ürünleri Ticaret ve Sanayi A.Ş.",
+   "location": "İzmir",
+   "work_mode": "",
+   "posted": "2026-12-03",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Geçerli Değil",
+   "track_from": "title",
+   "llm": {},
+   "description": "Genel Nitelikler\nEn az Ön Lisans mezunu\nİşyerinde çalışma koşullarına uyum sağlayabilecek\nEn az 1, en fazla 5 yıl Ön Muhasebe Elemanı pozisyonunda deneyim sahibi\nMuhasebe süreçleri ve uygulamaları hakkında bilgi sahibi\nNetsis programını ve MS Office programlarını iyi düzeyde kullanabilen,\nAnalitik düşünme ve problem çözme yeteneğine sahip\nDetaylara önem veren ve dikkatli çalışma alışkanlığına sahip\nTakım çalışmasına yatkın ve iletişim becerileri güçlü\nPlanlama ve organizasyon becerileri gelişmiş\nRol ve Sorumluluklar\nÖn muhasebe işlemlerinin yürütülmesi ve kayıt altına alınması\nFatura işlemleri"
   }
  },
  "pending": {}
