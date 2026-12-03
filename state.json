@@ -18569,6 +18569,35 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4496284838": {
+   "t": 1796306520.6110094,
+   "title": "Engineer - Cooling Technologies (R&D)",
+   "company": "Beko Corporate",
+   "url": "https://www.linkedin.com/jobs/view/4496284838/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496917100": {
+   "t": 1796306530.5254319,
+   "title": "Test Automation Engineer (Cypress Specialist)",
+   "company": "Jobgether",
+   "url": "https://www.linkedin.com/jobs/view/4496917100/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "10+ yıl deneyim"
+  },
+  "linkedin:4497182692": {
+   "t": 1796306532.49918,
+   "title": "Ağ ve Altyapı Uzmanı",
+   "company": "PayTR",
+   "url": "https://www.linkedin.com/jobs/view/4497182692/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -20557,17 +20586,20 @@
   "a041b9dc2751b449": "kariyernet:4608948",
   "47fd46905caa5684": "kariyernet:4609254",
   "a0fa76f537687520": "linkedin:4495475730",
-  "43d8a0375134c9c1": "linkedin:4497141221"
+  "43d8a0375134c9c1": "linkedin:4497141221",
+  "f3f684e36ae4a698": "linkedin:4496284838",
+  "9877ac20209129ec": "linkedin:4496917100",
+  "f881429ebc876427": "linkedin:4497182692"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796304726.3346243,
+   "last_run": 1796306511.5596786,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796304726.334626,
+   "last_ok": 1796306511.5596797,
    "alerted": false,
    "ctx": {
-    "cursor": 16
+    "cursor": 2
    }
   },
   "kariyernet": {
@@ -20774,28 +20806,11 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_exp": 2,
-   "rej_remote": 16
+   "rej_exp": 3,
+   "rej_remote": 17
   }
  },
  "details": {
-  "kariyernet:4601068": {
-   "t": 1795096920.8357453,
-   "source": "kariyernet",
-   "title": "Makine Mühendisi",
-   "company": "Özdöken Tarım Makinaları San.Tic.A.Ş.",
-   "location": "Konya",
-   "work_mode": "İş Yerinde",
-   "posted": "1 saat",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "",
-   "track_from": "title",
-   "llm": {},
-   "description": "Aday Kriterleri: Tecrübe: 1 - 8 yıl arası; Eğitim Seviyesi: Üniversite(Mezun); Ehliyet: B sınıfı\n\nAR-GE sektöründe faaliyet gösteren firmamızda, yenilikçi projelerde görev alacak ve mühendislik çözümleri geliştirebilecek bir Makine Mühendisi arıyoruz. Bu pozisyonda, ileri düzey mühendislik bilgilerinizi kullanarak, dinamik ve hızlı tempolu projelerde liderlik yapacak, takım arkadaşlarınızla iş birliği içinde çalışacak ve şirketimizin teknoloji altyapısını iyileştirmek için katkı sağlayacaksınız.\nGenel Nitelikler\nÜniversitelerin Makine Mühendisliği bölümlerinden mezun\nEn az 1, en fazla 15 yıl M"
-  },
   "linkedin:4492445543": {
    "t": 1795097763.5952744,
    "source": "linkedin",
@@ -30159,6 +30174,40 @@
    "track_from": "title",
    "llm": {},
    "description": "About the Team\nAt Trendyol Tech, our mission is to create a positive impact in our ecosystem by enabling commerce through technology.\nWe solve complex problems with data, creativity, and agility — always driven by real outcomes. With a culture built on learning, collaboration, and ownership, we grow together while building what’s next.\nAbout the Role\nAs a core member of our LLM & Core NLP team, you will play a pivotal role in building intelligent, scalable AI systems that power the next generation of commerce experiences. You will move beyond simply using language models to train and fine-tune"
+  },
+  "linkedin:4496284838": {
+   "t": 1796306520.6110501,
+   "source": "linkedin",
+   "title": "Engineer - Cooling Technologies (R&D)",
+   "company": "Beko Corporate",
+   "location": "İstanbul",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Geçerli Değil",
+   "track_from": "description",
+   "llm": {},
+   "description": "Job description:\nDiscover a Home for Your Talents\nWithin the Beko community, every role feels like home, fostering a sense of belonging and growth. We value mutual respect, progressive thinking, and an inclusive culture where everyone can contribute. Our commitment to sustainable development is driven by trust in technology and a dedication to producing confidently. As a member of our team, you'll have the opportunity to showcase your talents and contribute to building a prosperous future for all.\nApply Now and Be Part of Our Journey to Inspire Sustainable Lives in Every Home!\nWhat awaits you "
+  },
+  "linkedin:4496917100": {
+   "t": 1796306530.5254714,
+   "source": "linkedin",
+   "title": "Test Automation Engineer (Cypress Specialist)",
+   "company": "Jobgether",
+   "location": "Türkiye",
+   "work_mode": "Uzaktan",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "10+ yıl deneyim",
+   "warnings": [],
+   "seniority": "Geçerli Değil",
+   "track_from": "title",
+   "llm": {},
+   "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Test Automation Engineer (Cypress Specialist) based in Turkey.\nWe are seeking an experienced Test Automation Engineer to strengthen the automated testing framework of a large-scale European web platform. In this fully remote role, you will help ensure the platform’s quality, reliability, and stability across multiple release and regression cycles. You will work with an established automation ecosystem, primarily built around Cypress, JavaScript or TypeScript, and No"
   }
  },
  "pending": {}
