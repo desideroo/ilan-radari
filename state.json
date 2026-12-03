@@ -20293,13 +20293,15 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796294779.8775516,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1796295698.8531706,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Konya%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
    "last_ok": 1796294779.8775532,
    "alerted": false,
    "ctx": {
-    "cursor": 16
+    "cursor": 16,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
@@ -20511,23 +20513,6 @@
   }
  },
  "details": {
-  "linkedin:4491307000": {
-   "t": 1795086087.3100114,
-   "source": "linkedin",
-   "title": "Junior Java Developer",
-   "company": "RIGHTYON TECHNOLOGY",
-   "location": "Gebze",
-   "work_mode": "",
-   "posted": "2026-11-18",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Başlangıç Seviye",
-   "track_from": "title",
-   "llm": {},
-   "description": "Rightyon olarak perakende analitiği, IoT ve uç yapay zekâ (edge AI) alanlarında ürünler geliştiriyoruz. Büyüyen backend ekibimize, öğrenmeye istekli ve gerçek ürünler üzerinde sorumluluk almak isteyen bir Junior Java Developer arıyoruz.\nNeler yapacaksın?\n* Java ve Spring Boot ile backend servisleri geliştirmek ve mevcut servislerin bakımını yapmak\n* REST API’ler tasarlamak, yazmak ve belgelemek\n* Sensör ve cihazlardan gelen verileri işleyen servislerde (Kafka, MQTT) görev almak\n* Birim testleri yazmak, kod incelemelerine (code review) katılmak\n* Kıdemli ekip arkadaşlarınla birlikte hata ayıkla"
-  },
   "linkedin:4491393695": {
    "t": 1795086991.8342433,
    "source": "linkedin",
