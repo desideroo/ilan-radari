@@ -18734,6 +18734,24 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4497187867": {
+   "t": 1796315487.377617,
+   "title": "Solution Architect - Analytics & Business Intelligence",
+   "company": "Coca-Cola İçecek",
+   "url": "https://www.linkedin.com/jobs/view/4497187867/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495479874": {
+   "t": 1796315487.3779342,
+   "title": "Senior Machine Learning Engineer",
+   "company": "Buluttan Weather Intelligence",
+   "url": "https://www.linkedin.com/jobs/view/4495479874/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -20739,17 +20757,19 @@
   "54d4ac1d08da941f": "linkedin:4396952138",
   "f40ed56b982b963e": "kariyernet:4609461",
   "5205005973232b07": "linkedin:4498166999",
-  "3979442b3abba069": "linkedin:4497188774"
+  "3979442b3abba069": "linkedin:4497188774",
+  "d386154e7683d1a5": "linkedin:4497187867",
+  "4eeb7958f91692f4": "linkedin:4495479874"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796314564.2037995,
+   "last_run": 1796315487.3767796,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796314564.203801,
+   "last_ok": 1796315487.376781,
    "alerted": false,
    "ctx": {
-    "cursor": 10
+    "cursor": 16
    }
   },
   "kariyernet": {
