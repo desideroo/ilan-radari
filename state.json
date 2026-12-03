@@ -20816,13 +20816,13 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796327171.7766292,
+   "last_run": 1796328080.6585388,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796327171.7766306,
+   "last_ok": 1796328080.6585405,
    "alerted": false,
    "ctx": {
-    "cursor": 8
+    "cursor": 14
    }
   },
   "kariyernet": {
@@ -20846,10 +20846,10 @@
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796324510.731939,
+   "last_run": 1796328085.8267014,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796324510.7319405,
+   "last_ok": 1796328085.826703,
    "alerted": false,
    "ctx": {}
   },
