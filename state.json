@@ -20571,38 +20571,38 @@
    }
   },
   "kariyernet": {
-   "last_run": 1796303804.8758516,
+   "last_run": 1796305580.0204465,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796303804.8758538,
+   "last_ok": 1796305580.020448,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0
+    "cur_konya": 8,
+    "cur_remote": 4
    }
   },
   "elemannet": {
-   "last_run": 1796302039.9741483,
+   "last_run": 1796305585.243268,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796302039.9741507,
+   "last_ok": 1796305585.24327,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796302045.1705482,
+   "last_run": 1796305591.0741389,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796302045.1705492,
+   "last_ok": 1796305591.0741398,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796298437.9854507,
+   "last_run": 1796305593.9123402,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796298437.9854517,
+   "last_ok": 1796305593.9123414,
    "alerted": false,
    "ctx": {}
   }
@@ -20779,40 +20779,6 @@
   }
  },
  "details": {
-  "linkedin:4491620352": {
-   "t": 1795095961.5672553,
-   "source": "linkedin",
-   "title": "Data Science Specialist",
-   "company": "Otobid",
-   "location": "Ataşehir",
-   "work_mode": "",
-   "posted": "2026-11-19",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Uzman",
-   "track_from": "title",
-   "llm": {},
-   "description": "sahibinden.com, one of Türkiye’s leading platforms for buying and selling second-hand vehicles, continues to make life easier for its users with nearly 25 years of industry expertise and innovative solutions such as S-Araç Tedarik Sistemi and Otobid, developed in line with evolving customer needs.\nThrough S-Araç Tedarik Sistemi, professional buyers in the second-hand vehicle market can access a wide range of vehicles via a transparent and reliable platform. With Otobid, individual vehicle owners can sell their cars easily, quickly, and at a competitive market value through an online auction pl"
-  },
-  "linkedin:4481893848": {
-   "t": 1795095963.3841348,
-   "source": "linkedin",
-   "title": "Tam Zamanlı Öğrenci",
-   "company": "97 Yazılım",
-   "location": "İzmit",
-   "work_mode": "",
-   "posted": "2026-11-19",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Stajyer",
-   "track_from": "description",
-   "llm": {},
-   "description": "Full Stack Developer (Junior) – Kocaeli / İzmit (Ofisten)\nKendine güveniyorsan, devamını oku.\nYeteneğinin farkında olan, ama onu nereye taşıyacağını henüz bulamamış birini arıyoruz.\nBir şeyler yapmış, kod yazmış, belki bir proje çıkarmış olabilirsin. Ama asıl istediğin, gerçek işlerin içinde büyümek. Bir ürünün yazılımından SEO’suna, reklamından kullanıcıya ulaşmasına kadar her aşamasını görmek istiyorsun.\nBiz eğitim, sağlık, e-ticaret ve daha birçok alanda yıllardır yazılım geliştiriyoruz. Bugün Türkiye’de ve yurt dışında yapay zekâ projeleri üzerindeyiz.\nSana hazır bir gelecek vaat etmiyoruz"
-  },
   "kariyernet:4601068": {
    "t": 1795096920.8357453,
    "source": "kariyernet",
