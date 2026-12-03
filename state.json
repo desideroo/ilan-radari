@@ -20679,13 +20679,13 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796309171.7407222,
+   "last_run": 1796310093.85414,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796309171.7407236,
+   "last_ok": 1796310093.8541417,
    "alerted": false,
    "ctx": {
-    "cursor": 0
+    "cursor": 6
    }
   },
   "kariyernet": {
