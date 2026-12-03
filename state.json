@@ -18164,6 +18164,26 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4495403674": {
+   "t": 1796282187.6879723,
+   "title": "Research Engineer – AI for Autonomous Wireless Optimization & Digital Twin",
+   "company": "Randstad Türkiye",
+   "url": "https://www.linkedin.com/jobs/view/4495403674/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4495469158": {
+   "t": 1796282189.6436713,
+   "title": "Ar-Ge ve Test Mühendisi",
+   "company": "ecospace",
+   "url": "https://www.linkedin.com/jobs/view/4495469158/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -20109,29 +20129,31 @@
   "ace3acd461be2370": "linkedin:4476775854",
   "2dd3e17dab1e6c80": "linkedin:4495452638",
   "7096596a6dc6e219": "linkedin:4495191280",
-  "37fc34cdea3b3160": "linkedin:4496610553"
+  "37fc34cdea3b3160": "linkedin:4496610553",
+  "7cec73949c1d7614": "linkedin:4495403674",
+  "5f7236871c742768": "linkedin:4495469158"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796281280.6977506,
+   "last_run": 1796282179.270165,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796281280.6977518,
+   "last_ok": 1796282179.2701662,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 18
    }
   },
   "kariyernet": {
-   "last_run": 1796280468.744401,
+   "last_run": 1796282232.0199087,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796280468.7444024,
+   "last_ok": 1796282232.0199099,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
@@ -20327,27 +20349,10 @@
    "saved": 0,
    "irrelevant": 0,
    "rej_exp": 1,
-   "rej_remote": 2
+   "rej_remote": 4
   }
  },
  "details": {
-  "linkedin:4491368998": {
-   "t": 1795071711.9414284,
-   "source": "linkedin",
-   "title": "AI Researcher (Applied AI & MCP) — Python, Models & Cross-Team Impact",
-   "company": "Juuli",
-   "location": "Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-19",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "title",
-   "llm": {},
-   "description": "About Juuli\nJuuli is an AI-native fintech platform built exclusively for Europe’s 43M+ solopreneurs. We bring payments, cards, FX, invoicing and tax automation into one place, with 90-second onboarding and AI at the core of the product.\nWe are a lean team, and every hire here has a direct impact on how we grow.\nThe Role\nYou will be Juuli’s AI Researcher. You will test new models as they appear, work hands-on with Juuli MCP, and turn what you learn into practical decisions for our engineering, design and marketing teams. You will work directly with the founders.\nWhat You’ll Do\nTest and evaluate"
-  },
   "linkedin:4492407315": {
    "t": 1795074376.5812235,
    "source": "linkedin",
@@ -29865,6 +29870,40 @@
    "track_from": "title",
    "llm": {},
    "description": "About EasyApp\nEasyApp is a mobile app studio that builds and runs a portfolio of consumer apps in categories such as tools, lifestyle and entertainment.\nThe role\nWe are hiring a Full Stack Mobile Developer to build, maintain and ship the consumer apps in our portfolio. You will own features end to end: the React Native client, the backend behind it, the release to the stores and the infrastructure that keeps it running.\nWhat you'll do\n• Develop new consumer mobile apps and features with React Native, for both iOS and Android.\n• Maintain and improve the existing apps in our portfolio: bug fixes"
+  },
+  "linkedin:4495403674": {
+   "t": 1796282187.6880176,
+   "source": "linkedin",
+   "title": "Research Engineer – AI for Autonomous Wireless Optimization & Digital Twin",
+   "company": "Randstad Türkiye",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "Türkiye R&D Center is spearheading the development of self-optimizing, self-healing, and energy-efficient 5.5G/6G wireless networks. We are seeking Research Engineers in Computer Science, Electrical Engineering, or Telecommunications to join our research team.\nIn this role, you will bridge the gap between machine learning, control theory, and wireless communications. You will pioneer algorithms for dynamic radio resource allocation, high-fidelity network digital twins, and lightweight edge AI deployment capable of real-time operation under carrier-grade latency and reliability constraints.\nKey"
+  },
+  "linkedin:4495469158": {
+   "t": 1796282189.6437016,
+   "source": "linkedin",
+   "title": "Ar-Ge ve Test Mühendisi",
+   "company": "ecospace",
+   "location": "Çorlu",
+   "work_mode": "",
+   "posted": "2026-12-03",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "Firmamız ecospace markamız bünyesinde, hidrojen teknolojileri ve alternatif yakıt sistemleri alanındaki Ar-Ge çalışmalarımıza katkı sağlayacak\nAr-Ge ve Test Mühendisi\narıyoruz.\nHidrojen yakıt teknolojileri, itki ve yanma sistemleri ile motor test süreçlerinde görev alacak; yenilikçi mühendislik çözümlerinin geliştirilmesinde ve test faaliyetlerinin yürütülmesinde aktif rol üstlenecek ekip arkadaşımızı aramıza katılmaya davet ediyoruz.\nSorumluluklar\nMini jet motoru itki ve yanma test sistemlerinin tasarlanması ve devreye alınması,\nHidrojen ve alternatif yakıtlı motor testlerinin yürütülmesi ve "
   }
  },
  "pending": {}
