@@ -18269,6 +18269,34 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4495162749": {
+   "t": 1796292119.9002624,
+   "title": "Satış Danışmanı",
+   "company": "Qualia Spa & Wellness",
+   "url": "https://www.linkedin.com/jobs/view/4495162749/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495477091": {
+   "t": 1796292119.9006596,
+   "title": "Kalite Yöneticisi",
+   "company": "DeltaV Uzay Teknolojileri",
+   "url": "https://www.linkedin.com/jobs/view/4495477091/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495477150": {
+   "t": 1796292122.5005863,
+   "title": "Aday Mühendis – Bilgisayarlı Görü ve Makine Öğrenmesi",
+   "company": "AYTU Araştırma ve Geliştirme A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4495477150/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -20225,17 +20253,20 @@
   "6ae3359307ad45c6": "linkedin:4495474210",
   "be70671aa0cd72e1": "kariyernet:4609038",
   "f0c8c7ded379f4d6": "kariyernet:4592511",
-  "126d499b7aeecc6f": "elemannet:4819265"
+  "126d499b7aeecc6f": "elemannet:4819265",
+  "6d064c0ad428eec6": "linkedin:4495162749",
+  "77ca1b788d2093de": "linkedin:4495477091",
+  "d79ccca44f9d9397": "linkedin:4495477150"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796290336.71646,
+   "last_run": 1796292119.8996172,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796290336.7164617,
+   "last_ok": 1796292119.8996186,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 18
    }
   },
   "kariyernet": {
@@ -20443,27 +20474,10 @@
    "saved": 0,
    "irrelevant": 0,
    "rej_exp": 2,
-   "rej_remote": 7
+   "rej_remote": 8
   }
  },
  "details": {
-  "linkedin:4491602048": {
-   "t": 1795082484.914392,
-   "source": "linkedin",
-   "title": "Financial Planning and Analysis Supervisor",
-   "company": "Honda Türkiye A.Ş.",
-   "location": "Aliağa",
-   "work_mode": "",
-   "posted": "2026-11-19",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "description",
-   "llm": {},
-   "description": "Job Description\nLead and coordinate the budgeting process across departments.\nAnalyze financial trends, variances, and performance metrics to support business decisions.\nEnsure timely completion of month-end and year-end closing processes.\nMaintain accurate records of direct and indirect costs.\nMonitor actual costs versus budgeted figures and perform variance analysis\nIdentify cost drivers and implement cost control procedures and policies.\nConduct cost-benefit analyses for proposed investments.\nDeliver monthly and quarterly performance reviews to senior management.\nPrepare detailed cost repor"
-  },
   "kariyernet:4559093": {
    "t": 1795082529.4531295,
    "source": "kariyernet",
@@ -29879,6 +29893,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Aday Kriterleri: Tecrübe: En az 2 yıl tecrübeli; Eğitim Seviyesi: Ön Lisans(Mezun), Üniversite(Öğrenci), Üniversite(Mezun), Yüksek Lisans(Öğrenci), Yüksek Lisans(Mezun)\n\nİşin Tanımı\nŞirket içi son kullanıcıların (donanım, yazılım, network, çevre birimleri) karşılaştığı sorunlara yerinde ve zamanında müdahale etmek,\nYeni başlayan personellerin bilgisayar (macOS/Windows), e-posta, yetkilendirme ve donanım kurulumlarını (Onboarding) gerçekleştirmek,\nŞirket envanterinde bulunan bilgisayar, mobil cihaz ve çevre birimlerinin zimmet, bakım ve takip süreçlerini yürütmek,\nÇağrı takip sistemi (Helpdesk "
+  },
+  "linkedin:4495477150": {
+   "t": 1796292122.5006287,
+   "source": "linkedin",
+   "title": "Aday Mühendis – Bilgisayarlı Görü ve Makine Öğrenmesi",
+   "company": "AYTU Araştırma ve Geliştirme A.Ş.",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-03",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "Pozisyon Hakkında:\nAYTU Tech, AgriLook projesinde tarımsal izlemeye yönelik bilgisayarlı görü sistemlerinin ve PORSUK projesinde yapay zekâ tabanlı karar destek sistemlerinin geliştirilmesinde görev alacak bir aday mühendis aramaktadır.\nAgriLook ekibi, saha görüntülerinden ürünlerin tespiti ve segmentasyonu, olgunluk, kalite ve anomali tahmini, multispektral görüntüleme ve büyük pre-trained vision ve vision-language modellerinin tarımsal problemlere uyarlanması üzerinde çalışmaktadır.\nGörev ve Sorumluluklar:\nSaha görüntülerinden veri setleri hazırlamak ve veri kalitesini kontrol etmek.\nNesne t"
   }
  },
  "pending": {}
