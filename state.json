@@ -20059,48 +20059,48 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796268711.4761877,
+   "last_run": 1796269558.600317,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796268711.4761891,
+   "last_ok": 1796269558.6003184,
    "alerted": false,
    "ctx": {
-    "cursor": 14
+    "cursor": 0
    }
   },
   "kariyernet": {
-   "last_run": 1796267820.316473,
+   "last_run": 1796269599.5053353,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796267820.3164752,
+   "last_ok": 1796269599.5053368,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1796266015.8644824,
+   "last_run": 1796269604.9924328,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796266015.8644836,
+   "last_ok": 1796269604.9924345,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796266020.8867736,
+   "last_run": 1796269610.7973266,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796266020.8867748,
+   "last_ok": 1796269610.7973275,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796262409.9249868,
+   "last_run": 1796269613.552761,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796262409.9249876,
+   "last_ok": 1796269613.552762,
    "alerted": false,
    "ctx": {}
   }
