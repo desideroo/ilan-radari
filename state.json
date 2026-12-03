@@ -18106,6 +18106,15 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "elemannet:4818902": {
+   "t": 1796262402.1480417,
+   "title": "Sosyal Medya Uzmanı",
+   "company": "Oka Grup",
+   "url": "https://www.eleman.net/is-ilani/sosyal-medya-uzmani-i4818902",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -20045,54 +20054,53 @@
   "6a08f440f979b618": "linkedin:4484322728",
   "5a8390da30904746": "kariyernet:4608735",
   "f9fa116cdf52189f": "linkedin:4497837400",
-  "de57d846435699c5": "linkedin:4497828199"
+  "de57d846435699c5": "linkedin:4497828199",
+  "f619e19f60b43c83": "elemannet:4818902"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796261497.053181,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Odoo&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796260596.9918647,
+   "last_run": 1796262354.7017605,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796262354.701762,
    "alerted": false,
    "ctx": {
-    "cursor": 6,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 12
    }
   },
   "kariyernet": {
-   "last_run": 1796260638.1394424,
+   "last_run": 1796262396.2826698,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796260638.139444,
+   "last_ok": 1796262396.2826715,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0
+    "cur_konya": 8,
+    "cur_remote": 4
    }
   },
   "elemannet": {
-   "last_run": 1796258817.4432237,
+   "last_run": 1796262402.1475492,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796258817.4432251,
+   "last_ok": 1796262402.1475506,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796258821.6894448,
+   "last_run": 1796262406.6703954,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796258821.689446,
+   "last_ok": 1796262406.6703963,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796255214.6023843,
+   "last_run": 1796262409.9249868,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796255214.6023858,
+   "last_ok": 1796262409.9249876,
    "alerted": false,
    "ctx": {}
   }
