@@ -18223,6 +18223,24 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4497116633": {
+   "t": 1796287566.6939807,
+   "title": "Software Development Specialist / Process Lead",
+   "company": "KoçZer",
+   "url": "https://www.linkedin.com/jobs/view/4497116633/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495474210": {
+   "t": 1796287566.6943753,
+   "title": "Kıdemli Veri Analitiği & İş Zekası Uzmanı",
+   "company": "ARY HOLDING",
+   "url": "https://www.linkedin.com/jobs/view/4495474210/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -20174,44 +20192,46 @@
   "33bcb1c81cdf383e": "linkedin:4495468236",
   "4821fdbaed97b05d": "linkedin:4495464527",
   "9c15990599b696a3": "linkedin:4476545951",
-  "45fcb616345bec52": "linkedin:4381705707"
+  "45fcb616345bec52": "linkedin:4381705707",
+  "960bddde64893710": "linkedin:4497116633",
+  "6ae3359307ad45c6": "linkedin:4495474210"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796286702.710676,
+   "last_run": 1796287566.6936815,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796286702.7106774,
+   "last_ok": 1796287566.6936834,
    "alerted": false,
    "ctx": {
-    "cursor": 8
+    "cursor": 14
    }
   },
   "kariyernet": {
-   "last_run": 1796285828.4376156,
+   "last_run": 1796287609.3357415,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796285828.4376173,
+   "last_ok": 1796287609.3357437,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
-   "last_run": 1796284025.724959,
+   "last_run": 1796287616.0201497,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796284025.7249603,
+   "last_ok": 1796287616.0201511,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796284030.3465014,
+   "last_run": 1796287621.010057,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796284030.3465023,
+   "last_ok": 1796287621.0100582,
    "alerted": false,
    "ctx": {}
   },
@@ -20396,23 +20416,6 @@
   }
  },
  "details": {
-  "linkedin:4492135408": {
-   "t": 1795077971.3509042,
-   "source": "linkedin",
-   "title": "Data Scientist",
-   "company": "Hepsiburada",
-   "location": "İstanbul, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-19",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "title",
-   "llm": {},
-   "description": "At Hepsiburada, we are driven by our mission to improve people's lives by developing innovative products and services. Prioritizing customer satisfaction, we offer over 280 million products across more than 30 categories. Through our marketplace model, we bring together over 100,000 businesses. With Türkiye’s and the region's largest Smart Operations Center, industry-leading R&D initiatives, and innovative solutions, we contribute significantly to the growth of the e-commerce ecosystem. For the past two years, we have proudly held the title of Turkey's most recommended e-commerce platform.\nThr"
-  },
   "linkedin:4481321012": {
    "t": 1795079763.5759125,
    "source": "linkedin",
