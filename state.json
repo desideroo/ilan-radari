@@ -18800,6 +18800,15 @@
    "score": null,
    "msg": null,
    "why": "alan dışı meslek"
+  },
+  "linkedin:4498232442": {
+   "t": 1796328986.5612397,
+   "title": "React Internship (Seo)",
+   "company": "kedy.ai",
+   "url": "https://www.linkedin.com/jobs/view/4498232442/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -20812,29 +20821,30 @@
   "b9e4b088b98fb1c7": "linkedin:4498193242",
   "0cd79045f75b6306": "linkedin:4498198042",
   "7c3a26547ca97533": "linkedin:4495720307",
-  "320599dbafa9f54f": "kariyernet:4609483"
+  "320599dbafa9f54f": "kariyernet:4609483",
+  "50a8bc144be57b31": "linkedin:4498232442"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796328080.6585388,
+   "last_run": 1796328986.5609837,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796328080.6585405,
+   "last_ok": 1796328986.5609853,
    "alerted": false,
    "ctx": {
-    "cursor": 14
+    "cursor": 0
    }
   },
   "kariyernet": {
-   "last_run": 1796327218.6746185,
+   "last_run": 1796329027.570814,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796327218.67462,
+   "last_ok": 1796329027.570816,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
