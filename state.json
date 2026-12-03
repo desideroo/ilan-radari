@@ -18327,6 +18327,72 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4461894088": {
+   "t": 1796296563.9377968,
+   "title": "Senior IT Specialist",
+   "company": "Dream Games",
+   "url": "https://www.linkedin.com/jobs/view/4461894088/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4497138581": {
+   "t": 1796296563.9379835,
+   "title": "Lead SAP SAC (Planning) Consultant",
+   "company": "EPAM Systems",
+   "url": "https://www.linkedin.com/jobs/view/4497138581/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4497151059": {
+   "t": 1796296563.9380708,
+   "title": "Lead SAP IBP Consultant",
+   "company": "EPAM Systems",
+   "url": "https://www.linkedin.com/jobs/view/4497151059/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4497146199": {
+   "t": 1796296565.853115,
+   "title": "Kalite Güvence Asistanı",
+   "company": "FİLE Market",
+   "url": "https://www.linkedin.com/jobs/view/4497146199/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4495468356": {
+   "t": 1796296568.4710677,
+   "title": "Bilgi Teknolojileri Uzmanı",
+   "company": "Pak Yıkama Kiralama AS",
+   "url": "https://www.linkedin.com/jobs/view/4495468356/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4498131208": {
+   "t": 1796296570.2767746,
+   "title": "SAP Process Expert - Source to Pay",
+   "company": "Bosch Türkiye",
+   "url": "https://www.linkedin.com/jobs/view/4498131208/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "kariyernet:4608898": {
+   "t": 1796296612.1720161,
+   "title": "Saha Satış Temsilcisi",
+   "company": "TAŞKIN TELEKOM VE GÜVENLİK SİSTEMLERİ SANAYİ TİCARET LİMİTED ŞİRKETİ",
+   "url": "https://www.kariyer.net/is-ilani/taskin-telekom-ve-guvenlik-sistemleri-sanayi-ticar-saha-satis-temsilcisi-4608898",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -20289,31 +20355,36 @@
   "d79ccca44f9d9397": "linkedin:4495477150",
   "3a0d71af6ceeed34": "linkedin:4495471580",
   "fbdf78cbc55d65cd": "linkedin:4498135451",
-  "47a3a5db4f53c5db": "linkedin:4497119765"
+  "47a3a5db4f53c5db": "linkedin:4497119765",
+  "9df99bc92ecc9ce6": "linkedin:4461894088",
+  "f9ba5dbc86e283f6": "linkedin:4497138581",
+  "beabfedf0ed48e47": "linkedin:4497151059",
+  "8e4880657ad1cbda": "linkedin:4497146199",
+  "716322c3528a56fb": "linkedin:4495468356",
+  "50a13e5f15aeb607": "linkedin:4498131208",
+  "c68bbe86fcf4e8d4": "kariyernet:4608898"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796295698.8531706,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Konya%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
-   "last_ok": 1796294779.8775532,
+   "last_run": 1796296563.9369419,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796296563.9369433,
    "alerted": false,
    "ctx": {
-    "cursor": 16,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 2
    }
   },
   "kariyernet": {
-   "last_run": 1796294829.242519,
+   "last_run": 1796296612.170305,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796294829.2425206,
+   "last_ok": 1796296612.1703064,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
@@ -20509,44 +20580,10 @@
    "saved": 0,
    "irrelevant": 0,
    "rej_exp": 2,
-   "rej_remote": 11
+   "rej_remote": 14
   }
  },
  "details": {
-  "linkedin:4491393695": {
-   "t": 1795086991.8342433,
-   "source": "linkedin",
-   "title": "Çalışan İlişkileri ve Raporlama Uzmanı",
-   "company": "Setur",
-   "location": "İstanbul, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-19",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Uzman",
-   "track_from": "title",
-   "llm": {},
-   "description": "Biz Setur’da çalışma arkadaşlarımızın hayatına her zaman değer katarız. Onlara sınırların ötesinde deneyimler yaşatırız. Mutluluklarına, heyecanlarına, hüzünlerine, yorgunluklarına ortak oluruz.\nMutluluk bizim için bir varış noktası değil, bir yolculuktur. Bu yolculukların dönüm noktalarından biri olan Çalışan İlişkileri ekibimizde “Çalışan İlişkileri ve Raporlama Uzmanı’’ olarak kariyerine devam etmek istiyorsan bu pozisyon tam sana göre!\nİş Tanımı\nRaporlama süreçlerini yürütmek, standartlaştırmak ve geliştirmek.\nPersonel bütçesi ve iş gücü maliyetlerine ilişkin analiz ve raporlamaları hazırl"
-  },
-  "linkedin:4471977588": {
-   "t": 1795086993.5538857,
-   "source": "linkedin",
-   "title": "Sales Operations Business Partner (METCA)",
-   "company": "Everpure",
-   "location": "İstanbul, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-18",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Geçerli Değil",
-   "track_from": "description",
-   "llm": {},
-   "description": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem.\nThis type of work—work that changes the world—is what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us.\nTHE ROLE\nWe are seeking an experienced Sales O"
-  },
   "linkedin:4432232262": {
    "t": 1795087872.2789176,
    "source": "linkedin",
@@ -29882,6 +29919,57 @@
    "track_from": "title",
    "llm": {},
    "description": "About the Company\nMobiversite is a fast-growing tech company building mobile apps and web apps that reach millions of users globally. We’re looking for a proactive Data Analyst with strong communication skills and a willingness to take ownership.\nResponsibilities\nCreate complex analytical SQL queries and transform raw data into structured insights\nDevelop and maintain daily, weekly, and monthly campaign dashboards and reports\nCollaborate with product, marketing, and management teams to guide data-driven decisions\nDesign and interpret A/B tests to measure campaign performance and user behavior\n"
+  },
+  "linkedin:4497146199": {
+   "t": 1796296565.85315,
+   "source": "linkedin",
+   "title": "Kalite Güvence Asistanı",
+   "company": "FİLE Market",
+   "location": "Çekmeköy",
+   "work_mode": "",
+   "posted": "2026-12-03",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "description",
+   "llm": {},
+   "description": "Türkiye’nin en hızlı büyüyen perakende zinciri olarak, binlerce FİLE’ci çalışanımızla, güvenilir ve keyifli alışveriş deneyimini her gün on binlerce müşterimize ulaştırıyoruz.\nSen de bu güçlü yapının içinde kariyerini geliştirmek, birlikte büyümek ve geleceğe değer katmak istiyorsan, başvurunu bekliyoruz.\nKalite Birimimizde görevlendirilmek üzere aşağıdaki kriterlere uygun\n“Kalite Güvence Asistanı”\narıyoruz.\nÜniversitelerin Gıda Mühendisliği bölümlerinden mezun,\nGıda perakende sektörünün Kalite Güvence süreçlerinde minimum 3 yıl deneyim sahibi,\nAnalitik düşünme ve problem çözme yeteneklerine s"
+  },
+  "linkedin:4495468356": {
+   "t": 1796296568.471107,
+   "source": "linkedin",
+   "title": "Bilgi Teknolojileri Uzmanı",
+   "company": "Pak Yıkama Kiralama AS",
+   "location": "Tuzla",
+   "work_mode": "",
+   "posted": "2026-12-03",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "Hakkımızda\nPak Yıkama Kiralama A.Ş., otel, hastane ve diğer kurumsal müşterilerine endüstriyel çamaşır yıkama ve kiralama hizmeti sunmaktadır. Üretim süreçlerinde UHF RFID teknolojilerini kullanarak tekstil ürünlerinin takibini gerçekleştirmektedir.\nTuzla’daki tesisimizde görevlendirilmek üzere; şirketimizin bilgi teknolojileri altyapısı, RFID sistemleri ve teknik operasyonlarının yönetiminde görev alacak bir ekip arkadaşı arıyoruz.\nGörev ve Sorumluluklar\n- Şirket sunucu, ağ (network) ve bilgisayar altyapısının kesintisiz çalışmasının ve güvenliğinin sağlanması.\n- Windows ve Linux sunucu siste"
+  },
+  "linkedin:4498131208": {
+   "t": 1796296570.2768123,
+   "source": "linkedin",
+   "title": "SAP Process Expert - Source to Pay",
+   "company": "Bosch Türkiye",
+   "location": "Manisa",
+   "work_mode": "",
+   "posted": "2026-12-03",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "At Bosch, we care. For you, our business, and our environment.\nLet’s turn visions into reality. At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our areas of activity are every bit as diverse as our outstanding Bosch teams around the world. With their creativity, our teams work on innovative technologies that pave the way for global trends such as automation, electrification, and sustainability. Our responsibility goes far beyond business. We’re bound to the purpose of the Robert Bosch Foundation; our success dir"
   }
  },
  "pending": {}
