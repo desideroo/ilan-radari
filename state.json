@@ -20059,48 +20059,48 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796275888.511895,
+   "last_run": 1796276806.9608867,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796275888.5118966,
+   "last_ok": 1796276806.9608884,
    "alerted": false,
    "ctx": {
-    "cursor": 2
+    "cursor": 8
    }
   },
   "kariyernet": {
-   "last_run": 1796275022.8096716,
+   "last_run": 1796276849.3011093,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796275022.8096726,
+   "last_ok": 1796276849.301111,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
-   "last_run": 1796273203.6688716,
+   "last_run": 1796276854.6498115,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796273203.6688733,
+   "last_ok": 1796276854.6498125,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796273208.0756385,
+   "last_run": 1796276862.021923,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796273208.0756397,
+   "last_ok": 1796276862.021924,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796269613.552761,
+   "last_run": 1796276864.755187,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796269613.552762,
+   "last_ok": 1796276864.7551885,
    "alerted": false,
    "ctx": {}
   }
@@ -20276,23 +20276,6 @@
   }
  },
  "details": {
-  "linkedin:4491373390": {
-   "t": 1795067156.7734196,
-   "source": "linkedin",
-   "title": "Network & Security Engineer",
-   "company": "Tein Technology",
-   "location": "İstanbul, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-19",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Başlangıç Seviye",
-   "track_from": "title",
-   "llm": {},
-   "description": "Kıdemli Ağ Yönetimi Uzmanı\n📍 İstanbul | Hibrit\nPozisyon kapsamında LAN/WAN altyapıları, aktif ağ cihazları, routing & switching, güvenlik, kablosuz ağ, yük dengeleme ve Cisco Collaboration teknolojilerinin uçtan uca operasyonu yürütülecektir.\nAranan Nitelikler\nÜniversitelerin Bilgisayar Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya ilgili bölümlerinden mezun,\nAğ yönetimi, tasarımı ve operasyonlarında en az 5 yıl deneyimli,\nTercihen bankacılık veya finans sektöründe kritik altyapı operasyonları konusunda deneyimli,\nLAN/WAN altyapıları, aktif ağ cihaz"
-  },
   "linkedin:4491368998": {
    "t": 1795071711.9414284,
    "source": "linkedin",
