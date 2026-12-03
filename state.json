@@ -18809,6 +18809,25 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4496588849": {
+   "t": 1796339779.4135199,
+   "title": "DevOps Engineer",
+   "company": "Kartaca",
+   "url": "https://www.linkedin.com/jobs/view/4496588849/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "kariyernet:4564813": {
+   "t": 1796339824.5754266,
+   "title": "Klinik Psikolog",
+   "company": "Psikoloji Türkiye",
+   "url": "https://www.kariyer.net/is-ilani/psikoloji-turkiye-klinik-psikolog-4564813",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -20822,29 +20841,31 @@
   "0cd79045f75b6306": "linkedin:4498198042",
   "7c3a26547ca97533": "linkedin:4495720307",
   "320599dbafa9f54f": "kariyernet:4609483",
-  "50a8bc144be57b31": "linkedin:4498232442"
+  "50a8bc144be57b31": "linkedin:4498232442",
+  "cc9c64e0b21f4b27": "linkedin:4496588849",
+  "1aaf1045dea484c1": "kariyernet:4564813"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796338883.8283691,
+   "last_run": 1796339776.8097332,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796338883.828371,
+   "last_ok": 1796339776.8097343,
    "alerted": false,
    "ctx": {
-    "cursor": 8
+    "cursor": 14
    }
   },
   "kariyernet": {
-   "last_run": 1796338020.0059257,
+   "last_run": 1796339821.067231,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796338020.0059283,
+   "last_ok": 1796339821.0672326,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
@@ -21041,6 +21062,15 @@
    "irrelevant": 0,
    "rej_exp": 3,
    "rej_remote": 25
+  },
+  "2026-12-04": {
+   "sent": 0,
+   "dropped": 0,
+   "candidates": 0,
+   "applied": 0,
+   "saved": 0,
+   "irrelevant": 0,
+   "rej_remote": 1
   }
  },
  "details": {
@@ -30526,6 +30556,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Aday Kriterleri: Tecrübe: En az 3 yıl tecrübeli; Eğitim Seviyesi: Üniversite(Mezun); Askerlik Durumu: Yapıldı; Ehliyet: B sınıfı\n\nTNB Mobil Çözümler A.Ş., teknoloji sektöründe faaliyet gösteren ve çeşitli ürün ile hizmetler sunan bir şirkettir. Çalışanlarına dinamik ve yenilikçi bir çalışma ortamı sağlar. Telekomünikasyon ve mobil teknoloji alanındaki ürün portföyümüzü Türkiye genelinde kurumsal müşterilerle buluşturacak, değer odaklı çalışacak\nBölge Satış Yöneticisi\narıyoruz.\nGenel Nitelikler\nÜniversitelerin ilgili lisans veya ön lisans bölümlerinden mezun,\nB2B (kurumsal) satış alanında en az"
+  },
+  "linkedin:4496588849": {
+   "t": 1796339779.4135551,
+   "source": "linkedin",
+   "title": "DevOps Engineer",
+   "company": "Kartaca",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-01",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "At Kartaca, our biggest goal is to create outstanding solutions for our customers. That’s why we consistently apply international quality standards and globally recognized project management methodologies. We prioritize open-source technologies and strive to develop products we’re genuinely proud of.\nWe’re searching for teammates who share our excitement—curious, value-driven, and ethical individuals who want to grow with us.\nWe’re looking for a\nDevOps Engineer\nwho thrives in a fast-paced, dynamic environment and is passionate about infrastructure performance and reliability. In this role, you"
   }
  },
  "pending": {}
