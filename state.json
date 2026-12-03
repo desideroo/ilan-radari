@@ -20786,22 +20786,22 @@
    }
   },
   "kariyernet": {
-   "last_run": 1796318207.4629939,
+   "last_run": 1796319975.806432,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796318207.4629953,
+   "last_ok": 1796319975.8064342,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
-   "last_run": 1796316427.2845771,
+   "last_run": 1796319980.8421788,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796316427.2845786,
+   "last_ok": 1796319980.8421805,
    "alerted": false,
    "ctx": {}
   },
@@ -20817,10 +20817,10 @@
    }
   },
   "youthall": {
-   "last_run": 1796312861.2890465,
+   "last_run": 1796319984.071191,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796312861.2890475,
+   "last_ok": 1796319984.071192,
    "alerted": false,
    "ctx": {}
   }
