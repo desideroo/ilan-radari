@@ -18393,6 +18393,35 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4495490039": {
+   "t": 1796297489.940727,
+   "title": "Senior Software Developer",
+   "company": "ATP",
+   "url": "https://www.linkedin.com/jobs/view/4495490039/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495470877": {
+   "t": 1796297492.5096748,
+   "title": "Yurtdışı Lojistik Muhasebe Yönetmeni",
+   "company": "Gizli",
+   "url": "https://www.linkedin.com/jobs/view/4495470877/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "linkedin:4495458587": {
+   "t": 1796297494.4365954,
+   "title": "Finans Uzmanı",
+   "company": "Smart Güneş Teknolojileri",
+   "url": "https://www.linkedin.com/jobs/view/4495458587/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
   }
  },
  "dedupe": {
@@ -20362,17 +20391,20 @@
   "8e4880657ad1cbda": "linkedin:4497146199",
   "716322c3528a56fb": "linkedin:4495468356",
   "50a13e5f15aeb607": "linkedin:4498131208",
-  "c68bbe86fcf4e8d4": "kariyernet:4608898"
+  "c68bbe86fcf4e8d4": "kariyernet:4608898",
+  "a5280fc28d31b005": "linkedin:4495490039",
+  "174497eec067e497": "linkedin:4495470877",
+  "f4bac3556c24418f": "linkedin:4495458587"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796296563.9369419,
+   "last_run": 1796297489.940118,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796296563.9369433,
+   "last_ok": 1796297489.9401193,
    "alerted": false,
    "ctx": {
-    "cursor": 2
+    "cursor": 8
    }
   },
   "kariyernet": {
@@ -20584,23 +20616,6 @@
   }
  },
  "details": {
-  "linkedin:4432232262": {
-   "t": 1795087872.2789176,
-   "source": "linkedin",
-   "title": "Deutschsprachiger Software QA Spezialist",
-   "company": "adesso Turkey",
-   "location": "Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-19",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "title",
-   "llm": {},
-   "description": "Wir suchen einen deutschsprachigen Software QA Specialist für unser dynamisches und eigenverantwortliches Team, das Produkte auf Unternehmensebene für lokale und globale Märkte liefert.\nLassen Sie uns gemeinsam\nIhre Zukunft gestalten!\nWo Sie\nprogrammieren, wachsen und andere inspirieren\nkönnen.\nWas wir suchen?\n· Agiles Umfeld mit einem ausgeprägten Verständnis für Qualitätssicherung und Testprozesse sowie einem Fokus auf Innovation und kontinuierliche Verbesserung von Testabläufen\n· Erfahrung im API-Testing mit Tools wie Postman oder SoapUI\n· Erfahrung mit Software-Lebenszyklus-Management, Dok"
-  },
   "linkedin:4492146621": {
    "t": 1795088763.923965,
    "source": "linkedin",
@@ -29970,6 +29985,40 @@
    "track_from": "title",
    "llm": {},
    "description": "At Bosch, we care. For you, our business, and our environment.\nLet’s turn visions into reality. At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our areas of activity are every bit as diverse as our outstanding Bosch teams around the world. With their creativity, our teams work on innovative technologies that pave the way for global trends such as automation, electrification, and sustainability. Our responsibility goes far beyond business. We’re bound to the purpose of the Robert Bosch Foundation; our success dir"
+  },
+  "linkedin:4495470877": {
+   "t": 1796297492.50971,
+   "source": "linkedin",
+   "title": "Yurtdışı Lojistik Muhasebe Yönetmeni",
+   "company": "Gizli",
+   "location": "İstanbul",
+   "work_mode": "",
+   "posted": "2026-12-03",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "Görev ve Sorumluluklar\nYurt dışı iştiraklerin günlük fatura girişlerinin ve muhasebe kayıtlarının SAP S/4HANA FI modülünde doğru, eksiksiz ve zamanında gerçekleştirilmesi.\nMal alımı, stok hareketleri, mal ve hizmet satışları, iade ve transfer işlemlerinin SAP S/4HANA MM ve SD modülleri aracılığıyla muhasebe kayıtlarına doğru şekilde yansıtılmasının sağlanması.\nStok alımlarına ilişkin nakliye, gümrük, sigorta ve diğer maliyet unsurlarının stok maliyetlerine doğru şekilde yansıtılması, ay sonu stok değerleme ve maliyet kapanış işlemlerinin gerçekleştirilmesi.\nSAP FI, MM, SD ve CO modülleri arası"
+  },
+  "linkedin:4495458587": {
+   "t": 1796297494.4366302,
+   "source": "linkedin",
+   "title": "Finans Uzmanı",
+   "company": "Smart Güneş Teknolojileri",
+   "location": "Beykoz",
+   "work_mode": "",
+   "posted": "2026-12-03",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "Smart Güneş Teknolojilerine katılın, yenilenebilir enerjinin geleceğini birlikte şekillendirelim! 🌞\n2014 yılında İstanbul'da kurulan\nSmart Güneş Teknolojileri\n, dünyanın en yenilikçi güneş enerjisi şirketlerinden biridir.\nSürdürülebilirlik, inovasyon ve karbon emisyonlarının azaltılması\nmisyonuyla hareket eden şirketimiz,\nyüksek verimli fotovoltaik güneş panelleri üretimi\nve\ngüneş enerjisi çözümleri\nalanında uzmanlaşmıştır.\nÜretim tesislerimizde,\narazi ve çatı güneş enerjisi santrallerinde kullanılmak üzere kristal silisyum esaslı yüksek verimli güneş panelleri\nüretiyoruz.\n69.363 m² kapalı ala"
   }
  },
  "pending": {}
