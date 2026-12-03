@@ -18513,6 +18513,16 @@
    "status": "dropped",
    "score": 10,
    "msg": null
+  },
+  "linkedin:4495489070": {
+   "t": 1796302905.3607216,
+   "title": "İş Süreçleri Mühendisi",
+   "company": "Gizli",
+   "url": "https://www.linkedin.com/jobs/view/4495489070/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -20495,19 +20505,18 @@
   "aa1277adc8af5e17": "kariyernet:4609156",
   "ccefc63e466b2bfe": "kariyernet:4593909",
   "6f79ef884e88fca7": "kariyernet:4609260",
-  "dc9c61d6171af0e4": "kariyernet:4609186"
+  "dc9c61d6171af0e4": "kariyernet:4609186",
+  "568c29589672d05e": "linkedin:4495489070"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796301990.7861545,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data+scientist&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796301103.6887019,
+   "last_run": 1796302902.944525,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796302902.9445271,
    "alerted": false,
    "ctx": {
-    "cursor": 18,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 4
    }
   },
   "kariyernet": {
@@ -20715,7 +20724,7 @@
    "saved": 0,
    "irrelevant": 0,
    "rej_exp": 2,
-   "rej_remote": 14
+   "rej_remote": 15
   }
  },
  "details": {
@@ -30116,6 +30125,23 @@
     "work_mode": "remote"
    },
    "description": "Aday Kriterleri: Tecrübe: Tecrübeli / Tecrübesiz; Eğitim Seviyesi: Ön Lisans(Öğrenci), Ön Lisans(Mezun), Üniversite(Öğrenci), Üniversite(Mezun), Yüksek Lisans(Öğrenci), Yüksek Lisans(Mezun), Doktora(Öğrenci), Doktora(Mezun)\n\n'Kariyer.net'le Mülakat 101'\nkonulu online eğitimiyle Kariyer.net, şimdi seninle!\nProfesyonel ve etkili özgeçmiş (CV) hazırlama teknikleri\nİnsan kaynakları uzmanlarının özgeçmişte önem verdikleri noktalar\nFarklı mülakat yöntemleri neler?\nMülakat öncesinde, anında ve sonrasında yapılması gerekenler neler?\nMülakatlarda beden dilini nasıl daha etkin kullanabilirsin?\nHepsi ve daha fazlası için  '\nKariyer.net'le Mülakat 101\n'\nonline seminerine katıl, aklına takılan soruları canlı yayında sor, kariyerinde fark yarat!\nKariyer yolculuğun boyunca Kariyer.net her zaman seninle!\nHadi hemen ilana başvur ve yol arkadaşlığımızı başlat!\nTarih:\n8\nAralık\n2026, Salı\nSaat:\n18:30"
+  },
+  "linkedin:4495489070": {
+   "t": 1796302905.360762,
+   "source": "linkedin",
+   "title": "İş Süreçleri Mühendisi",
+   "company": "Gizli",
+   "location": "Ankara, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-03",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "description",
+   "llm": {},
+   "description": "ERP sisteminde görevlendirilmek üzere Finans (FI) alanında 5+ yıl tecrübe sahibi takım arkadaşları arıyoruz.\nİŞ TANIMI\nSAP FI modülü alanında en az 5 yıllık deneyime sahip,\nSAP ile SAP dışı sistemlerin entegrasyonunda deneyim kazanmış ve teknik analiz gerçekleştirebilen,\nOlay, hata ve destek süreçlerinin yönetiminde bilgi ve deneyim sahibi,\nDeğişiklik ve proje yönetimi alanlarında bilgi birikimi ve tecrübesi bulunan,\nAnalitik düşünebilen, süreçleri yorumlayabilen, karar verebilen ve karar alınmasını sağlayabilen, riskleri yönetebilen,\nİşleri takip etme, planlama ve sonuçlandırma konusunda bece"
   }
  },
  "pending": {}
