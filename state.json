@@ -18486,6 +18486,33 @@
    "score": null,
    "msg": null,
    "why": "alan dışı meslek"
+  },
+  "kariyernet:4593909": {
+   "t": 1796302031.0695212,
+   "title": "Genel Başvuru",
+   "company": "AYAZ GRUP TEKNOLOJİ İLETİŞİM HİZMETLERİ SAN. VE TİC.LTD.ŞTİ",
+   "url": "https://www.kariyer.net/is-ilani/ayaz-grup-teknoloji-iletisim-hizmetleri-san-ve-ti-genel-basvuru-4593909",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "kariyernet:4609260": {
+   "t": 1796302031.0699635,
+   "title": "Elektrik Proje Mühendisi",
+   "company": "GENÇ VİZYON ELEKTRİK",
+   "url": "https://www.kariyer.net/is-ilani/genc-vizyon-elektrik-elektrik-proje-muhendisi-4609260",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "kariyernet:4609186": {
+   "t": 1796302063.8352535,
+   "title": "İstanbul Teknik Üniversitesi - Kariyer.Netle Mülakat 101",
+   "company": "Kariyer Etkinlikleri",
+   "url": "https://www.kariyer.net/is-ilani/kariyer-etkinlikleri-istanbul-teknik-universitesi-kariyer-netle-mulak-4609186",
+   "status": "dropped",
+   "score": 10,
+   "msg": null
   }
  },
  "dedupe": {
@@ -20465,44 +20492,49 @@
   "8a73b7ec466b5e8a": "linkedin:4498135548",
   "8c4fee1b14d8744e": "kariyernet:4609111",
   "5396860fd7d95d19": "youthall:BurganBank-75",
-  "aa1277adc8af5e17": "kariyernet:4609156"
+  "aa1277adc8af5e17": "kariyernet:4609156",
+  "ccefc63e466b2bfe": "kariyernet:4593909",
+  "6f79ef884e88fca7": "kariyernet:4609260",
+  "dc9c61d6171af0e4": "kariyernet:4609186"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796301103.6887,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1796301990.7861545,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data+scientist&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
    "last_ok": 1796301103.6887019,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 18,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
-   "last_run": 1796300206.0935025,
+   "last_run": 1796302031.0684628,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796300206.093504,
+   "last_ok": 1796302031.068465,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1796298428.4042783,
+   "last_run": 1796302039.9741483,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796298428.4042795,
+   "last_ok": 1796302039.9741507,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796298434.4206786,
+   "last_run": 1796302045.1705482,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796298434.4206796,
+   "last_ok": 1796302045.1705492,
    "alerted": false,
    "ctx": {}
   },
@@ -20677,8 +20709,8 @@
   },
   "2026-12-03": {
    "sent": 0,
-   "dropped": 0,
-   "candidates": 0,
+   "dropped": 1,
+   "candidates": 1,
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
@@ -30056,6 +30088,34 @@
    "track_from": "title",
    "llm": {},
    "description": "Aday Kriterleri: Tecrübe: En az 1 yıl tecrübeli; Eğitim Seviyesi: Lise(Mezun), Ön Lisans(Mezun), Üniversite(Mezun)\n\nFİRMA HAKKINDA\nWoontegra Yazılım; avukatlar, bilirkişiler ve kooperatifler için yazılım geliştiren bir şirkettir. Ürünlerimiz:\n• Bilirkişi Hesap: İşçilik alacakları (fazla mesai, kıdem, ihbar, yıllık izin vb.) hesaplama programı\n• Aktüerya Hesaplama Programı\n• Müvekkil Kasası: Avukatlar için müvekkil hesap takip programı\n• Avukat Web Siteleri: Avukatlara özel, hazır web sitesi paketleri\n• KoopPlus: Kooperatifler için aidat takip programı vs.\nBüyüyen ekibimize, müşterilerimizle te"
+  },
+  "kariyernet:4609186": {
+   "t": 1796302063.83536,
+   "source": "kariyernet",
+   "title": "İstanbul Teknik Üniversitesi - Kariyer.Netle Mülakat 101",
+   "company": "Kariyer Etkinlikleri",
+   "location": "Adana",
+   "work_mode": "Uzaktan",
+   "posted": "1 saat",
+   "tracks": [
+    "fullstack"
+   ],
+   "rule_score": 45,
+   "reject": "",
+   "warnings": [],
+   "seniority": "",
+   "track_from": "description",
+   "llm": {
+    "score": 10,
+    "cv": "06_Genel",
+    "summary": "Kariyer.net tarafından düzenlenen, özgeçmiş hazırlama ve mülakat teknikleri konulu online bir eğitim semineridir. İstihdam veya iş fırsatı içermeyen bir etkinlik duyurusudur.",
+    "why": "Adayın mülakat ve özgeçmiş hazırlık süreçleri hakkında genel bilgi edinmesini sağlayabilecek bir webinardır.",
+    "gaps": "Gerçek bir iş ya da staj ilanı değildir, yalnızca bilgilendirici online eğitim etkinliğidir.",
+    "military_required": false,
+    "min_years": 0,
+    "work_mode": "remote"
+   },
+   "description": "Aday Kriterleri: Tecrübe: Tecrübeli / Tecrübesiz; Eğitim Seviyesi: Ön Lisans(Öğrenci), Ön Lisans(Mezun), Üniversite(Öğrenci), Üniversite(Mezun), Yüksek Lisans(Öğrenci), Yüksek Lisans(Mezun), Doktora(Öğrenci), Doktora(Mezun)\n\n'Kariyer.net'le Mülakat 101'\nkonulu online eğitimiyle Kariyer.net, şimdi seninle!\nProfesyonel ve etkili özgeçmiş (CV) hazırlama teknikleri\nİnsan kaynakları uzmanlarının özgeçmişte önem verdikleri noktalar\nFarklı mülakat yöntemleri neler?\nMülakat öncesinde, anında ve sonrasında yapılması gerekenler neler?\nMülakatlarda beden dilini nasıl daha etkin kullanabilirsin?\nHepsi ve daha fazlası için  '\nKariyer.net'le Mülakat 101\n'\nonline seminerine katıl, aklına takılan soruları canlı yayında sor, kariyerinde fark yarat!\nKariyer yolculuğun boyunca Kariyer.net her zaman seninle!\nHadi hemen ilana başvur ve yol arkadaşlığımızı başlat!\nTarih:\n8\nAralık\n2026, Salı\nSaat:\n18:30"
   }
  },
  "pending": {}
