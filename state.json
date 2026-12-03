@@ -18251,6 +18251,24 @@
    "score": null,
    "msg": null,
    "why": "2+ yıl deneyim"
+  },
+  "kariyernet:4592511": {
+   "t": 1796291178.9999523,
+   "title": "Bölge Müdürü",
+   "company": "SİNPAŞ TASARRUF FİNANSMAN A.Ş.",
+   "url": "https://www.kariyer.net/is-ilani/sinpas-tasarruf-finansman-a-s-bolge-muduru-4592511",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "elemannet:4819265": {
+   "t": 1796291184.8771458,
+   "title": "Satış Temsilcisi",
+   "company": "Davet Otomotiv",
+   "url": "https://www.eleman.net/is-ilani/satis-temsilcisi-i4819265",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -20205,7 +20223,9 @@
   "45fcb616345bec52": "linkedin:4381705707",
   "960bddde64893710": "linkedin:4497116633",
   "6ae3359307ad45c6": "linkedin:4495474210",
-  "be70671aa0cd72e1": "kariyernet:4609038"
+  "be70671aa0cd72e1": "kariyernet:4609038",
+  "f0c8c7ded379f4d6": "kariyernet:4592511",
+  "126d499b7aeecc6f": "elemannet:4819265"
  },
  "sources": {
   "linkedin": {
@@ -20219,38 +20239,38 @@
    }
   },
   "kariyernet": {
-   "last_run": 1796289404.6705348,
+   "last_run": 1796291178.9978561,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796289404.6705365,
+   "last_ok": 1796291178.9978583,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1796287616.0201497,
+   "last_run": 1796291184.8765182,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796287616.0201511,
+   "last_ok": 1796291184.87652,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796287621.010057,
+   "last_run": 1796291189.1796746,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796287621.0100582,
+   "last_ok": 1796291189.1796758,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796284033.6989453,
+   "last_run": 1796291192.603816,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796284033.698946,
+   "last_ok": 1796291192.6038177,
    "alerted": false,
    "ctx": {}
   }
@@ -20427,40 +20447,6 @@
   }
  },
  "details": {
-  "kariyernet:4600628": {
-   "t": 1795080738.1977916,
-   "source": "kariyernet",
-   "title": "Satış ve Tanıtım Personeli",
-   "company": "Hakman Elektronik San. ve Tic. AŞ",
-   "location": "Karaman +81 il daha",
-   "work_mode": "İş Yerinde",
-   "posted": "1 saat",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "",
-   "track_from": "title",
-   "llm": {},
-   "description": "Aday Kriterleri: Tecrübe: Tecrübeli / Tecrübesiz; Eğitim Seviyesi: Lise(Mezun)\n\nMarka Elçisi (Tam Zamanlı - Tüm Türkiye)\nŞirket Tanımı:\nHakman Elektronik; BaByliss, Ulike ve Laurastar gibi dünya lideri teknolojileri Türkiye pazarındaki tüketicilerle buluşturan, müşteri memnuniyetini ve kaliteli hizmet anlayışını ilke edinmiş lider distribütör firmadır.Büyüyen organizasyonumuzda, premium markalarımızın perakende satış noktalarındaki yüzü olacak, dinamik ve satış odaklı \"Tam Zamanlı Marka Elçileri\" arıyoruz.\nİş Tanımı\nSatış noktalarında tüketicileri güler yüzle karşılamak.\nMüşterilerin ihtiyaçla"
-  },
-  "linkedin:4492293822": {
-   "t": 1795081573.2803707,
-   "source": "linkedin",
-   "title": "Sistem ve Network Uzmanı",
-   "company": "RÖNESANS HOLDİNG",
-   "location": "İstanbul, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-19",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Uzman",
-   "track_from": "title",
-   "llm": {},
-   "description": "Biz Kimiz?\n1993 yılında kurulan Rönesans Holding, bugün Türkiye, Avrupa, Orta Asya ve Afrika’yı kapsayan geniş bir coğrafyada; inşaat, gayrimenkul, enerji, endüstri ve sağlık alanlarında ana müteahhit ve yatırımcı olarak faaliyet göstermektedir.\n40.000’i aşkın çalışanı ve 60’tan fazla milletten oluşan güçlü ve çok kültürlü ekibiyle Rönesans, dünyanın en büyük müteahhitlik şirketleri arasında yer almakta; sürdürülebilir bir gelecek inşa etme vizyonuyla yenilikçi ve küresel ölçekteki mühendislik projelerini hayata geçirmeye devam etmektedir.\nAdaylardan Beklentilerimiz\nŞirketimizin Kuzey Marmara "
-  },
   "linkedin:4491602048": {
    "t": 1795082484.914392,
    "source": "linkedin",
