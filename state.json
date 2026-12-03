@@ -18422,6 +18422,60 @@
    "score": null,
    "msg": null,
    "why": "alan dışı meslek"
+  },
+  "linkedin:4495479614": {
+   "t": 1796298378.5052261,
+   "title": "Senior Backend Software Engineer",
+   "company": "Doktar Technologies",
+   "url": "https://www.linkedin.com/jobs/view/4495479614/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4486216093": {
+   "t": 1796298378.5053413,
+   "title": "Kıdemli Yazılım Mühendisi",
+   "company": "ICterra Bilgi ve İletişim Teknolojileri",
+   "url": "https://www.linkedin.com/jobs/view/4486216093/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495475722": {
+   "t": 1796298378.5054586,
+   "title": "Senior Data Scientist",
+   "company": "n11",
+   "url": "https://www.linkedin.com/jobs/view/4495475722/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4498135548": {
+   "t": 1796298378.5058117,
+   "title": "Veri Bilimi - Senior Lead",
+   "company": "Garanti BBVA",
+   "url": "https://www.linkedin.com/jobs/view/4498135548/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "kariyernet:4609111": {
+   "t": 1796298421.6299155,
+   "title": "Merchandising",
+   "company": "PRESTİJ SATIŞ DESTEKTANITIM ORGANİZASYONTİCARET LİMİTED ŞTİ.",
+   "url": "https://www.kariyer.net/is-ilani/prestij-satis-destektanitim-organizasyonticaret-li-merchandising-4609111",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "youthall:BurganBank-75": {
+   "t": 1796298437.9855359,
+   "title": "Hukuk Stajyeri",
+   "company": "Burgan Bank",
+   "url": "https://www.youthall.com/tr/BurganBank/hukuk-stajyeri_75/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -20394,52 +20448,58 @@
   "c68bbe86fcf4e8d4": "kariyernet:4608898",
   "a5280fc28d31b005": "linkedin:4495490039",
   "174497eec067e497": "linkedin:4495470877",
-  "f4bac3556c24418f": "linkedin:4495458587"
+  "f4bac3556c24418f": "linkedin:4495458587",
+  "23c1a4094c836723": "linkedin:4495479614",
+  "987fb3f29c077afe": "linkedin:4486216093",
+  "42e88ec52aaccf43": "linkedin:4495475722",
+  "8a73b7ec466b5e8a": "linkedin:4498135548",
+  "8c4fee1b14d8744e": "kariyernet:4609111",
+  "5396860fd7d95d19": "youthall:BurganBank-75"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796297489.940118,
+   "last_run": 1796298378.50494,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796297489.9401193,
+   "last_ok": 1796298378.504941,
    "alerted": false,
    "ctx": {
-    "cursor": 8
+    "cursor": 14
    }
   },
   "kariyernet": {
-   "last_run": 1796296612.170305,
+   "last_run": 1796298421.6292446,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796296612.1703064,
+   "last_ok": 1796298421.6292462,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
-   "last_run": 1796294834.7275639,
+   "last_run": 1796298428.4042783,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796294834.7275653,
+   "last_ok": 1796298428.4042795,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796294840.5549946,
+   "last_run": 1796298434.4206786,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796294840.554996,
+   "last_ok": 1796298434.4206796,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796291192.603816,
+   "last_run": 1796298437.9854507,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796291192.6038177,
+   "last_ok": 1796298437.9854517,
    "alerted": false,
    "ctx": {}
   }
@@ -20616,23 +20676,6 @@
   }
  },
  "details": {
-  "linkedin:4492146621": {
-   "t": 1795088763.923965,
-   "source": "linkedin",
-   "title": "Java Fullstack Developer",
-   "company": "Vitelco",
-   "location": "Ataşehir",
-   "work_mode": "",
-   "posted": "2026-11-19",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Uzman",
-   "track_from": "title",
-   "llm": {},
-   "description": "Vitelco, 2014 yılından bu yana Türkiye ve yurtdışındaki müşterilerine uçtan uca Bilişim Teknolojileri (BT) hizmetleri sunmaktadır. Yazılım Geliştirme, Test, DevOps ve BT Operasyonları gibi alanlarda hizmet sunmanın yanı sıra şirket kendi ürünlerini de geliştirmekte ve sektördeki lider çözümler için sistem entegratörü olarak faaliyet göstermektedir.\n“Çok Yönlülük” ve “İnovasyon” ilkeleriyle yönlendirilen Vitelco, müşterilerine kapsamlı, esnek ve katma değerli çözümler sunmayı hedeflemektedir.\nGerekli Yeterlilikler ve Beceriler\nÜniversitelerin Bilgisayar Mühendisliği ya da eşdeğer bölümlerinden "
-  },
   "linkedin:4491381700": {
    "t": 1795089724.880875,
    "source": "linkedin",
