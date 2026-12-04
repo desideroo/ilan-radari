@@ -19186,6 +19186,56 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4496116213": {
+   "t": 1796391969.4085789,
+   "title": "Test Mühendisi (Android Sistemler)",
+   "company": "ICterra Bilgi ve İletişim Teknolojileri",
+   "url": "https://www.linkedin.com/jobs/view/4496116213/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4482096492": {
+   "t": 1796392005.7931468,
+   "title": "QA Engineer",
+   "company": "Global Payments Inc.",
+   "url": "https://www.linkedin.com/jobs/view/4482096492/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496100789": {
+   "t": 1796392008.2491212,
+   "title": "Test Teknikeri (Android Sistemler)",
+   "company": "ICterra Bilgi ve İletişim Teknolojileri",
+   "url": "https://www.linkedin.com/jobs/view/4496100789/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496105148": {
+   "t": 1796392010.3229456,
+   "title": "Sistem Entegrasyon ve Saha Test Mühendisi",
+   "company": "ArdicLabs - High Performance Navigation System Technologies",
+   "url": "https://www.linkedin.com/jobs/view/4496105148/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496103567": {
+   "t": 1796392020.1556222,
+   "title": "SAP Uygulama ve Süreç Uzmanı",
+   "company": "Doğuş Üniversitesi",
+   "url": "https://www.linkedin.com/jobs/view/4496103567/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -21239,36 +21289,41 @@
   "b7d05a6a5098dfe7": "linkedin:4498168648",
   "7472ba67ce067739": "linkedin:4495795898",
   "036a506054b5ffa2": "linkedin:4496114264",
-  "3b34fe8f52c49826": "linkedin:4496101525"
+  "3b34fe8f52c49826": "linkedin:4496101525",
+  "11e58f67cd8cefbf": "linkedin:4496116213",
+  "24262d97b2f3db85": "linkedin:4482096492",
+  "d9a34255ac5a8651": "linkedin:4496100789",
+  "f34dead007b3136f": "linkedin:4496105148",
+  "bade189261d62e16": "linkedin:4496103567"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796391096.4118207,
+   "last_run": 1796391967.509351,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796391096.4118223,
+   "last_ok": 1796391967.509353,
    "alerted": false,
    "ctx": {
-    "cursor": 16
+    "cursor": 2
    }
   },
   "kariyernet": {
-   "last_run": 1796390215.351826,
+   "last_run": 1796392061.4312391,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796390215.3518279,
+   "last_ok": 1796392061.431241,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1796388459.8915315,
+   "last_run": 1796392067.001305,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796388459.8915336,
+   "last_ok": 1796392067.0013065,
    "alerted": false,
    "ctx": {}
   },
@@ -21466,56 +21521,11 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 13,
+   "rej_remote": 18,
    "rej_exp": 2
   }
  },
  "details": {
-  "elemannet:4812032": {
-   "t": 1795182420.975929,
-   "source": "elemannet",
-   "title": "Cnc Torna Ve Dikey İşleme Merkezi Operatörleri",
-   "company": "Erpamak",
-   "location": "Konya - Karatay",
-   "work_mode": "",
-   "posted": "",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "",
-   "track_from": "title",
-   "llm": {},
-   "description": "Prim, Yemek, Servis, Özel Sağlık Sigortası"
-  },
-  "kariyernet:4601799": {
-   "t": 1795182445.2200744,
-   "source": "kariyernet",
-   "title": "Software Engineer - Open To People With Disabilities (All Roles and Experience Levels)",
-   "company": "EPAM SYSTEMS TURKEY YAZILIM GELİŞTİRME LİMİTED ŞİRKETİ",
-   "location": "Antalya",
-   "work_mode": "Uzaktan",
-   "posted": "1 saat",
-   "tracks": [
-    "fullstack"
-   ],
-   "rule_score": 75,
-   "reject": "",
-   "warnings": [],
-   "seniority": "",
-   "track_from": "title",
-   "llm": {
-    "score": 55,
-    "cv": "03_Full_Stack",
-    "summary": "EPAM bünyesinde farklı seviyelerde değerlendirilmek üzere bulut, API ve modern yazılım pratikleriyle çalışacak yazılım mühendisleri aranmaktadır. Pozisyon uzaktan çalışma modelinde olup engelli adayların başvurusuna öncelik verilmektedir.",
-    "why": "Adayın nesne yönelimli diller (C#, Python), REST API, SQL ve Docker konularındaki bilgisi junior seviyedeki teknik gereksinimlerle örtüşmektedir.",
-    "gaps": "İlan öncelikli olarak engelli adaylara yöneliktir; adayın bulut bilişim platformları (AWS/Azure) deneyimi bulunmamaktadır.",
-    "military_required": false,
-    "min_years": 0,
-    "work_mode": "remote"
-   },
-   "description": "Software Engineer Positions - Open to People with Disabilities\nWe welcome applications from people with disabilities.\nAbout the Role\nEPAM is looking for talented software professionals to be evaluated across different departments. We particularly encourage applications from people with disabilities, and candidates at junior, mid and senior levels are all welcome. Your experience level will be assessed based on your skills and background.\nYou will join product and platform teams serving our clients, working alongside software engineers, data engineers, QA specialists and DevOps experts to turn client needs into reliable, scalable software.\nResponsibilities\nUnderstand client needs and translate them into software requirements\nDesign, build and maintain client-facing interfaces as well as server-side services and APIs\nBuild and maintain databases, data pipelines and system integrations\nDevelop and run automated tests, and contribute to solutions that improve software quality\nBuild, deploy and monitor applications in cloud and container environments\nContribute to data-driven and AI-enabled features where relevant to the project\nTake part in CI/CD, version control and agile development practices\nCommunicate effectively within your team and with clients\nRequirements\nExperience in software development (assessed by level), with a solid foundation in at least one programming language\nHands-on experience with at least one programming language and framework\nExperience with Git and version control\nDatabase and SQL knowledge\nUnderstanding of REST API concepts\nStrong problem-solving skills and a willingness to keep learning\nExcellent written and spoken English (B2+ level)\nNice to Have\nExperience with cloud platforms (AWS, Azure, GCP)\nKnowledge of container technologies (Docker, Kubernetes)\nExperience with test automation and CI/CD tools\nOpen source contributions or personal projects\nCertifications\nWhat We Offer\nContinuous learning: diverse projects, an assessment center for objective competency review, a personal development plan, mentoring and leadership programs, certification support, access to more than 2,500 internal courses, and English courses taught by certified teachers\nCorporate benefits: extra leave days and referral bonuses\nCompensation: competitive pay in USD, regular salary and performance reviews\nHealth: private health insurance and well-being events\nWorkplace: recreation areas, kitchens, tea, coffee and snacks, sports equipment, game consoles, IT equipme"
-  },
   "linkedin:4486124797": {
    "t": 1795184204.4332433,
    "source": "linkedin",
@@ -30970,6 +30980,91 @@
    "track_from": "title",
    "llm": {},
    "description": "MINDPICKED is a new generation recruitment firm providing innovative and effective talent acquisition solutions to companies across various industries. We specialize in middle and senior-level recruitment.\nWe are looking for a\nPrivate Banking BI & Sales Analytics Specialist\nfor our client, a leading international bank.\nWe are seeking a professional with strong Business Intelligence and analytical capabilities who has a genuine interest in financial markets and investment products, enjoys exploring customer investment behavior, and is motivated to uncover commercial opportunities through data.\n"
+  },
+  "linkedin:4496116213": {
+   "t": 1796391969.4086173,
+   "source": "linkedin",
+   "title": "Test Mühendisi (Android Sistemler)",
+   "company": "ICterra Bilgi ve İletişim Teknolojileri",
+   "location": "Çankaya",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "ICterra Hakkında\nICterra, Münih, İstanbul ve Ankara'da ofisleri bulunan küresel bir yazılım mühendisliği şirketidir. 30 yıllık yazılım geliştirme deneyimini teknoloji uzmanlığı ve kanıtlanmış metodolojilerle birleştirerek, küresel olarak birden fazla sektörde müşterilerimize yenilikçi çözümler sunuyoruz. 150'den fazla yazılım uzmanıyla, yazılım geliştirme ve test hizmetleri sağlayarak dünyanın en iyi BT ve savunma şirketleriyle stratejik ortaklıklar kuruyoruz.\nSavunma Sanayi sektöründe faaliyet gösteren müşterimiz ile birlikte yürütmüş olduğumuz projemiz için\nTest Mühendisi (Android Sistemler)"
+  },
+  "linkedin:4482096492": {
+   "t": 1796392005.7931921,
+   "source": "linkedin",
+   "title": "QA Engineer",
+   "company": "Global Payments Inc.",
+   "location": "Greater Istanbul",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "",
+   "track_from": "title",
+   "llm": {},
+   "description": ""
+  },
+  "linkedin:4496100789": {
+   "t": 1796392008.2491581,
+   "source": "linkedin",
+   "title": "Test Teknikeri (Android Sistemler)",
+   "company": "ICterra Bilgi ve İletişim Teknolojileri",
+   "location": "Çankaya",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "ICterra Hakkında\nICterra, Münih, İstanbul ve Ankara'da ofisleri bulunan küresel bir yazılım mühendisliği şirketidir. 30 yıllık yazılım geliştirme deneyimini teknoloji uzmanlığı ve kanıtlanmış metodolojilerle birleştirerek, küresel olarak birden fazla sektörde müşterilerimize yenilikçi çözümler sunuyoruz. 150'den fazla yazılım uzmanıyla, yazılım geliştirme ve test hizmetleri sağlayarak dünyanın en iyi BT ve savunma şirketleriyle stratejik ortaklıklar kuruyoruz.\nSavunma Sanayi sektöründe faaliyet gösteren müşterimiz ile birlikte yürütmüş olduğumuz projemiz için\nTest Teknikeri (Android Sistemler)"
+  },
+  "linkedin:4496105148": {
+   "t": 1796392010.3229876,
+   "source": "linkedin",
+   "title": "Sistem Entegrasyon ve Saha Test Mühendisi",
+   "company": "ArdicLabs - High Performance Navigation System Technologies",
+   "location": "Ankara, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "Company Description\nArdicLabs – ODTÜ Teknokent'te faaliyet gösteren\nArdicLabs\n, navigasyon sistemleri başta olmak üzere savunma ve havacılık teknolojilerinin tasarım, yazılım, algoritma, üretim ve test süreçlerini kendi bünyesinde yürütmektedir.\nNavigasyon ve sensör sistemlerinin üretim ve tedarik süreçlerinin uçtan uca planlanmasından, platform entegrasyonu ve saha testlerinin gerçekleştirilmesine, ayrıca kurum kabul süreçlerinin yürütülmesine kadar tüm aşamalarda görev alacak mühendis aranmaktadır.\nİş Tanımı ve Sorumluluklar\nÜretim Öncesi Doğrulama:\nGerber, BOM (malzeme listesi), Pick & Plac"
+  },
+  "linkedin:4496103567": {
+   "t": 1796392020.155658,
+   "source": "linkedin",
+   "title": "SAP Uygulama ve Süreç Uzmanı",
+   "company": "Doğuş Üniversitesi",
+   "location": "Ümraniye",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "Kurum Hakkında: Doğuş Üniversitesi Bilgi İşlem Merkezi Müdürlüğü bünyesinde; üniversitemizin öğrenci yaşam döngüsü, finans, insan kaynakları, satın alma, bütçe, kira ve yurt yönetim süreçlerini uçtan uca entegre edenSAP S/4HANA ekosisteminin sürdürülebilirliğini sağlamak, geliştirmek ve iş birimleri ile danışman ekipler arasındaki koordinasyonu yönetmek üzere\n\"SAP Uygulama ve Süreç Uzmanı\"\narayışımız bulunmaktadır.\nGenel Nitelikler:\nÜniversitelerin Endüstri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yönetim Bilişim Sistemleri (YBS), Matematik veya ilgili lisans bölümlerinden "
   }
  },
  "pending": {}
