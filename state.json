@@ -20847,34 +20847,32 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796344328.6398966,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Odoo&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796343396.3123488,
+   "last_run": 1796345176.6926415,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796345176.692643,
    "alerted": false,
    "ctx": {
-    "cursor": 4,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 10
    }
   },
   "kariyernet": {
-   "last_run": 1796343438.8420706,
+   "last_run": 1796345217.2831175,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796343438.8420725,
+   "last_ok": 1796345217.2831185,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1796341641.143171,
+   "last_run": 1796345223.7354517,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796341641.1431723,
+   "last_ok": 1796345223.7354531,
    "alerted": false,
    "ctx": {}
   },
