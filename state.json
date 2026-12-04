@@ -19236,6 +19236,16 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4498551014": {
+   "t": 1796394714.2545505,
+   "title": "Product Software Engineer",
+   "company": "cloudpeer",
+   "url": "https://www.linkedin.com/jobs/view/4498551014/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -21294,31 +21304,30 @@
   "24262d97b2f3db85": "linkedin:4482096492",
   "d9a34255ac5a8651": "linkedin:4496100789",
   "f34dead007b3136f": "linkedin:4496105148",
-  "bade189261d62e16": "linkedin:4496103567"
+  "bade189261d62e16": "linkedin:4496103567",
+  "cae3414efe9c89f8": "linkedin:4498551014"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796392945.9069831,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=full+stack&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796391967.509353,
+   "last_run": 1796394711.7445455,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796394711.7445478,
    "alerted": false,
    "ctx": {
-    "cursor": 8,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 14
    }
   },
   "kariyernet": {
-   "last_run": 1796392061.4312391,
+   "last_run": 1796394755.2692037,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796392061.431241,
+   "last_ok": 1796394755.2692063,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
@@ -21523,62 +21532,11 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 18,
+   "rej_remote": 19,
    "rej_exp": 2
   }
  },
  "details": {
-  "linkedin:4486124797": {
-   "t": 1795184204.4332433,
-   "source": "linkedin",
-   "title": "Data Engineer",
-   "company": "Jolly Tur",
-   "location": "Şişli",
-   "work_mode": "",
-   "posted": "2026-11-20",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Uzman",
-   "track_from": "title",
-   "llm": {},
-   "description": "Tatilcilerin yol arkadaşı, gezginlerin daimi başlangıç noktası olan Jolly Tur olarak biz, 40 yıllık tecrübesiyle tatil dendiğinde akla ilk gelen marka konumuna yükseldik. Şimdiye kadar farklı alanlarda sayısız ödüller kazandık. Bunlardan bazıları; 2010 yılında “En İyi İç Pazar Tur Operatörü”, 2014 “En İyi Seyahat Acentası”, 2016 yılında “ En İyi Turizm Şirketi Ödülü” ,2018 yılında ise “Türkiye’nin En İyi Outgoing Operatörü” seçildik. Tüm bunları çalışanlarımızla, misafirlerimizle yani ailemizle başardık.\nTurizm sektöründe çeşitli eğitimlerle kendini geliştirmene destek olmaktan, var olan otel "
-  },
-  "linkedin:4491902689": {
-   "t": 1795184213.5568707,
-   "source": "linkedin",
-   "title": "Malzeme Planlama Uzmanı",
-   "company": "YAMAS A.Ş.",
-   "location": "Karacabey",
-   "work_mode": "",
-   "posted": "2026-11-20",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "title",
-   "llm": {},
-   "description": "Otomotiv yan sanayi sektöründe faaliyet gösteren şirketimizin Planlama Bölümünde görevlendirilmek üzere\nMalzeme Planlama Uzmanı\narayışımız bulunmaktadır.\nGenel Nitelikler\nÜniversitelerin Endüstri Mühendisliği, İşletme, Lojistik veya ilgili bölümlerinden mezun,\nTercihen otomotiv sektöründe malzeme planlama ve tedarik süreçlerinde en az 3 yıl deneyimli,\nIFS ERP programını aktif kullanabilen,\nİyi derecede İngilizce bilen (yazılı ve sözlü),\nMRP, stok yönetimi, malzeme ihtiyaç planlaması ve tedarik süreçlerine hâkim,\nMS Office programlarını, özellikle Excel'i etkin kullanabilen,\nAnalitik düşünme, p"
-  },
-  "linkedin:4491920653": {
-   "t": 1795185085.3926647,
-   "source": "linkedin",
-   "title": "Muhasebe Uzmanı",
-   "company": "Mapeks Organics",
-   "location": "Sultandağı",
-   "work_mode": "",
-   "posted": "2026-11-20",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "Başlangıç Seviye",
-   "track_from": "title",
-   "llm": {},
-   "description": "Gıda üretim sektöründe faaliyet gösteren Afyon/Sultandağı fabrikamızın muhasebe departmanında görevlendirilmek üzere, muhasebe süreçlerine hâkim, analitik düşünebilen ve ekip çalışmasına yatkın Muhasebe Uzmanı arıyoruz.\nGörev ve Sorumluluklar\nGünlük muhasebe kayıtlarının mevzuata ve şirket prosedürlerine uygun şekilde gerçekleştirilmesi.\nAlış, satış, gider ve masraf faturalarının kontrolü ve muhasebeleştirilmesi.\nCari hesap kayıtlarının takibi ve mutabakat işlemlerinin yapılması.\nBanka, kasa ve ödeme hareketlerinin muhasebe kayıtlarının gerçekleştirilmesi.\nE-Fatura, E-Arşiv ve E-Defter süreçle"
-  },
   "linkedin:4491922670": {
    "t": 1795186908.234166,
    "source": "linkedin",
@@ -31067,6 +31025,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Kurum Hakkında: Doğuş Üniversitesi Bilgi İşlem Merkezi Müdürlüğü bünyesinde; üniversitemizin öğrenci yaşam döngüsü, finans, insan kaynakları, satın alma, bütçe, kira ve yurt yönetim süreçlerini uçtan uca entegre edenSAP S/4HANA ekosisteminin sürdürülebilirliğini sağlamak, geliştirmek ve iş birimleri ile danışman ekipler arasındaki koordinasyonu yönetmek üzere\n\"SAP Uygulama ve Süreç Uzmanı\"\narayışımız bulunmaktadır.\nGenel Nitelikler:\nÜniversitelerin Endüstri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yönetim Bilişim Sistemleri (YBS), Matematik veya ilgili lisans bölümlerinden "
+  },
+  "linkedin:4498551014": {
+   "t": 1796394714.2545917,
+   "source": "linkedin",
+   "title": "Product Software Engineer",
+   "company": "cloudpeer",
+   "location": "İstanbul",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "Cloudpeer | Product Software Engineer\nCloudpeer’ın bankacılık ve fintech platform ürünleri için güçlü bir mühendislik temeline ve çözüm geliştirme yetkinliğine sahip bir Product Software Engineer arıyoruz.\nBu rolde ürün kullanıcılarının yolculuğunu ve iş ihtiyaçlarını anlayarak analiz aşamasından itibaren sürece katılacak; teknik tasarım, geliştirme, iç kalite testleri ve müşteri kabul testleri boyunca çözümün sorumluluğunu üstleneceksiniz.\nAradığımız Yetkinlikler\nEn az 5 yıl profesyonel deneyim; C#, .NET, OOP, T-SQL ve SQL Server konusunda güçlü bilgi.\nReact, JavaScript/TypeScript, Node.js ve"
   }
  },
  "pending": {}
