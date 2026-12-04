@@ -18846,6 +18846,43 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4489478404": {
+   "t": 1796370395.8567169,
+   "title": "Senior Web Engineer",
+   "company": "Canonical",
+   "url": "https://www.linkedin.com/jobs/view/4489478404/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495777676": {
+   "t": 1796370398.4602318,
+   "title": "E-Ticaret Sorumlusu | Trendyol ve Pazaryeri Yönetimi",
+   "company": "Jumo Tekstil",
+   "url": "https://www.linkedin.com/jobs/view/4495777676/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "kariyernet:2585592": {
+   "t": 1796370447.5297368,
+   "title": "Teknik Destek Uzmanı",
+   "company": "Turpak Elektromanyetik Yakıt İkmal Sis.Tic.A.Ş.",
+   "url": "https://www.kariyer.net/is-ilani/turpak-elektromanyetik-yakit-ikmal-sis-tic-a-s-teknik-destek-uzmani-2585592",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "2+ yıl deneyim"
+  },
+  "linkedin:4495717640": {
+   "t": 1796370477.6346853,
+   "title": "Software Engineer",
+   "company": "Havadis AI",
+   "url": "https://www.linkedin.com/jobs/view/4495717640/",
+   "status": "dropped",
+   "score": 20,
+   "msg": null
   }
  },
  "dedupe": {
@@ -20863,36 +20900,40 @@
   "cc9c64e0b21f4b27": "linkedin:4496588849",
   "1aaf1045dea484c1": "kariyernet:4564813",
   "3197f0b2a46b0c78": "linkedin:4498294669",
-  "5907dd95f6f9f385": "linkedin:4487135989"
+  "5907dd95f6f9f385": "linkedin:4487135989",
+  "6c4093c250964f2f": "linkedin:4489478404",
+  "13984bb9f4524a5e": "linkedin:4495777676",
+  "ebcd78ee7c6f5d50": "kariyernet:2585592",
+  "8cc12d14ef53bb7f": "linkedin:4495717640"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796369513.6841347,
+   "last_run": 1796370395.8555477,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796369513.684136,
+   "last_ok": 1796370395.855549,
    "alerted": false,
    "ctx": {
-    "cursor": 2
+    "cursor": 8
    }
   },
   "kariyernet": {
-   "last_run": 1796368628.8630114,
+   "last_run": 1796370443.4758487,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796368628.8630128,
+   "last_ok": 1796370443.4758508,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
-   "last_run": 1796366821.209881,
+   "last_run": 1796370453.3637722,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796366821.2098832,
+   "last_ok": 1796370453.363773,
    "alerted": false,
    "ctx": {}
   },
@@ -21086,11 +21127,12 @@
   "2026-12-04": {
    "sent": 0,
    "dropped": 0,
-   "candidates": 0,
+   "candidates": 1,
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 1
+   "rej_remote": 1,
+   "rej_exp": 2
   }
  },
  "details": {
@@ -30514,6 +30556,51 @@
    "track_from": "title",
    "llm": {},
    "description": "At Kartaca, our biggest goal is to create outstanding solutions for our customers. That’s why we consistently apply international quality standards and globally recognized project management methodologies. We prioritize open-source technologies and strive to develop products we’re genuinely proud of.\nWe’re searching for teammates who share our excitement—curious, value-driven, and ethical individuals who want to grow with us.\nWe’re looking for a\nDevOps Engineer\nwho thrives in a fast-paced, dynamic environment and is passionate about infrastructure performance and reliability. In this role, you"
+  },
+  "kariyernet:2585592": {
+   "t": 1796370447.5297854,
+   "source": "kariyernet",
+   "title": "Teknik Destek Uzmanı",
+   "company": "Turpak Elektromanyetik Yakıt İkmal Sis.Tic.A.Ş.",
+   "location": "İstanbul(Avr.)",
+   "work_mode": "Uzaktan",
+   "posted": "1 saat",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "2+ yıl deneyim",
+   "warnings": [],
+   "seniority": "",
+   "track_from": "title",
+   "llm": {},
+   "description": "Aday Kriterleri: Tecrübe: 1 - 5 yıl arası; Eğitim Seviyesi: Lise(Mezun), Ön Lisans(Mezun)\n\nFİRMA BİLGİLERİ\n1999 yılında \"Taşıt Tanıma Sistemi\" vasıtasıyla akaryakıt sektörünü otomasyonla tanıştırmaya başladığımız günlerden bugüne kadar 2.5 milyonun üzerinde taşıtta, 7.000’nin üzerinde akaryakıt istasyonunda ilk Turpak tarafından geliştirilen otomasyon çözümleri çalışmaktadır. Bugün Turpak, Dow Jones ve Nasdaq borsalarında hisseleri işlem gören Vontier grubunun bir parçası olan Gilbarco’nun bir iştiraki olarak Türkiye’nin en büyük akaryakıt ve LPG dağıtım şirketlerinin pompa, tank otomasyonu, t"
+  },
+  "linkedin:4495717640": {
+   "t": 1796370477.6347718,
+   "source": "linkedin",
+   "title": "Software Engineer",
+   "company": "Havadis AI",
+   "location": "Türkiye",
+   "work_mode": "Uzaktan",
+   "posted": "2026-12-04",
+   "tracks": [
+    "fullstack"
+   ],
+   "rule_score": 60,
+   "reject": "",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {
+    "score": 20,
+    "cv": "03_Full_Stack",
+    "summary": "Havadis AI, NestJS, Next.js ve RAG tabanlı çoklu yapay zeka ajanları ile arama görünürlüğü platformu geliştirecek Yazılım Mühendisi aramaktadır. Pozisyon tamamen uzaktan olup yoğun bir startup çalışma temposuna sahiptir.",
+    "why": "Adayın LLM ajanları, RAG sistemleri ve modern full stack web teknolojilerindeki pratik bilgi birikimi teknik gereksinimlerle örtüşmektedir.",
+    "gaps": "3+ yıl ticari web geliştirme deneyimi şartı ve yeni mezuniyet durumu.",
+    "military_required": false,
+    "min_years": 3,
+    "work_mode": "remote"
+   },
+   "description": "About Havadis AI\nHavadis AI is an AI search visibility platform. It measures where a brand appears on Google and in AI answers, then closes the gaps with SEO, AEO and GEO. It asks ChatGPT and Gemini the questions a brand's customers ask, compares the answers with its competitors, and writes the content that fills each gap.\nSearch now happens in two places: the results page and the AI answer. Havadis AI helps brands show up in both.\nBehind the product is a system of specialized AI agents that work together. Some research the topic and its sources, some plan for SEO, AEO and GEO, some write in the brand's voice, and others review the result before it goes live. The agents work from each brand's own site, past content and brand knowledge, retrieved from a vector database through RAG, so the writing stays on-brand and links to the right pages. For a marketing team, that means one platform that finds the gaps and does the work to close them.\nHavadis AI is an early-stage SaaS startup, remote-first from day one, with a small team that moves fast and ships often.\nThe role\nThis role is for an engineer who wants to ship end to end at an early-stage SaaS startup: production code in the first week, features in customers' hands soon after. The work spans a NestJS API, a Next.js app, a multi-agent AI system with RAG pipelines and integrations with the tools marketing teams use every day.\nHow the team works\nFully remote from day one. Work from any country.\nA small team with a startup mindset: no layers of management and no long approval chains.\nDecisions happen fast, usually the same day.\nYou own a whole area, from the first sketch to the numbers after launch.\nShort feedback loops, small changes and frequent releases.\nEverything important is written down, so time zones never slow anyone down.\nThe pace\nHavadis AI works on a 996 schedule, with daily overlap with Türkiye time (GMT+3). The pace is high because the AI search market is forming right now.\nThis role suits someone who wants to work at that pace. If you're looking for a 9 to 5 schedule, this role won't be the right fit.\nWhat you'll work on\nProduct features from schema to UI: API endpoints, background jobs and the screens customers use every day.\nThe multi-agent system: new agents, how agents hand work to each other, and the checks that keep their output accurate.\nRAG pipelines on a vector database: indexing each brand's site and past content, retrieving the right context for every agent, and keeping embeddings and"
   }
  },
  "pending": {}
