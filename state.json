@@ -19110,6 +19110,25 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4495171286": {
+   "t": 1796386569.2726212,
+   "title": "Muhasebe Uzmanı",
+   "company": "Balparmak",
+   "url": "https://www.linkedin.com/jobs/view/4495171286/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "kariyernet:4609816": {
+   "t": 1796386610.3646977,
+   "title": "Satış Danışmanı-İstanbulda Konaklamalı Çalışma",
+   "company": "Tuğba",
+   "url": "https://www.kariyer.net/is-ilani/tugba-satis-danismani-istanbulda-konaklamali-calisma-4609816",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -21155,29 +21174,31 @@
   "4ebe7aec56d86510": "linkedin:4495484733",
   "2b7387b5ebcb0170": "linkedin:4496106406",
   "a92c001ab888bd4c": "linkedin:4494859330",
-  "3645fff221a66de2": "linkedin:4495722968"
+  "3645fff221a66de2": "linkedin:4495722968",
+  "f4133a822a667144": "linkedin:4495171286",
+  "d6de020746aa9442": "kariyernet:4609816"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796385708.8115373,
+   "last_run": 1796386567.5018785,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796385708.8115385,
+   "last_ok": 1796386567.5018802,
    "alerted": false,
    "ctx": {
-    "cursor": 0
+    "cursor": 6
    }
   },
   "kariyernet": {
-   "last_run": 1796384835.5552301,
+   "last_run": 1796386610.3643024,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796384835.555232,
+   "last_ok": 1796386610.3643036,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
@@ -30852,6 +30873,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Design the future architecture of one of Europe's most innovative banking networks while empowering engineers to do their best work.\nRole Summary\nAt ING Hubs Türkiye, we're looking for a\nTest Automation Engineer\nwho enjoys looking beyond individual applications and understanding how complete payment journeys work from start to finish.\nWork Model\nAt ING Hubs Türkiye, flexibility is more than a benefit, it's part of how we work.\nOur hybrid way of working is designed to balance collaboration, innovation, and personal flexibility. Team members typically come together at our Vadistanbul office for "
+  },
+  "linkedin:4495171286": {
+   "t": 1796386569.2726536,
+   "source": "linkedin",
+   "title": "Muhasebe Uzmanı",
+   "company": "Balparmak",
+   "location": "Çekmeköy",
+   "work_mode": "",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "GENEL NİTELİKLER\nÜniversitelerin ilgili bölümlerinden (İşletme, İktisat, Maliye, Muhasebe vb.) mezun,\nMuhasebe süreçlerinde en az\n5 yıl\ndeneyimli,\nMS Office\nprogramlarına hakim,\nSAP\ntecrübesi olan, tercihen\nFI / MM / SD\nmodüllerini bilen,\nGenel muhasebe\nve\nTek Düzen Hesap Planı\n’na hakim,\nE-Fatura\nsürecini bilen ve uygulama deneyimine sahip,\nAylık beyannamelerin hazırlanması ve gönderilmesi süreçlerinde tecrübeli,\nTercihen KDV iade ve Ar-Ge merkezi mali süreçleri konusunda bilgi veya deneyim sahibi,\nİş takibi güçlü, dikkatli, analitik düşünme becerisi gelişmiş,\nTakım çalışmasına yatkın, iletiş"
   }
  },
  "pending": {}
