@@ -20847,25 +20847,27 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796352361.8533163,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1796353299.8715131,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Karaman%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
    "last_ok": 1796352361.853318,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 12,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
-   "last_run": 1796350669.9624872,
+   "last_run": 1796353342.0571678,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796350669.9624896,
+   "last_ok": 1796353342.0571694,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
@@ -20877,10 +20879,10 @@
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796349715.325933,
+   "last_run": 1796353347.7881567,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796349715.325935,
+   "last_ok": 1796353347.7881587,
    "alerted": false,
    "ctx": {}
   },
