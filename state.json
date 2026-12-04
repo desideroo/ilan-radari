@@ -19266,6 +19266,53 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4482098502": {
+   "t": 1796398311.535552,
+   "title": "Senior Java Developer",
+   "company": "Global Payments Inc.",
+   "url": "https://www.linkedin.com/jobs/view/4482098502/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4497529749": {
+   "t": 1796398320.592917,
+   "title": "Software Engineer",
+   "company": "Virtuagym",
+   "url": "https://www.linkedin.com/jobs/view/4497529749/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "2+ yıl deneyim"
+  },
+  "linkedin:4498557042": {
+   "t": 1796398323.1518576,
+   "title": "Software Engineer",
+   "company": "Picus Security",
+   "url": "https://www.linkedin.com/jobs/view/4498557042/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "kariyernet:4609039": {
+   "t": 1796398365.4130902,
+   "title": "Kalite Kontrol Uzmanı",
+   "company": "KOMPEN PVC YAPI VE İNŞ.MALZ.SAN.VE TİC.A.Ş.",
+   "url": "https://www.kariyer.net/is-ilani/kompen-pvc-yapi-ve-ins-malz-san-ve-tic-a-s-kalite-kontrol-uzmani-4609039",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "kariyernet:4610064": {
+   "t": 1796398369.4803228,
+   "title": "Tıbbi Tanıtım Temsilcisi",
+   "company": "Abdi Ibrahim Pharmaceuticals",
+   "url": "https://www.kariyer.net/is-ilani/abdi-ibrahim-pharmaceuticals-tibbi-tanitim-temsilcisi-4610064",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -21327,31 +21374,34 @@
   "bade189261d62e16": "linkedin:4496103567",
   "cae3414efe9c89f8": "linkedin:4498551014",
   "aa4a9caa6164f43b": "linkedin:4498531891",
-  "941bf101b7d70538": "linkedin:4464351348"
+  "941bf101b7d70538": "linkedin:4464351348",
+  "21eed390d80beea2": "linkedin:4482098502",
+  "396dd9c3bf6e6965": "linkedin:4497529749",
+  "b7bb7c94e674f4ff": "linkedin:4498557042",
+  "555830bd4753bcb9": "kariyernet:4609039",
+  "43d1dedcef15e5f8": "kariyernet:4610064"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796396552.0529277,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=software+developer&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796395571.7181175,
+   "last_run": 1796398311.535136,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796398311.5351377,
    "alerted": false,
    "ctx": {
-    "cursor": 6,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 12
    }
   },
   "kariyernet": {
-   "last_run": 1796396593.0486941,
+   "last_run": 1796398365.4118102,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796396593.048696,
+   "last_ok": 1796398365.4118118,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
@@ -21556,8 +21606,8 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 21,
-   "rej_exp": 2
+   "rej_remote": 22,
+   "rej_exp": 3
   }
  },
  "details": {
@@ -31021,6 +31071,40 @@
    "track_from": "title",
    "llm": {},
    "description": "Corporate IT Support Specialist – Sovos SOVOS\nCorporate IT Support Specialist\nIT Operations/Information Security\nFull-Time\nTurkey - Hybrid\nBuild Your Future With Us\nThe digitization of tax compliance is fundamentally changing global commerce and how businesses need to operate and grow. Governments now have real-time visibility into business data, creating new challenges and new opportunities for organizations around the world. At Sovos, we're transforming tax compliance from a business requirement into a driver of growth through AI-powered technology that delivers the accurate, real-time insig"
+  },
+  "linkedin:4497529749": {
+   "t": 1796398320.5929506,
+   "source": "linkedin",
+   "title": "Software Engineer",
+   "company": "Virtuagym",
+   "location": "Türkiye",
+   "work_mode": "Uzaktan",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "2+ yıl deneyim",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "As Virtuagym keeps on growing, we are now looking for a new face to complement our Development team. As aSoftware Engineer, you will be joining the team responsible for our Blue domain, which focuses on billing & payments. Will you join us in our quest to create a healthier and happier world?\nJoin a high performing team and make an impact!\nWe're a passionate, driven team with a strong focus on growth and delivering outstanding results. At Virtuagym, we cultivate a high-performance culture built on dedication, ownership and driving excellence. If you're a self-starter who embraces challenges, t"
+  },
+  "linkedin:4498557042": {
+   "t": 1796398323.1518898,
+   "source": "linkedin",
+   "title": "Software Engineer",
+   "company": "Picus Security",
+   "location": "Ankara",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Geçerli Değil",
+   "track_from": "title",
+   "llm": {},
+   "description": "Are you passionate about technology and enjoy explaining complex solutions in a way that everybody gets excited? If so, read on!\nAbout Picus\nPicus Security is an exposure validation company. One platform proves what attackers can exploit and what your defenses stop, turning every exposure into a defensible decision, autonomously and at the machine speed today's AI threats demand.\nPicus validates attack surfaces, exposures, and security controls as one continuous loop: validate, decide, fix, re-validate. Instead of ranking findings by severity score, Picus proves which exposures are genuinely e"
   }
  },
  "pending": {}
