@@ -18913,6 +18913,24 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "kariyernet:4609738": {
+   "t": 1796378555.4478397,
+   "title": "Müşteri Temsilcisi Almanca/İngilizce - Homeoffice",
+   "company": "CONCENTRİX MÜŞTERİ HİZMETLERİ ANONİM ŞİRKETİ",
+   "url": "https://www.kariyer.net/is-ilani/concentrix-musteri-hizmetleri-anonim-sirketi-musteri-temsilcisi-almanca-ingilizce-homeoffice-4609738",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "kariyernet:4609732": {
+   "t": 1796378555.4480138,
+   "title": "Banka Müşteri Temsilcisi Almanca – Homeoffice",
+   "company": "CONCENTRİX MÜŞTERİ HİZMETLERİ ANONİM ŞİRKETİ",
+   "url": "https://www.kariyer.net/is-ilani/concentrix-musteri-hizmetleri-anonim-sirketi-banka-musteri-temsilcisi-almanca-homeoffice-4609732",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -20937,29 +20955,33 @@
   "8cc12d14ef53bb7f": "linkedin:4495717640",
   "96ba441e38a11406": "linkedin:4384197388",
   "e0c8a59f4bab033a": "linkedin:4497512075",
-  "5cc0f3c35b61f9ea": "linkedin:4495781599"
+  "5cc0f3c35b61f9ea": "linkedin:4495781599",
+  "0fd15886a04d2e55": "kariyernet:4609738",
+  "2337dd4bab589ef2": "kariyernet:4609732"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796377555.7694104,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1796378512.8670638,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Konya%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
    "last_ok": 1796377555.769412,
    "alerted": false,
    "ctx": {
-    "cursor": 4
+    "cursor": 4,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
-   "last_run": 1796376714.8017426,
+   "last_run": 1796378555.4451988,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796376714.8017445,
+   "last_ok": 1796378555.4452004,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0
+    "cur_konya": 8,
+    "cur_remote": 4
    }
   },
   "elemannet": {
@@ -20971,18 +20993,18 @@
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796374939.6845684,
+   "last_run": 1796378562.3270922,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796374939.6845698,
+   "last_ok": 1796378562.3270943,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796371346.2818394,
+   "last_run": 1796378565.6684625,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796371346.28184,
+   "last_ok": 1796378565.6684637,
    "alerted": false,
    "ctx": {}
   }
