@@ -21383,50 +21383,50 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796399193.8684804,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=machine+learning&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
+   "last_run": 1796400099.5782611,
+   "fails": 2,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=network&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
    "last_ok": 1796398311.5351377,
    "alerted": false,
    "ctx": {
-    "cursor": 18,
+    "cursor": 4,
     "first_run": false,
     "all_keywords": false
    }
   },
   "kariyernet": {
-   "last_run": 1796398365.4118102,
+   "last_run": 1796400138.7010744,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796398365.4118118,
+   "last_ok": 1796400138.7010767,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
-   "last_run": 1796396599.1103535,
+   "last_run": 1796400144.326788,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796396599.1103551,
+   "last_ok": 1796400144.32679,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796396605.613922,
+   "last_run": 1796400149.8596413,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796396605.6139233,
+   "last_ok": 1796400149.8596432,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796392958.0546348,
+   "last_run": 1796400152.8526077,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796392958.0546365,
+   "last_ok": 1796400152.8526094,
    "alerted": false,
    "ctx": {}
   }
