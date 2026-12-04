@@ -19445,6 +19445,15 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4497564377": {
+   "t": 1796415370.8967524,
+   "title": "Kıdemli Finans Uzmanı",
+   "company": "Taze Çiçek",
+   "url": "https://www.linkedin.com/jobs/view/4497564377/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -21525,17 +21534,18 @@
   "ac903ab8213e511d": "kariyernet:4610190",
   "ce042b1c75dd4db7": "linkedin:4497571389",
   "59bb18b6bb52ed3e": "kariyernet:4610196",
-  "d0cdb5e130689dee": "kariyernet:4610193"
+  "d0cdb5e130689dee": "kariyernet:4610193",
+  "f76738d0bbb44128": "linkedin:4497564377"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796414487.644407,
+   "last_run": 1796415370.896267,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796414489.1560116,
+   "last_ok": 1796415370.8962681,
    "alerted": false,
    "ctx": {
-    "cursor": 2
+    "cursor": 8
    }
   },
   "kariyernet": {
