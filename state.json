@@ -18837,6 +18837,15 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4487135989": {
+   "t": 1796369549.7522984,
+   "title": "Field Application Engineer",
+   "company": "Milvus Robotics",
+   "url": "https://www.linkedin.com/jobs/view/4487135989/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -20853,17 +20862,18 @@
   "50a8bc144be57b31": "linkedin:4498232442",
   "cc9c64e0b21f4b27": "linkedin:4496588849",
   "1aaf1045dea484c1": "kariyernet:4564813",
-  "3197f0b2a46b0c78": "linkedin:4498294669"
+  "3197f0b2a46b0c78": "linkedin:4498294669",
+  "5907dd95f6f9f385": "linkedin:4487135989"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796368586.8456354,
+   "last_run": 1796369513.6841347,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796368586.8456366,
+   "last_ok": 1796369513.684136,
    "alerted": false,
    "ctx": {
-    "cursor": 16
+    "cursor": 2
    }
   },
   "kariyernet": {
