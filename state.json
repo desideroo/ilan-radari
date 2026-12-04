@@ -19454,6 +19454,15 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "kariyernet:4610199": {
+   "t": 1796416374.0769782,
+   "title": "Objektbuchhaltung Hausverwaltung (Deutsch) (M/W/D)",
+   "company": "Homewise Turkey Bina Yönetimi A.S.",
+   "url": "https://www.kariyer.net/is-ilani/homewise-turkey-bina-yonetimi-a-s-objektbuchhaltung-hausverwaltung-deutsch-m-w-d-4610199",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -21535,29 +21544,32 @@
   "ce042b1c75dd4db7": "linkedin:4497571389",
   "59bb18b6bb52ed3e": "kariyernet:4610196",
   "d0cdb5e130689dee": "kariyernet:4610193",
-  "f76738d0bbb44128": "linkedin:4497564377"
+  "f76738d0bbb44128": "linkedin:4497564377",
+  "298730be219d3db7": "kariyernet:4610199"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796415370.896267,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1796416327.9318504,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=veri+analisti&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
    "last_ok": 1796415370.8962681,
    "alerted": false,
    "ctx": {
-    "cursor": 8
+    "cursor": 14,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
-   "last_run": 1796414534.198463,
+   "last_run": 1796416370.3941655,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796414534.198465,
+   "last_ok": 1796416370.394168,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
