@@ -21045,13 +21045,15 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796382117.9209392,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1796382972.759072,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Konya%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
    "last_ok": 1796382117.9209406,
    "alerted": false,
    "ctx": {
-    "cursor": 2
+    "cursor": 2,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
@@ -21273,40 +21275,6 @@
   }
  },
  "details": {
-  "linkedin:4491922042": {
-   "t": 1795173363.815171,
-   "source": "linkedin",
-   "title": "Muhasebe Personeli",
-   "company": "Ercan Oto",
-   "location": "Elazığ, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-20",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "Başlangıç Seviye",
-   "track_from": "title",
-   "llm": {},
-   "description": "MUHASEBE PERSONELİ ARANIYOR\nERCAN OTO | ELAZIĞ\nErcan Oto bünyesinde görevlendirilmek üzere, muhasebe süreçlerine hâkim, alanında deneyimli, dikkatli, sorumluluk bilinci yüksek ve iş disiplinine sahip çalışma arkadaşı arıyoruz.\nGÖREV VE SORUMLULUKLAR\n- Günlük muhasebe ve finansal kayıt işlemlerini yürütmek,\n- Alış ve satış faturalarının kontrolünü ve takibini sağlamak,\n- Cari hesap mutabakatlarını gerçekleştirmek,\n- Tahsilat ve ödeme süreçlerini takip etmek,\n- Muhasebe evraklarının düzenli şekilde arşivlenmesini sağlamak,\n- İlgili birimlerle koordineli çalışarak muhasebe süreçlerini yürütmek.\nA"
-  },
-  "linkedin:4491920091": {
-   "t": 1795173366.2840714,
-   "source": "linkedin",
-   "title": "Mobil Backend Geliştirici",
-   "company": "ICterra Bilgi ve İletişim Teknolojileri",
-   "location": "İstanbul, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-20",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Uzman",
-   "track_from": "title",
-   "llm": {},
-   "description": "ICterra, Münih, İstanbul ve Ankara'da ofisleri bulunan küresel bir yazılım mühendisliği şirketidir. 30 yıllık yazılım geliştirme deneyimini teknoloji uzmanlığı ve kanıtlanmış metodolojilerle birleştirerek, küresel olarak birden fazla sektörde müşterilerimize yenilikçi çözümler sunuyoruz. 200'den fazla yazılım uzmanıyla, yazılım geliştirme ve test hizmetleri sağlayarak dünyanın en iyi BT ve savunma şirketleriyle stratejik ortaklıklar kuruyoruz.\nFinans sektöründe faaliyet gösteren müşterimiz ile birlikte yürütmüş olduğumuz projelerimiz için\nMobil Backend Geliştirici\nolarak müşteri lokasyonundan "
-  },
   "linkedin:4491900822": {
    "t": 1795174313.508998,
    "source": "linkedin",
