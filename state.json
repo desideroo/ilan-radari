@@ -18893,6 +18893,16 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4497512075": {
+   "t": 1796374004.2909281,
+   "title": "Planlama Uzmanı",
+   "company": "İGSAŞ İstanbul Gübre Sanayii A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4497512075/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
   }
  },
  "dedupe": {
@@ -20915,19 +20925,18 @@
   "13984bb9f4524a5e": "linkedin:4495777676",
   "ebcd78ee7c6f5d50": "kariyernet:2585592",
   "8cc12d14ef53bb7f": "linkedin:4495717640",
-  "96ba441e38a11406": "linkedin:4384197388"
+  "96ba441e38a11406": "linkedin:4384197388",
+  "e0c8a59f4bab033a": "linkedin:4497512075"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796373124.9859893,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=QA&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796371329.3373556,
+   "last_run": 1796373994.87502,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796373994.875021,
    "alerted": false,
    "ctx": {
-    "cursor": 0,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 6
    }
   },
   "kariyernet": {
@@ -20943,10 +20952,10 @@
    }
   },
   "elemannet": {
-   "last_run": 1796370453.3637722,
+   "last_run": 1796374010.0560987,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796370453.363773,
+   "last_ok": 1796374010.0561,
    "alerted": false,
    "ctx": {}
   },
@@ -30631,6 +30640,23 @@
    "track_from": "description",
    "llm": {},
    "description": "About us\nWe were founded in 2017 with the motivation to reach people globally by giving them unique and unforgettable experiences with disruptive products. Our games have reached over 3.5 billion people. This could only be done by gathering exceptional talent and creating a culture to enhance team spirit and creativity. We are looking for passionate teammates to join our team!\nWhat you’ll be doing\nDesigning, running, and analyzing\nA/B tests\nto optimize gameplay mechanics, user experience, and monetization models\nDeveloping and maintaining\nplayer segmentation tools\nand strategies for personaliz"
+  },
+  "linkedin:4497512075": {
+   "t": 1796374004.2909636,
+   "source": "linkedin",
+   "title": "Planlama Uzmanı",
+   "company": "İGSAŞ İstanbul Gübre Sanayii A.Ş.",
+   "location": "Körfez",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "Başarıya Değeriz\nKöklü bir kurumda, yaşama değen projelerle kariyerinizde fark yaratmak ister misiniz?\nYanıtınız evetse bize katılın!\nYüz yıldan fazladır ülke ve dünya için değer yaratan Yıldızlar Yatırım Holding grup şirketlerinden İGSAŞ bünyesinde görev yapacak\nPlanlama Uzmanı (Ana Veri ve Envanter)\nekip arkadaşı arıyoruz.\nPlanlama Uzmanı olarak bize katılmak için;\nÜniversitelerin Endüstri Mühendisliği, İşletme Mühendisliği, Yönetim Bilişim Sistemleri veya ilgili bölümlerinden mezunsanız,\nTercihen üretim veya proses sanayinde 2-4 yıl deneyimliyseniz,\nÖzellikle BT departmanlarında Ana Veri (M"
   }
  },
  "pending": {}
