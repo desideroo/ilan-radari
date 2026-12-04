@@ -21549,42 +21549,40 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796416327.9318504,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=veri+analisti&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796415370.8962681,
+   "last_run": 1796418129.5172305,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796418129.517232,
    "alerted": false,
    "ctx": {
-    "cursor": 14,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 0
    }
   },
   "kariyernet": {
-   "last_run": 1796416370.3941655,
+   "last_run": 1796418178.6143188,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796416370.394168,
+   "last_ok": 1796418178.6143203,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0
+    "cur_konya": 8,
+    "cur_remote": 4
    }
   },
   "elemannet": {
-   "last_run": 1796414547.3958502,
+   "last_run": 1796418183.9110954,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796414547.3958519,
+   "last_ok": 1796418183.9110966,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796414552.0601196,
+   "last_run": 1796418189.4268897,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796414552.060121,
+   "last_ok": 1796418189.426891,
    "alerted": false,
    "ctx": {}
   },
