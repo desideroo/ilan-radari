@@ -18903,6 +18903,16 @@
    "score": null,
    "msg": null,
    "why": "alan dışı meslek"
+  },
+  "linkedin:4495781599": {
+   "t": 1796377557.5206177,
+   "title": "System Support Specialist",
+   "company": "SabancıDx",
+   "url": "https://www.linkedin.com/jobs/view/4495781599/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -20926,17 +20936,18 @@
   "ebcd78ee7c6f5d50": "kariyernet:2585592",
   "8cc12d14ef53bb7f": "linkedin:4495717640",
   "96ba441e38a11406": "linkedin:4384197388",
-  "e0c8a59f4bab033a": "linkedin:4497512075"
+  "e0c8a59f4bab033a": "linkedin:4497512075",
+  "5cc0f3c35b61f9ea": "linkedin:4495781599"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796376672.9060779,
+   "last_run": 1796377555.7694104,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796376672.9060795,
+   "last_ok": 1796377555.769412,
    "alerted": false,
    "ctx": {
-    "cursor": 18
+    "cursor": 4
    }
   },
   "kariyernet": {
@@ -20952,10 +20963,10 @@
    }
   },
   "elemannet": {
-   "last_run": 1796374010.0560987,
+   "last_run": 1796377563.8155897,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796374010.0561,
+   "last_ok": 1796377563.815591,
    "alerted": false,
    "ctx": {}
   },
@@ -21153,7 +21164,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 2,
+   "rej_remote": 3,
    "rej_exp": 2
   }
  },
@@ -30657,6 +30668,23 @@
    "track_from": "title",
    "llm": {},
    "description": "Başarıya Değeriz\nKöklü bir kurumda, yaşama değen projelerle kariyerinizde fark yaratmak ister misiniz?\nYanıtınız evetse bize katılın!\nYüz yıldan fazladır ülke ve dünya için değer yaratan Yıldızlar Yatırım Holding grup şirketlerinden İGSAŞ bünyesinde görev yapacak\nPlanlama Uzmanı (Ana Veri ve Envanter)\nekip arkadaşı arıyoruz.\nPlanlama Uzmanı olarak bize katılmak için;\nÜniversitelerin Endüstri Mühendisliği, İşletme Mühendisliği, Yönetim Bilişim Sistemleri veya ilgili bölümlerinden mezunsanız,\nTercihen üretim veya proses sanayinde 2-4 yıl deneyimliyseniz,\nÖzellikle BT departmanlarında Ana Veri (M"
+  },
+  "linkedin:4495781599": {
+   "t": 1796377557.5206752,
+   "source": "linkedin",
+   "title": "System Support Specialist",
+   "company": "SabancıDx",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "SabancıDx: the Future is Today!\n🚀\nDiscover\nSabancıDx!\nAs SabancıDx, Turkey's leading technology company, we provide our clients with innovative solutions they need in a competitive environment. We address all their cloud technology needs holistically and prepare them for future technological demands with our managed technology services and products developed for digital transformation.\nOffering a single point of service for cloud solutions and managed services, we empower businesses with innovative technology solutions that enhance productivity and success. Through our AI-Powered Hybrid Cloud "
   }
  },
  "pending": {}
