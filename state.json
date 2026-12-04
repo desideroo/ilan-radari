@@ -18828,6 +18828,15 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4498294669": {
+   "t": 1796365928.5103588,
+   "title": "Ağ Yönetimi Uzmanı İlanı",
+   "company": "Tein Technology",
+   "url": "https://www.linkedin.com/jobs/view/4498294669/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -20843,17 +20852,18 @@
   "320599dbafa9f54f": "kariyernet:4609483",
   "50a8bc144be57b31": "linkedin:4498232442",
   "cc9c64e0b21f4b27": "linkedin:4496588849",
-  "1aaf1045dea484c1": "kariyernet:4564813"
+  "1aaf1045dea484c1": "kariyernet:4564813",
+  "3197f0b2a46b0c78": "linkedin:4498294669"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796364979.991292,
+   "last_run": 1796365925.8919964,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796364979.9912934,
+   "last_ok": 1796365925.8919978,
    "alerted": false,
    "ctx": {
-    "cursor": 18
+    "cursor": 4
    }
   },
   "kariyernet": {
