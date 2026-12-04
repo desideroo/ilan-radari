@@ -19463,6 +19463,24 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4498811019": {
+   "t": 1796423502.9149728,
+   "title": "Senior .NET Developer",
+   "company": "Gini Talent",
+   "url": "https://www.linkedin.com/jobs/view/4498811019/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "kariyernet:4593912": {
+   "t": 1796423544.738939,
+   "title": "Mağaza Satış Danışmanı",
+   "company": "AYAZ İLETİŞİM PETROL ÜRÜNLERİ İNŞ.TUR.ELEK.GIDA TEKS.İTH.İHR.SAN.TİC.LTD.ŞTİ.",
+   "url": "https://www.kariyer.net/is-ilani/ayaz-iletisim-petrol-urunleri-ins-tur-elek-gida-te-magaza-satis-danismani-4593912",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -21545,29 +21563,31 @@
   "59bb18b6bb52ed3e": "kariyernet:4610196",
   "d0cdb5e130689dee": "kariyernet:4610193",
   "f76738d0bbb44128": "linkedin:4497564377",
-  "298730be219d3db7": "kariyernet:4610199"
+  "298730be219d3db7": "kariyernet:4610199",
+  "2523ac237234bb2b": "linkedin:4498811019",
+  "f60c66bc80f85761": "kariyernet:4593912"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796421738.7888565,
+   "last_run": 1796423502.9141586,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796421738.7888582,
+   "last_ok": 1796423502.91416,
    "alerted": false,
    "ctx": {
-    "cursor": 4
+    "cursor": 10
    }
   },
   "kariyernet": {
-   "last_run": 1796421780.628746,
+   "last_run": 1796423544.7377007,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796421780.6287477,
+   "last_ok": 1796423544.7377024,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0
+    "cur_konya": 8,
+    "cur_remote": 4
    }
   },
   "elemannet": {
