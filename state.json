@@ -18931,6 +18931,44 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4495798244": {
+   "t": 1796380294.0327022,
+   "title": "Yedek Parça Müdürü",
+   "company": "Wyser",
+   "url": "https://www.linkedin.com/jobs/view/4495798244/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495794519": {
+   "t": 1796380296.4173973,
+   "title": "Reporting Specialist (Aftersales)",
+   "company": "Transsion",
+   "url": "https://www.linkedin.com/jobs/view/4495794519/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4497509478": {
+   "t": 1796380298.4714124,
+   "title": "AI Engineer – New Graduate",
+   "company": "TEB Arf",
+   "url": "https://www.linkedin.com/jobs/view/4497509478/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "kariyernet:4609692": {
+   "t": 1796380342.068492,
+   "title": "Uzman Tıbbi Tanıtım Sorumlusu -Kadın Sağlığı",
+   "company": "Fibay İlaç Medikal Sanayi Ticaret Limited Şirketi",
+   "url": "https://www.kariyer.net/is-ilani/fibay-ilac-medikal-sanayi-ticaret-limited-sirketi-uzman-tibbi-tanitim-sorumlusu-kadin-sagligi-4609692",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -20957,31 +20995,33 @@
   "e0c8a59f4bab033a": "linkedin:4497512075",
   "5cc0f3c35b61f9ea": "linkedin:4495781599",
   "0fd15886a04d2e55": "kariyernet:4609738",
-  "2337dd4bab589ef2": "kariyernet:4609732"
+  "2337dd4bab589ef2": "kariyernet:4609732",
+  "0e5964707f46c635": "linkedin:4495798244",
+  "fb88d16226edae8b": "linkedin:4495794519",
+  "e906dea09f0ea2ac": "linkedin:4497509478",
+  "46cf0231761f8664": "kariyernet:4609692"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796379401.7838821,
-   "fails": 2,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=yaz%C4%B1l%C4%B1m+geli%C5%9Ftirici&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796377555.769412,
+   "last_run": 1796380294.0320032,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796380294.0320048,
    "alerted": false,
    "ctx": {
-    "cursor": 10,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 16
    }
   },
   "kariyernet": {
-   "last_run": 1796378555.4451988,
+   "last_run": 1796380338.8434074,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796378555.4452004,
+   "last_ok": 1796380338.8434086,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
@@ -21186,62 +21226,11 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 3,
+   "rej_remote": 5,
    "rej_exp": 2
   }
  },
  "details": {
-  "linkedin:4492572412": {
-   "t": 1795170689.3148122,
-   "source": "linkedin",
-   "title": "Jr.Product Analyst",
-   "company": "Hepsiburada",
-   "location": "Sancaktepe",
-   "work_mode": "",
-   "posted": "2026-11-20",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Uzman",
-   "track_from": "description",
-   "llm": {},
-   "description": "At Hepsiburada, we are driven by our mission to improve people's lives by developing innovative products and services. Prioritizing customer satisfaction, we offer over 280 million products across more than 30 categories. Through our marketplace model, we bring together over 100,000 businesses. With Türkiye’s and the region's largest Smart Operations Center, industry-leading R&D initiatives, and innovative solutions, we contribute significantly to the growth of the e-commerce ecosystem. For the past two years, we have proudly held the title of Türkiye's most recommended e-commerce platform.\nTh"
-  },
-  "linkedin:4467067232": {
-   "t": 1795170691.152031,
-   "source": "linkedin",
-   "title": "HR Operations Analytics Specialist",
-   "company": "Concentrix",
-   "location": "Sarıyer",
-   "work_mode": "",
-   "posted": "2026-11-20",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "Uzman",
-   "track_from": "title",
-   "llm": {},
-   "description": "Concentrix Hakkında,\nSektörünün lider markalarından Concentrix, bugünün dijital dünyasında insan odaklı müşteri deneyimleri tasarlıyor ve yönetiyor. Dünyada, 60 ülkede 400 binden fazla çalışanıyla hizmet veren Concentrix, Türkiye’de başta İstanbul, İzmir, Ankara, Van olmak üzere toplam 7 şehirde, 17 bini aşkın çalışan ile müşteri hizmet yönetimi ve deneyiminde fark yaratmaya devam etmektedir.\nGenel Nitelikler\nTercihen Matematik, Mühendislik, Ekonomi gibi bölümlerden mezun,\nEn az 1 yıl tecrübeli,\nİleri seviyede İngilizce bilen ve aktif kullanan,\nÇalışkan, yüksek resilience sahibi, iş takibi güç"
-  },
-  "linkedin:4491906268": {
-   "t": 1795170711.645831,
-   "source": "linkedin",
-   "title": "Data Scientist Supervisor",
-   "company": "Anadolu Efes",
-   "location": "Greater Istanbul",
-   "work_mode": "",
-   "posted": "2026-11-20",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "title",
-   "llm": {},
-   "description": "Would you like to be part of Anadolu Efes?\nLet's get to know each other!\nAt Anadolu Efes, we contribute to social and cultural development wherever we operate and enrich the moments that bring people together. While doing so, we focus on creating sustainable value and making a positive impact in the communities we serve.\nOur story began in 1969, when two entrepreneurs decided to pursue their vision.\nToday, we are an international beverage company reaching millions of consumers. With a heritage spanning more than half a century and an export network extending to nearly 70 countries, we continue"
-  },
   "linkedin:4491915151": {
    "t": 1795172508.217734,
    "source": "linkedin",
@@ -30690,6 +30679,40 @@
    "track_from": "title",
    "llm": {},
    "description": "SabancıDx: the Future is Today!\n🚀\nDiscover\nSabancıDx!\nAs SabancıDx, Turkey's leading technology company, we provide our clients with innovative solutions they need in a competitive environment. We address all their cloud technology needs holistically and prepare them for future technological demands with our managed technology services and products developed for digital transformation.\nOffering a single point of service for cloud solutions and managed services, we empower businesses with innovative technology solutions that enhance productivity and success. Through our AI-Powered Hybrid Cloud "
+  },
+  "linkedin:4495794519": {
+   "t": 1796380296.4174292,
+   "source": "linkedin",
+   "title": "Reporting Specialist (Aftersales)",
+   "company": "Transsion",
+   "location": "İstanbul",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "Company Description\nShenzhen Transsion Holdings Co., Ltd. is a leading provider of smart devices and mobile services for consumers in global emerging markets. The company is recognized for its high-quality, multi-brand smart devices, with mobile phones as its core products and mobile Internet services built on a self-developed operating system. Its brand portfolio includes TECNO, itel, and Infinix for mobile phones, Carlcare for after-sales services, oraimo for smart accessories, and Syinix for home appliances. Transsion was listed on the SSE Star Market in 2019 and is included in several majo"
+  },
+  "linkedin:4497509478": {
+   "t": 1796380298.4714463,
+   "source": "linkedin",
+   "title": "AI Engineer – New Graduate",
+   "company": "TEB Arf",
+   "location": "Ümraniye",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "AI Engineer – New GraduateWe are looking for a fresh graduate AI Engineers who will work at TEB Arf - AI & Data Science Team in İstanbul (BÜDOTEK Teknopark Office).Join our innovative AI & Data Science Team at TEB Arf and play a pivotal role in shaping the future of conversational AI.\nKey Responsibilities:• Play a key role in the development of advanced AI products, focusing on Generative AI.• Utilize your proficiency to deliver high quality and context-aware conversational experiences.• Collaborate closely with cross-functional teams, to understand business requirements and develop cutting-ed"
   }
  },
  "pending": {}
