@@ -20857,15 +20857,15 @@
    }
   },
   "kariyernet": {
-   "last_run": 1796345217.2831175,
+   "last_run": 1796346977.8531666,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796345217.2831185,
+   "last_ok": 1796346977.853168,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
