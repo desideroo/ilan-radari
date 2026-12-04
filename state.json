@@ -18969,6 +18969,44 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4495794466": {
+   "t": 1796382126.6808503,
+   "title": "Technical Support & Test Engineer",
+   "company": "BeeVision",
+   "url": "https://www.linkedin.com/jobs/view/4495794466/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496103191": {
+   "t": 1796382162.9046052,
+   "title": "Network Destek Uzmanı",
+   "company": "KARECODE DİJİTAL SERVİSLER VE YAZILIM HİZMETLERİ A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4496103191/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4493015022": {
+   "t": 1796382165.2953913,
+   "title": "IT Destek Uzmanı",
+   "company": "AKKON LINES",
+   "url": "https://www.linkedin.com/jobs/view/4493015022/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "kariyernet:4609734": {
+   "t": 1796382211.87922,
+   "title": "Deutschsprachige Kundenberater / Backoffice (W/M/D) – 100 % Home Office",
+   "company": "Arsipa GmbH",
+   "url": "https://www.kariyer.net/is-ilani/arsipa-gmbh-deutschsprachige-kundenberater-backoffice-w-m-d-4609734",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -20999,31 +21037,33 @@
   "0e5964707f46c635": "linkedin:4495798244",
   "fb88d16226edae8b": "linkedin:4495794519",
   "e906dea09f0ea2ac": "linkedin:4497509478",
-  "46cf0231761f8664": "kariyernet:4609692"
+  "46cf0231761f8664": "kariyernet:4609692",
+  "03c8f2cd73e491c9": "linkedin:4495794466",
+  "6c96571dd1255754": "linkedin:4496103191",
+  "ce3291384be05665": "linkedin:4493015022",
+  "294a0fa4f639ab31": "kariyernet:4609734"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796381170.796278,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Konya%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
-   "last_ok": 1796380294.0320048,
+   "last_run": 1796382117.9209392,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796382117.9209406,
    "alerted": false,
    "ctx": {
-    "cursor": 16,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 2
    }
   },
   "kariyernet": {
-   "last_run": 1796380338.8434074,
+   "last_run": 1796382208.4274828,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796380338.8434086,
+   "last_ok": 1796382208.4274845,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
@@ -21035,10 +21075,10 @@
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796378562.3270922,
+   "last_run": 1796382218.939865,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796378562.3270943,
+   "last_ok": 1796382218.939866,
    "alerted": false,
    "ctx": {}
   },
@@ -21228,62 +21268,11 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 5,
+   "rej_remote": 7,
    "rej_exp": 2
   }
  },
  "details": {
-  "linkedin:4491915151": {
-   "t": 1795172508.217734,
-   "source": "linkedin",
-   "title": "QA & Test Automation Engineer",
-   "company": "EVAM",
-   "location": "İstanbul, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-20",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "title",
-   "llm": {},
-   "description": "Who we are\nAt Evam, we're reshaping how enterprises engage with their customers, enabling real-time, data-driven interactions at scale. From our HQ in London and offices in Amsterdam,Istanbul and Sofia we help leading Telcos, banks, and global brands connect with over 500 million people every month, delivering the right message at the right moment. Our AI-powered event processing engine and real-time machine learning capabilities turn complex customer data into instant, personalized experiences that drive measurable business outcomes across every channel.\nRecognized as a Forbes Türkiye Top 50 "
-  },
-  "linkedin:4482878601": {
-   "t": 1795172510.2177238,
-   "source": "linkedin",
-   "title": "Test ve Laboratuar Uzmanı",
-   "company": "PANOD",
-   "location": "Gebze",
-   "work_mode": "",
-   "posted": "2026-11-20",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Uzman",
-   "track_from": "description",
-   "llm": {},
-   "description": "PAVO GROUP,\nteknolojik gelişmeleri sürekli takip eden, bu gelişmeleri ürün ve hizmetlerine yansıtarak öncü olmaya çalışan, kendisine ve çevresine değer katan, ekibiyle birlikte temel değerleri koruyan, tercih edilen işletme olma hedefiyle ilerlemektedir. Etik kurallarından, iş ahlakından ve dürüstlüğünden taviz vermeden pazarda ortak olmayı hedefleyen Pavo Group; Aviyonik Sistemler, Veri Merkezi & Altyapı Çözümleri, Katma Değerli Endüstriyel Yapılar ve Bilgi Teknolojileri, Yapay Zeka, Siber Güvenlik, Ethernet Çözümleri, savunma ve sivil sektörde sistem entegratörü olarak yerli ve yabancı strat"
-  },
-  "linkedin:4491602361": {
-   "t": 1795172512.72863,
-   "source": "linkedin",
-   "title": "Çözüm Mimarı",
-   "company": "SecHard",
-   "location": "Ankara, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-19",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "title",
-   "llm": {},
-   "description": "ARANAN NİTELİKLER\nÜniversitelerin Bilgisayar Mühendisliği, Elektronik Mühendisliği gibi 4 yıllık Teknik bölümlerinden mezun,\nAnkara'da ikamet eden(Zorunlu),\nBilgi güvenliği ve benzer pozisyonlarda en az 5 yıl deneyimli,\nGüvenlik tabanlı çözümlerin tasarımlarında ve saha uygulamalarında tecrübe sahibi,\nFirewall, Switch, Router, Bulut Ortamları Güvenliği yönetiminde tecrübeli,\nWindows işletim sistemleri, Linux işletim sistemleri, Sanallaştırma altyapıları, Microservice mimarileri (Docker, Kubernates) yönetiminde deneyimli,\nKritik sistemleri analiz edebilecek ve sistemlerin sıkılaştırma aksiyonla"
-  },
   "linkedin:4491922042": {
    "t": 1795173363.815171,
    "source": "linkedin",
@@ -30715,6 +30704,40 @@
    "track_from": "title",
    "llm": {},
    "description": "AI Engineer – New GraduateWe are looking for a fresh graduate AI Engineers who will work at TEB Arf - AI & Data Science Team in İstanbul (BÜDOTEK Teknopark Office).Join our innovative AI & Data Science Team at TEB Arf and play a pivotal role in shaping the future of conversational AI.\nKey Responsibilities:• Play a key role in the development of advanced AI products, focusing on Generative AI.• Utilize your proficiency to deliver high quality and context-aware conversational experiences.• Collaborate closely with cross-functional teams, to understand business requirements and develop cutting-ed"
+  },
+  "linkedin:4495794466": {
+   "t": 1796382126.6808832,
+   "source": "linkedin",
+   "title": "Technical Support & Test Engineer",
+   "company": "BeeVision",
+   "location": "Sincan",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "About the Company\nWelcome to BeeVision, where we are buzzing with excitement about our mission to create innovative AI-based automation hardware and software solutions. Our hive is growing, and we're looking for a Technical Support & Test Engineer to join our hive and help us keep our customers happy and humming along.\nAbout the Role\nAt BeeVision, we take inspiration from the hardworking, collaborative nature of bees. We believe in working together to create innovative solutions that adapt to the needs of our global markets. As a Technical Support & Test Engineer you'll be an essential part of"
+  },
+  "linkedin:4496103191": {
+   "t": 1796382162.9046648,
+   "source": "linkedin",
+   "title": "Network Destek Uzmanı",
+   "company": "KARECODE DİJİTAL SERVİSLER VE YAZILIM HİZMETLERİ A.Ş.",
+   "location": "Bornova",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "",
+   "track_from": "title",
+   "llm": {},
+   "description": ""
   }
  },
  "pending": {}
