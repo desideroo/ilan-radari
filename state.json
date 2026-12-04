@@ -19342,6 +19342,44 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4495701014": {
+   "t": 1796406367.947895,
+   "title": "İç Sistemler ve Risk Yönetimi Direktörü",
+   "company": "Adecco",
+   "url": "https://www.linkedin.com/jobs/view/4495701014/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4498551634": {
+   "t": 1796406367.9481041,
+   "title": "Mid-Level Full Stack Developer",
+   "company": "Maven Insights",
+   "url": "https://www.linkedin.com/jobs/view/4498551634/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4496106409": {
+   "t": 1796406370.448696,
+   "title": "Financial Controller / Finansal Kontrol Uzmanı",
+   "company": "Bolaca",
+   "url": "https://www.linkedin.com/jobs/view/4496106409/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
+  },
+  "linkedin:4495781811": {
+   "t": 1796406379.7405763,
+   "title": "Bütçe Raporlama ve Finansal Kontrol Uzmanı",
+   "company": "PALEX Palet Lojistik Çözümleri",
+   "url": "https://www.linkedin.com/jobs/view/4495781811/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
   }
  },
  "dedupe": {
@@ -21411,17 +21449,21 @@
   "43d1dedcef15e5f8": "kariyernet:4610064",
   "3138d8802587bb2a": "linkedin:4497533656",
   "515bcfb4efe9f719": "linkedin:4495197605",
-  "bde44cd0102ac992": "linkedin:4496114386"
+  "bde44cd0102ac992": "linkedin:4496114386",
+  "c909c13b2341e5e1": "linkedin:4495701014",
+  "eaadae8098e60dbd": "linkedin:4498551634",
+  "0fedc5b1b75d114a": "linkedin:4496106409",
+  "8b58cf2f2157465f": "linkedin:4495781811"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796405495.6074202,
+   "last_run": 1796406367.947111,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796405495.607422,
+   "last_ok": 1796406367.9471118,
    "alerted": false,
    "ctx": {
-    "cursor": 0
+    "cursor": 6
    }
   },
   "kariyernet": {
@@ -31154,6 +31196,40 @@
    "track_from": "description",
    "llm": {},
    "description": "Business Technologist\nLokasyon:\nİstanbul Avrupa Yakası\nÇalışma Modeli:\nHaftada 5 gün Tam Zamanlı\nYaşar Topluluğu\nolarak süreçlerinin geliştirilmesi, teknoloji projelerinin yönetilmesi ve ölçülebilir iş değeri yaratılmasında aktif rol alacak\nBusiness Technologist\narıyoruz.\nBu rolde seni neler bekliyor?\nİş birimlerinin ihtiyaçlarını analiz ederek teknoloji çözümlerine dönüştürmek.\nYapay zekâ, otomasyon ve dijitalleşme fırsatlarını belirlemek, projelendirmek ve hayata geçirilmesini koordine etmek.\nSAP S/4HANA ve ERP süreçlerine yönelik talepleri analiz etmek, ilgili ekiplerle geliştirme ve test s"
+  },
+  "linkedin:4496106409": {
+   "t": 1796406370.4487329,
+   "source": "linkedin",
+   "title": "Financial Controller / Finansal Kontrol Uzmanı",
+   "company": "Bolaca",
+   "location": "Nilüfer",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Direktör",
+   "track_from": "title",
+   "llm": {},
+   "description": "Financial Controller / Finansal Kontrol Uzmanı\nLokasyon · Kıratlı İş Merkezi, Nilüfer, Bursa\nPozisyona Genel Bakış\nBolaca bünyesinde, üretim ve ticaret faaliyetlerimizin finansal performansını takip edecek, bütçe ve yönetim raporlaması çalışmalarını yürütecek, maliyet ve kârlılık analizleriyle karar süreçlerine katkı sağlayacak bir\nFinansal Kontrol Uzmanı\narıyoruz.\nBursa merkez ofisimizde görev alacak bu pozisyon, bağlı fabrikalarımızın yönetimleri ve ilgili ekiplerle yakın çalışacak, belirli aralıklarla fabrikaları ziyaret ederek operasyonel sonuçları yerinde değerlendirecektir.\nTemel Sorumlu"
+  },
+  "linkedin:4495781811": {
+   "t": 1796406379.7406175,
+   "source": "linkedin",
+   "title": "Bütçe Raporlama ve Finansal Kontrol Uzmanı",
+   "company": "PALEX Palet Lojistik Çözümleri",
+   "location": "Beykoz",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Direktör",
+   "track_from": "title",
+   "llm": {},
+   "description": "BÜTÇE RAPORLAMA VE FİNANSAL KONTROL UZMANI\nGENEL NİTELİKLER VE İŞ TANIMI\nNetlog Lojistik Grubu, Türkiye'de ve Uluslararası arenada lojistik hizmetler sunan Polar Express (PolarXP ) Soğuk Zincir Lojistik, İntercombi Uluslararası Taşımacılık, Netlog Lojistik Hizmetler, Özgür Entegre Lojistik(Netsafe), Netlog Global Forwarding, Anele Supply Chain Management, Nedlloyd Road Cargo İstanbul, Netfilo, Netİstif, NetKargo, Eurasia ICL Services, ICL Danube Romanya, ICL Irak, ICL Gmbh, Netlog Enerji, Küresel Tedarik Zinciri, GreenBridge Multimodal (MM), Bleckmann gibi marka ve firmaları bünyesinde bulundu"
   }
  },
  "pending": {}
