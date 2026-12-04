@@ -21580,25 +21580,27 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796426195.5579424,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1796427097.7865674,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=veri+analisti&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
    "last_ok": 1796426195.5579443,
    "alerted": false,
    "ctx": {
-    "cursor": 8
+    "cursor": 14,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
-   "last_run": 1796425331.377616,
+   "last_run": 1796427139.3618948,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796425331.3776174,
+   "last_ok": 1796427139.3618968,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
