@@ -19481,6 +19481,16 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4497670322": {
+   "t": 1796424416.3252745,
+   "title": "Elementary Pricing Specialist (Motor)",
+   "company": "AXA Türkiye",
+   "url": "https://www.linkedin.com/jobs/view/4497670322/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "4+ yıl deneyim"
   }
  },
  "dedupe": {
@@ -21565,17 +21575,18 @@
   "f76738d0bbb44128": "linkedin:4497564377",
   "298730be219d3db7": "kariyernet:4610199",
   "2523ac237234bb2b": "linkedin:4498811019",
-  "f60c66bc80f85761": "kariyernet:4593912"
+  "f60c66bc80f85761": "kariyernet:4593912",
+  "5c17d0287a3b75bc": "linkedin:4497670322"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796423502.9141586,
+   "last_run": 1796424414.4600656,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796423502.91416,
+   "last_ok": 1796424414.4600668,
    "alerted": false,
    "ctx": {
-    "cursor": 10
+    "cursor": 16
    }
   },
   "kariyernet": {
@@ -21794,6 +21805,15 @@
    "irrelevant": 0,
    "rej_remote": 25,
    "rej_exp": 4
+  },
+  "2026-12-05": {
+   "sent": 0,
+   "dropped": 0,
+   "candidates": 0,
+   "applied": 0,
+   "saved": 0,
+   "irrelevant": 0,
+   "rej_exp": 1
   }
  },
  "details": {
@@ -31274,6 +31294,23 @@
    "track_from": "title",
    "llm": {},
    "description": "ERP ve İş Akışı Geliştirme Uzmanı (Logo Enterprise / E-Flow)\nErgünbaş Group | Kırıkhan, Hatay\nErgünbaş Group olarak, Kırıkhan fabrikamızdaki üretim süreçlerini Logo Enterprise ve E-Flow üzerinde bizzat kuracak, geliştirecek ve canlıya alacak bir ekip arkadaşı arıyoruz.\nBu pozisyonda üretim, planlama, kalite ve depo ekipleriyle sahada çalışacaksınız. Operatörlerin kullanacağı ekranlardan vardiya amirlerinin onaylarına, hammadde sarfından mamulün depoya girişine kadar üretim adımlarını sistem üzerinde uygulamaya alacaksınız.\nGörev ve sorumluluklar\n* Üretim sahasındaki işleyişi incelemek ve her a"
+  },
+  "linkedin:4497670322": {
+   "t": 1796424416.3253112,
+   "source": "linkedin",
+   "title": "Elementary Pricing Specialist (Motor)",
+   "company": "AXA Türkiye",
+   "location": "Greater Istanbul",
+   "work_mode": "Uzaktan",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "4+ yıl deneyim",
+   "warnings": [],
+   "seniority": "Geçerli Değil",
+   "track_from": "description",
+   "llm": {},
+   "description": "AXA Group\nAs one of the world’s leading insurance companies, AXA serves 93 million customers with more than 145,000 employees in 51 countries. With its mission of acting for human progress by protecting what matters, its people strategy, “\nCare & Dare\n”, ensures that what is valuable to employees, customers, and society is protected with an empathetic approach; by fostering innovation, courage, and a development-oriented mindset. By evolving from a claim payer into a true customer partner, AXA helps people see the future with confidence, not risk; continuously advancing its technologies with a"
   }
  },
  "pending": {}
