@@ -21467,13 +21467,15 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796407310.8175905,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1796408169.9510145,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Konya%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
    "last_ok": 1796407310.8175926,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 12,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
@@ -21695,23 +21697,6 @@
   }
  },
  "details": {
-  "linkedin:4444908536": {
-   "t": 1795198564.8106682,
-   "source": "linkedin",
-   "title": "DevOps Engineer",
-   "company": "Crs Soft",
-   "location": "İstanbul, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-18",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Uzman",
-   "track_from": "title",
-   "llm": {},
-   "description": "Who we are?\nIt’s time to turn on bright mode. Let’s meet!\nWe are a software company that produces niche technologies with an innovative, dynamic, and added-value understanding to the leading companies in its field, serving in different sectors in Turkey and abroad. For starters, the first thing you should know is that Crs is an umbrella organization. Our e-transformation brand, e-dünya, offers digital solutions on a single platform. Our game brand Corvus Jay provides players of all ages and backgrounds with captivating, humorous, and artistic games that transcend the ordinary and deliver unfor"
-  },
   "linkedin:4491955255": {
    "t": 1795202216.7173085,
    "source": "linkedin",
