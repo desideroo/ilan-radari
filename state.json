@@ -19417,6 +19417,34 @@
    "score": null,
    "msg": null,
    "why": "3+ yıl deneyim"
+  },
+  "linkedin:4497571389": {
+   "t": 1796414491.508359,
+   "title": "Erp Geliştirme Uzmanı",
+   "company": "Ergunbas Group",
+   "url": "https://www.linkedin.com/jobs/view/4497571389/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "kariyernet:4610196": {
+   "t": 1796414538.1802764,
+   "title": "Kundenbetreuung Immobilienverwaltung (Deutsch) (M/W/D)",
+   "company": "Homewise Turkey Bina Yönetimi A.S.",
+   "url": "https://www.kariyer.net/is-ilani/homewise-turkey-bina-yonetimi-a-s-kundenbetreuung-immobilienverwaltung-deutsch-m-4610196",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "kariyernet:4610193": {
+   "t": 1796414541.5750635,
+   "title": "Bilanzsicherer Buchhalter Mit Perspektive Teamleitung Finanzen & Recht (M/W/D)",
+   "company": "Homewise Turkey Bina Yönetimi A.S.",
+   "url": "https://www.kariyer.net/is-ilani/homewise-turkey-bina-yonetimi-a-s-bilanzsicherer-buchhalter-mit-perspektive-teamleit-4610193",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -21494,54 +21522,55 @@
   "caa8b855a1e4d208": "linkedin:4495145715",
   "fe11fda689742514": "kariyernet:4610177",
   "af50c2a2e1618c37": "kariyernet:4610182",
-  "ac903ab8213e511d": "kariyernet:4610190"
+  "ac903ab8213e511d": "kariyernet:4610190",
+  "ce042b1c75dd4db7": "linkedin:4497571389",
+  "59bb18b6bb52ed3e": "kariyernet:4610196",
+  "d0cdb5e130689dee": "kariyernet:4610193"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796413592.547411,
-   "fails": 6,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=business+intelligence&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796407310.8175926,
-   "alerted": true,
+   "last_run": 1796414487.644407,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796414489.1560116,
+   "alerted": false,
    "ctx": {
-    "cursor": 16,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 2
    }
   },
   "kariyernet": {
-   "last_run": 1796412750.1472392,
+   "last_run": 1796414534.198463,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796412750.1472409,
+   "last_ok": 1796414534.198465,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1796410983.0799553,
+   "last_run": 1796414547.3958502,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796410983.0799575,
+   "last_ok": 1796414547.3958519,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796410988.5318625,
+   "last_run": 1796414552.0601196,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796410988.5318637,
+   "last_ok": 1796414552.060121,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796407368.0706089,
+   "last_run": 1796414555.055609,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796407368.0706103,
+   "last_ok": 1796414555.055611,
    "alerted": false,
    "ctx": {}
   }
@@ -21723,7 +21752,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 24,
+   "rej_remote": 25,
    "rej_exp": 4
   }
  },
@@ -31188,6 +31217,23 @@
    "track_from": "description",
    "llm": {},
    "description": "Aday Kriterleri: Tecrübe: En az 3 yıl tecrübeli; Eğitim Seviyesi: Lise(Mezun), Ön Lisans(Öğrenci), Ön Lisans(Mezun), Üniversite(Öğrenci), Yüksek Lisans(Öğrenci), Yüksek Lisans(Mezun), Doktora(Öğrenci), Doktora(Mezun); Yabancı Dil: İngilizce(Okuma : İyi, Yazma : İyi, Konuşma : İyi)\n\nProdukt-, Prozessmanagement & Infrastruktur\nhomewise bietet deutschlandweit großen Service in der Immobilienverwaltung für kleine Objekte. Wir begleiten unsere Kunden professionell bei allen Fragen rund um die Immobilie und beschäftigen dafür Spezialisten aus den Bereichen Hausverwaltung, Vermietung, Renovierung, Ve"
+  },
+  "linkedin:4497571389": {
+   "t": 1796414491.5083976,
+   "source": "linkedin",
+   "title": "Erp Geliştirme Uzmanı",
+   "company": "Ergunbas Group",
+   "location": "Hatay, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "ERP ve İş Akışı Geliştirme Uzmanı (Logo Enterprise / E-Flow)\nErgünbaş Group | Kırıkhan, Hatay\nErgünbaş Group olarak, Kırıkhan fabrikamızdaki üretim süreçlerini Logo Enterprise ve E-Flow üzerinde bizzat kuracak, geliştirecek ve canlıya alacak bir ekip arkadaşı arıyoruz.\nBu pozisyonda üretim, planlama, kalite ve depo ekipleriyle sahada çalışacaksınız. Operatörlerin kullanacağı ekranlardan vardiya amirlerinin onaylarına, hammadde sarfından mamulün depoya girişine kadar üretim adımlarını sistem üzerinde uygulamaya alacaksınız.\nGörev ve sorumluluklar\n* Üretim sahasındaki işleyişi incelemek ve her a"
   }
  },
  "pending": {}
