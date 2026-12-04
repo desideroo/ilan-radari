@@ -19313,6 +19313,35 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4497533656": {
+   "t": 1796402792.408415,
+   "title": "Network Security Engineer",
+   "company": "ASEE",
+   "url": "https://www.linkedin.com/jobs/view/4497533656/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4495197605": {
+   "t": 1796402794.5389977,
+   "title": "IT Uzman Yardımcısı",
+   "company": "GÖLTAŞ ÇİMENTO A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4495197605/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4496114386": {
+   "t": 1796402796.4446495,
+   "title": "Business Technologist",
+   "company": "Yaşar Holding",
+   "url": "https://www.linkedin.com/jobs/view/4496114386/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -21379,19 +21408,20 @@
   "396dd9c3bf6e6965": "linkedin:4497529749",
   "b7bb7c94e674f4ff": "linkedin:4498557042",
   "555830bd4753bcb9": "kariyernet:4609039",
-  "43d1dedcef15e5f8": "kariyernet:4610064"
+  "43d1dedcef15e5f8": "kariyernet:4610064",
+  "3138d8802587bb2a": "linkedin:4497533656",
+  "515bcfb4efe9f719": "linkedin:4495197605",
+  "bde44cd0102ac992": "linkedin:4496114386"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796401894.819152,
-   "fails": 4,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data+analyst&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796398311.5351377,
-   "alerted": true,
+   "last_run": 1796402776.5948803,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796402783.0194273,
+   "alerted": false,
    "ctx": {
-    "cursor": 16,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 2
    }
   },
   "kariyernet": {
@@ -21608,7 +21638,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 22,
+   "rej_remote": 24,
    "rej_exp": 3
   }
  },
@@ -31090,6 +31120,40 @@
    "track_from": "title",
    "llm": {},
    "description": "Are you passionate about technology and enjoy explaining complex solutions in a way that everybody gets excited? If so, read on!\nAbout Picus\nPicus Security is an exposure validation company. One platform proves what attackers can exploit and what your defenses stop, turning every exposure into a defensible decision, autonomously and at the machine speed today's AI threats demand.\nPicus validates attack surfaces, exposures, and security controls as one continuous loop: validate, decide, fix, re-validate. Instead of ranking findings by severity score, Picus proves which exposures are genuinely e"
+  },
+  "linkedin:4497533656": {
+   "t": 1796402792.4084578,
+   "source": "linkedin",
+   "title": "Network Security Engineer",
+   "company": "ASEE",
+   "location": "Greater Istanbul",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Geçerli Değil",
+   "track_from": "title",
+   "llm": {},
+   "description": "What we do?\nWe are building the future of payment technologies. We are developing a powerful payment platform that enables e-commerce for online merchants.\nPayten is looking for a Network Security Engineer to oversee operations and management of company network security infrastructure. Duties also include administration of firewalls, intrusion detection systems, load balancers, and network components for 7/24 up and running availability.\nAbout Us: https://www.payten.com/tr/\nAbout Your Role\nOperate and maintain secure networks and components\nDesign and maintenance of company networks and interc"
+  },
+  "linkedin:4496114386": {
+   "t": 1796402796.4446888,
+   "source": "linkedin",
+   "title": "Business Technologist",
+   "company": "Yaşar Holding",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "description",
+   "llm": {},
+   "description": "Business Technologist\nLokasyon:\nİstanbul Avrupa Yakası\nÇalışma Modeli:\nHaftada 5 gün Tam Zamanlı\nYaşar Topluluğu\nolarak süreçlerinin geliştirilmesi, teknoloji projelerinin yönetilmesi ve ölçülebilir iş değeri yaratılmasında aktif rol alacak\nBusiness Technologist\narıyoruz.\nBu rolde seni neler bekliyor?\nİş birimlerinin ihtiyaçlarını analiz ederek teknoloji çözümlerine dönüştürmek.\nYapay zekâ, otomasyon ve dijitalleşme fırsatlarını belirlemek, projelendirmek ve hayata geçirilmesini koordine etmek.\nSAP S/4HANA ve ERP süreçlerine yönelik talepleri analiz etmek, ilgili ekiplerle geliştirme ve test s"
   }
  },
  "pending": {}
