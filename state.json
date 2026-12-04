@@ -19054,6 +19054,62 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4497647887": {
+   "t": 1796385708.811944,
+   "title": "Satış Yöneticisi",
+   "company": "YILMAZİPEK TEKSTİL",
+   "url": "https://www.linkedin.com/jobs/view/4497647887/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4461868925": {
+   "t": 1796385708.8125198,
+   "title": "Payment Systems Development Senior Specialist",
+   "company": "Gizli",
+   "url": "https://www.linkedin.com/jobs/view/4461868925/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495484733": {
+   "t": 1796385710.6855452,
+   "title": "AI-Native Software Engineer",
+   "company": "SNI",
+   "url": "https://www.linkedin.com/jobs/view/4495484733/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4496106406": {
+   "t": 1796385713.3646305,
+   "title": "Test Automation Engineer",
+   "company": "ING Hubs Türkiye",
+   "url": "https://www.linkedin.com/jobs/view/4496106406/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4494859330": {
+   "t": 1796385722.862992,
+   "title": "Performans Mühendisi",
+   "company": "TEI - TUSAŞ Motor Sanayii A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4494859330/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4495722968": {
+   "t": 1796385758.8052287,
+   "title": "Arge ve Kalite Sorumlusu",
+   "company": "ChildGen",
+   "url": "https://www.linkedin.com/jobs/view/4495722968/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -21093,17 +21149,23 @@
   "fe1ad0003dcae595": "linkedin:4497510613",
   "002d888ac504a7c8": "linkedin:4495790220",
   "c8724d953aa32f9b": "kariyernet:4609759",
-  "77208858dc0b74cf": "elemannet:4820009"
+  "77208858dc0b74cf": "elemannet:4820009",
+  "62c4e6a65b30f561": "linkedin:4497647887",
+  "5c4b88e2b023f511": "linkedin:4461868925",
+  "4ebe7aec56d86510": "linkedin:4495484733",
+  "2b7387b5ebcb0170": "linkedin:4496106406",
+  "a92c001ab888bd4c": "linkedin:4494859330",
+  "3645fff221a66de2": "linkedin:4495722968"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796384784.6531105,
+   "last_run": 1796385708.8115373,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796384784.6531124,
+   "last_ok": 1796385708.8115385,
    "alerted": false,
    "ctx": {
-    "cursor": 14
+    "cursor": 0
    }
   },
   "kariyernet": {
@@ -21127,18 +21189,18 @@
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796382218.939865,
+   "last_run": 1796385763.731075,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796382218.939866,
+   "last_ok": 1796385763.7310767,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796378565.6684625,
+   "last_run": 1796385766.217542,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796378565.6684637,
+   "last_ok": 1796385766.2175434,
    "alerted": false,
    "ctx": {}
   }
@@ -21320,7 +21382,7 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_remote": 9,
+   "rej_remote": 11,
    "rej_exp": 2
   }
  },
@@ -30756,6 +30818,40 @@
    "track_from": "description",
    "llm": {},
    "description": "Aydem Enerji’de 40 yılı aşkın bir süredir ülkemizin sürdürülebilir geleceği için çevik, yenilikçi yaklaşımımızla elektrik üretimi, dağıtımı ve perakende alanlarında “\nHayat İçin Enerji\n” üretiyor ve sektörümüzde imza attığımız pek çok ilkle fark yaratıyoruz. İşimizi “\nBaşarı\n” ile yaparak ve “\nHayata\n” dokunarak kurumu “\nGeleceğe\n” taşıyoruz.\nSen de bu ekibin bir parçası olmak istiyorsan\nGediz Elektrik Perakende Satış A.Ş.\nbünyesinde “\nTahsilat Performans Uzmanı / Uzman Yardımcısı”\npozisyonunda görevlendirilmek üzere ilanımıza başvur, bizimle birlikte “\nEnerji için Biz\n” de!\nSenden neler bekli"
+  },
+  "linkedin:4495484733": {
+   "t": 1796385710.6855829,
+   "source": "linkedin",
+   "title": "AI-Native Software Engineer",
+   "company": "SNI",
+   "location": "Esenler",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "SNI provides integrated digital solutions for compliance with digitalization and is dedicated to be the central partner for its customers to stay compliant in all countries. We are a computer technology corporation focused on Tax Compliance and Regulatory Reporting software such as e-invoice, e-ledger, e-delivery, SAF-T, SII and similar interfaces & technologies. We provide certified SAP add on solutions that reduce the risk and cost of maintaining compliance for its 400+ clients from more than 30 countries. We have been registered as SAP Global Application Development Partner and maintain a g"
+  },
+  "linkedin:4496106406": {
+   "t": 1796385713.3646684,
+   "source": "linkedin",
+   "title": "Test Automation Engineer",
+   "company": "ING Hubs Türkiye",
+   "location": "İstanbul, Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "Design the future architecture of one of Europe's most innovative banking networks while empowering engineers to do their best work.\nRole Summary\nAt ING Hubs Türkiye, we're looking for a\nTest Automation Engineer\nwho enjoys looking beyond individual applications and understanding how complete payment journeys work from start to finish.\nWork Model\nAt ING Hubs Türkiye, flexibility is more than a benefit, it's part of how we work.\nOur hybrid way of working is designed to balance collaboration, innovation, and personal flexibility. Team members typically come together at our Vadistanbul office for "
   }
  },
  "pending": {}
