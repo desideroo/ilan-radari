@@ -21383,13 +21383,15 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796398311.535136,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1796399193.8684804,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=machine+learning&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
    "last_ok": 1796398311.5351377,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 18,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
@@ -21611,23 +21613,6 @@
   }
  },
  "details": {
-  "linkedin:4492946370": {
-   "t": 1795189580.268311,
-   "source": "linkedin",
-   "title": "Actuarial Data Scientist / Pricing Analyst",
-   "company": "Sompo Sigorta",
-   "location": "İstanbul, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-20",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Başlangıç Seviye",
-   "track_from": "title",
-   "llm": {},
-   "description": "Sompo Sigorta A.Ş. is one of the subsidiary of Sompo Japan Insurance Inc., which operates with 77.400 employees in the world as a pioneer in the sector with its technological infrastructure, product range created by considering customer needs, and customer-centered service approach, is looking for “Actuarial Data Scientist / Pricing Analyst” to take part in its growing team.\nJob Description :\nOur pricing and tariff management team is expanding and we are hiring for multiple roles with varying levels of experience.\nThese roles mainly include: data preparation, data analysis, modeling, model imp"
-  },
   "linkedin:4492557406": {
    "t": 1795196790.8259654,
    "source": "linkedin",
