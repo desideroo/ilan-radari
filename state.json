@@ -21632,50 +21632,50 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796464003.921598,
-   "fails": 5,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=sistem+y%C3%B6neticisi&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
+   "last_run": 1796464917.5969782,
+   "fails": 6,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Odoo&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
    "last_ok": 1796459513.6732473,
    "alerted": true,
    "ctx": {
-    "cursor": 2,
+    "cursor": 8,
     "first_run": false,
     "all_keywords": false
    }
   },
   "kariyernet": {
-   "last_run": 1796463139.2657058,
+   "last_run": 1796464958.5074723,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796463139.265707,
+   "last_ok": 1796464958.5074751,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
-   "last_run": 1796461339.5301585,
+   "last_run": 1796464964.3647223,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796461339.5301611,
+   "last_ok": 1796464964.3647246,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796461344.2941291,
+   "last_run": 1796464969.0351186,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796461344.2941303,
+   "last_ok": 1796464969.03512,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796457790.6568813,
+   "last_run": 1796464971.8196728,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796457790.656883,
+   "last_ok": 1796464971.819674,
    "alerted": false,
    "ctx": {}
   }
