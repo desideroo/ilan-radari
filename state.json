@@ -21580,50 +21580,48 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796427988.7982955,
-   "fails": 2,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=test+engineer&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796426195.5579443,
+   "last_run": 1796428885.5506327,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796428885.550634,
    "alerted": false,
    "ctx": {
-    "cursor": 0,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 6
    }
   },
   "kariyernet": {
-   "last_run": 1796427139.3618948,
+   "last_run": 1796428927.867928,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796427139.3618968,
+   "last_ok": 1796428927.8679297,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0
+    "cur_konya": 8,
+    "cur_remote": 4
    }
   },
   "elemannet": {
-   "last_run": 1796425337.2374938,
+   "last_run": 1796428934.2162066,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796425337.2374947,
+   "last_ok": 1796428934.2162075,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796425344.2360535,
+   "last_run": 1796428940.0444407,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796425344.2360542,
+   "last_ok": 1796428940.044442,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796421794.0453584,
+   "last_run": 1796428943.6015372,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796421794.0453596,
+   "last_ok": 1796428943.6015387,
    "alerted": false,
    "ctx": {}
   }
@@ -21819,40 +21817,6 @@
   }
  },
  "details": {
-  "linkedin:4491977130": {
-   "t": 1795219306.601832,
-   "source": "linkedin",
-   "title": "Yazılım Mühendisi",
-   "company": "Aria Green",
-   "location": "Ankara, Türkiye",
-   "work_mode": "",
-   "posted": "2026-11-20",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Başlangıç Seviye",
-   "track_from": "title",
-   "llm": {},
-   "description": "Ar-Ge Projesi İçin Uzman Arayışı\nAria Green Danışmanlık olarak hazırladığımız Ar-Ge projesinin desteklenmesi halinde görev almak üzere aşağıdaki alanlarda uzmanlarla iş birliği yapmayı planlıyoruz.\n1. Teknik Lider / Yazılım Mühendisi\nİlgili mühendislik alanlarında en az lisans mezunu\nYazılım mimarisi, backend geliştirme, API ve veri tabanı yönetiminde deneyimli\nYazılım geliştirme süreçlerini yönetebilecek\n2. Yapay Zeka ve Veri Mühendisi\nİlgili alanlarda en az lisans mezunu\nPython, makine öğrenmesi ve veri işleme konularında deneyimli\nYapay zeka modellerinin geliştirilmesi, test edilmesi ve ent"
-  },
-  "linkedin:4491935101": {
-   "t": 1795219308.5499513,
-   "source": "linkedin",
-   "title": "Associate Data Analytics Consultant - New Graduate (Entry Level)",
-   "company": "SnA Consulting",
-   "location": "İstanbul",
-   "work_mode": "Uzaktan",
-   "posted": "2026-11-20",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "kıdem: Orta-Üst Düzey Yönetici",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "description",
-   "llm": {},
-   "description": "About the job\nSnA is a business analytics consultancy with its resources actively engaged in client deliverables. SnA helps blue-chip clients in Banking, Insurance, Telco, Retail, and Energy understand their transaction-level history & conduct predictive analysis. SnA team combines skillsets in three key areas: business strategy, applied statistics, and database techniques. In the past fifteen years, SnA has completed over 300+ advanced analytics engagements with high-profile clients in the EMEA region.\nWe’re looking for recent graduates to join our analytics consulting team. Ideal candidates "
-  },
   "linkedin:4472181843": {
    "t": 1795224750.3602037,
    "source": "linkedin",
