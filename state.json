@@ -19772,6 +19772,15 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4495781575": {
+   "t": 1796491884.2563221,
+   "title": "diş hekimi asistanı",
+   "company": "Kayaşehir Diş ve Ağız Polikliniği",
+   "url": "https://www.linkedin.com/jobs/view/4495781575/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -21887,17 +21896,18 @@
   "22627cc5d9568565": "linkedin:4495492489",
   "df79257b91062833": "linkedin:4496168441",
   "1904798e859bb837": "linkedin:4495473025",
-  "9955d8a27d297fc9": "linkedin:4496108308"
+  "9955d8a27d297fc9": "linkedin:4496108308",
+  "d1a0f04c4a49847a": "linkedin:4495781575"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796490969.5738142,
+   "last_run": 1796491882.5681214,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796490969.5738156,
+   "last_ok": 1796491882.5681226,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 18
    }
   },
   "kariyernet": {
@@ -22155,23 +22165,6 @@
     "min_years": 0,
     "work_mode": "remote"
    }
-  },
-  "linkedin:4492916689": {
-   "t": 1795282282.740919,
-   "source": "linkedin",
-   "title": "Smart Start Business Analyst",
-   "company": "ACCA Careers",
-   "location": "Bursa",
-   "work_mode": "",
-   "posted": "2026-11-19",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Geçerli Değil",
-   "track_from": "title",
-   "llm": {},
-   "description": "Company Description\nLet's turn visions into reality. At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people's lives. Our areas of activity are every bit as diverse as our outstanding Bosch teams around the world. Their creativity is the key to innovation through connected living, mobility or industry. Our promise to our associates is rock-solid: we grow together, we enjoy our work, and we inspire each other. Join in and feel the difference.\nJob Description\nYour Contribution to Something Big\nSupport the SAP S/4HANA transformatio"
   },
   "linkedin:4492747934": {
    "t": 1795284963.667233,
