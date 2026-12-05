@@ -19763,6 +19763,15 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4496108308": {
+   "t": 1796489177.3239715,
+   "title": "Otomasyon Mühendisi",
+   "company": "UTM Automation Systems",
+   "url": "https://www.linkedin.com/jobs/view/4496108308/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -21877,31 +21886,30 @@
   "487d2aff2b3618e2": "linkedin:4497515054",
   "22627cc5d9568565": "linkedin:4495492489",
   "df79257b91062833": "linkedin:4496168441",
-  "1904798e859bb837": "linkedin:4495473025"
+  "1904798e859bb837": "linkedin:4495473025",
+  "9955d8a27d297fc9": "linkedin:4496108308"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796488295.0085301,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=.NET&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796487396.6578546,
+   "last_run": 1796489175.2547834,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796489175.2547853,
    "alerted": false,
    "ctx": {
-    "cursor": 14,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 0
    }
   },
   "kariyernet": {
-   "last_run": 1796487437.438299,
+   "last_run": 1796489220.1523266,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796487437.4383006,
+   "last_ok": 1796489220.1523285,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
@@ -22147,23 +22155,6 @@
     "min_years": 0,
     "work_mode": "remote"
    }
-  },
-  "linkedin:4492315411": {
-   "t": 1795279561.5380158,
-   "source": "linkedin",
-   "title": "Muhasebe Şefi",
-   "company": "Ratec Kurumsal Hizmetler",
-   "location": "Ataşehir",
-   "work_mode": "",
-   "posted": "2026-11-21",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "Üst Düzey Yönetici",
-   "track_from": "title",
-   "llm": {},
-   "description": "RATEC Kurumsal Hizmetler bünyesinde görevlendirilmek üzere; şirketimizin genel muhasebe süreçlerinin yanı sıra, hizmet sunduğumuz müşterilerimize ait farklı lokasyonlardaki operasyonların mali süreçlerini takip ve koordine edecek, finansal raporlama, bütçe kontrolü ve mevzuat uyumu konularında deneyimli Muhasebe Şefi arıyoruz.\nGenel Müdür'e bağlı olarak görev yapacak çalışma arkadaşımızın; muhasebe operasyonlarını etkin şekilde yönetmesi, müşteri lokasyonlarından gelen mali verilerin kontrolünü sağlaması ve üst yönetime doğru, güvenilir ve zamanında raporlama yapması beklenmektedir.\nSorumluluk"
   },
   "linkedin:4492302934": {
    "t": 1795281387.7935228,
