@@ -19491,6 +19491,16 @@
    "score": null,
    "msg": null,
    "why": "4+ yıl deneyim"
+  },
+  "linkedin:4496155576": {
+   "t": 1796437002.1568186,
+   "title": "Yazılım Test Uzmanı",
+   "company": "Lesia Tech",
+   "url": "https://www.linkedin.com/jobs/view/4496155576/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -21576,17 +21586,18 @@
   "298730be219d3db7": "kariyernet:4610199",
   "2523ac237234bb2b": "linkedin:4498811019",
   "f60c66bc80f85761": "kariyernet:4593912",
-  "5c17d0287a3b75bc": "linkedin:4497670322"
+  "5c17d0287a3b75bc": "linkedin:4497670322",
+  "274f979935e42073": "linkedin:4496155576"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796436080.8495615,
+   "last_run": 1796436999.9095354,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796436080.8495626,
+   "last_ok": 1796436999.9095368,
    "alerted": false,
    "ctx": {
-    "cursor": 14
+    "cursor": 0
    }
   },
   "kariyernet": {
@@ -21813,7 +21824,8 @@
    "applied": 0,
    "saved": 0,
    "irrelevant": 0,
-   "rej_exp": 1
+   "rej_exp": 1,
+   "rej_remote": 1
   }
  },
  "details": {
@@ -31276,6 +31288,23 @@
    "track_from": "description",
    "llm": {},
    "description": "AXA Group\nAs one of the world’s leading insurance companies, AXA serves 93 million customers with more than 145,000 employees in 51 countries. With its mission of acting for human progress by protecting what matters, its people strategy, “\nCare & Dare\n”, ensures that what is valuable to employees, customers, and society is protected with an empathetic approach; by fostering innovation, courage, and a development-oriented mindset. By evolving from a claim payer into a true customer partner, AXA helps people see the future with confidence, not risk; continuously advancing its technologies with a"
+  },
+  "linkedin:4496155576": {
+   "t": 1796437002.1568506,
+   "source": "linkedin",
+   "title": "Yazılım Test Uzmanı",
+   "company": "Lesia Tech",
+   "location": "Türkiye",
+   "work_mode": "",
+   "posted": "2026-12-05",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "-"
   }
  },
  "pending": {}
