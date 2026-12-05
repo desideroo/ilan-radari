@@ -19678,6 +19678,15 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4495792393": {
+   "t": 1796481079.4036713,
+   "title": "SAP S/4HANA Program Manager",
+   "company": "İnnova Bilişim",
+   "url": "https://www.linkedin.com/jobs/view/4495792393/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -21783,17 +21792,18 @@
   "3f2f462a66ec7770": "linkedin:4495400426",
   "bbdcb0928f96ec2d": "linkedin:4498881859",
   "156cd39ce7555fea": "linkedin:4498902069",
-  "a8992d961d009da9": "linkedin:4497737149"
+  "a8992d961d009da9": "linkedin:4497737149",
+  "b633a06307c97d66": "linkedin:4495792393"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796480223.8132458,
+   "last_run": 1796481079.4032466,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796480223.813247,
+   "last_ok": 1796481079.403248,
    "alerted": false,
    "ctx": {
-    "cursor": 0
+    "cursor": 6
    }
   },
   "kariyernet": {
