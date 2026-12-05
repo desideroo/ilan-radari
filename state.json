@@ -21933,13 +21933,13 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796496386.652824,
+   "last_run": 1796497316.7297485,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796496386.6528256,
+   "last_ok": 1796497316.72975,
    "alerted": false,
    "ctx": {
-    "cursor": 8
+    "cursor": 14
    }
   },
   "kariyernet": {
