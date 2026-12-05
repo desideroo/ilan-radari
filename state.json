@@ -21933,40 +21933,42 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796500914.475219,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1796501827.7558005,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=test+engineer&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
    "last_ok": 1796500914.4752202,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 18,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
-   "last_run": 1796500023.9959478,
+   "last_run": 1796501869.1604626,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796500023.9959493,
+   "last_ok": 1796501869.160464,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0
+    "cur_konya": 8,
+    "cur_remote": 4
    }
   },
   "elemannet": {
-   "last_run": 1796498216.3059137,
+   "last_run": 1796501875.05602,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796498216.3059154,
+   "last_ok": 1796501875.0560222,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796498221.2045395,
+   "last_run": 1796501880.9871502,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796498221.2045407,
+   "last_ok": 1796501880.9871511,
    "alerted": false,
    "ctx": {}
   },
