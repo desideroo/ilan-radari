@@ -21632,9 +21632,9 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796462200.8992505,
-   "fails": 3,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=business+intelligence&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
+   "last_run": 1796463095.8720162,
+   "fails": 4,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Konya%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
    "last_ok": 1796459513.6732473,
    "alerted": true,
    "ctx": {
@@ -21644,15 +21644,15 @@
    }
   },
   "kariyernet": {
-   "last_run": 1796461334.2897992,
+   "last_run": 1796463139.2657058,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796461334.2898023,
+   "last_ok": 1796463139.265707,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
