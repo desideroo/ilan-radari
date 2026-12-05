@@ -21975,30 +21975,30 @@
    }
   },
   "kariyernet": {
-   "last_run": 1796510809.5722048,
+   "last_run": 1796512570.522552,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796510809.5722063,
+   "last_ok": 1796512570.5225544,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0
+    "cur_konya": 8,
+    "cur_remote": 4
    }
   },
   "elemannet": {
-   "last_run": 1796509023.1588387,
+   "last_run": 1796512575.9523156,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796509023.1588402,
+   "last_ok": 1796512575.952317,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796509028.386882,
+   "last_run": 1796512582.6690285,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796509028.3868828,
+   "last_ok": 1796512582.66903,
    "alerted": false,
    "ctx": {}
   },
