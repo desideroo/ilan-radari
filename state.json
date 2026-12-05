@@ -21580,25 +21580,25 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796433361.6545746,
+   "last_run": 1796434312.8247275,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796433361.654576,
+   "last_ok": 1796434312.8247294,
    "alerted": false,
    "ctx": {
-    "cursor": 16
+    "cursor": 2
    }
   },
   "kariyernet": {
-   "last_run": 1796432522.240077,
+   "last_run": 1796434352.918433,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796432522.240079,
+   "last_ok": 1796434352.918435,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0
+    "cur_konya": 8,
+    "cur_remote": 4
    }
   },
   "elemannet": {
@@ -21842,8 +21842,7 @@
     "military_required": false,
     "min_years": 0,
     "work_mode": "remote"
-   },
-   "description": "Çalışma Modeli:\nRemote\nPozisyon Hakkında\nBehind24 bünyesinde görev alacak, modern web teknolojilerine hâkim, frontend ve backend geliştirme süreçlerinde aktif rol üstlenebilecek bir Full-Stack Software Engineer arıyoruz.\nBu pozisyonda görev alacak ekip arkadaşımız; ölçeklenebilir web uygulamalarının geliştirilmesi, backend servislerinin tasarlanması, API mimarilerinin oluşturulması, veritabanı optimizasyonu ve yazılım altyapısının sürdürülebilir şekilde geliştirilmesinden sorumlu olacaktır.\nGörev ve Sorumluluklar\nModern frontend teknolojileri kullanarak performanslı ve responsive web uygulamaları geliştirmek.\nBackend servisleri, RESTful API ve mikroservis mimarileri tasarlamak ve geliştirmek.\nUygulama mimarisi ve yazılım bileşenlerinin geliştirilmesine katkıda bulunmak.\nPostgreSQL, MySQL, MongoDB gibi veritabanı sistemlerinin tasarım ve optimizasyonunu gerçekleştirmek.\nThird-Party servislerle API entegrasyonları geliştirmek.\nAsenkron görev yönetimi, veri işleme ve otomasyon süreçlerini geliştirmek.\nUygulama performansı, güvenlik ve ölçeklenebilirlik iyileştirmeleri yapmak.\nKod kalitesi, test süreçleri ve yazılım standartlarını gözetmek.\nGit tabanlı versiyon kontrol ve CI/CD süreçlerini yürütmek.\nTeknik dokümantasyon hazırlamak ve ekip içi geliştirme süreçlerine katkı sağlamak.\nAranan Nitelikler\nFull-Stack yazılım geliştirme konusunda deneyim sahibi olmak.\nJavaScript / TypeScript dillerine hâkim olmak.\nReact ve Next.js teknolojileriyle deneyim sahibi olmak.\nNode.js veya Python ile backend geliştirme deneyimi.\nRESTful API tasarımı ve geliştirme konusunda bilgi sahibi olmak.\nSQL ve NoSQL veritabanlarıyla çalışma deneyimi.\nGit ve modern yazılım geliştirme süreçlerine hâkim olmak.\nDocker ve container teknolojileri hakkında bilgi sahibi olmak.\nClean Code, SOLID ve yazılım tasarım prensiplerine aşina olmak.\nAnalitik düşünme ve problem çözme becerilerine sahip olmak.\nTercih Sebebi Olacak Yetkinlikler\nMicroservices Architecture deneyimi.\nRedis, RabbitMQ veya Kafka bilgisi.\nElasticsearch / OpenSearch deneyimi.\nKubernetes ve cloud altyapıları hakkında bilgi sahibi olmak.\nWebSocket ve real-time uygulama geliştirme deneyimi.\nAutomated Testing ve CI/CD süreçlerinde deneyim.\nApplication Security ve Secure Coding prensiplerine hâkimiyet.\nÇalışma Modeli\nTamamen uzaktan çalışma (Fully Remote).\nEsnek ve sonuç odaklı çalışma yaklaşımı.\nTeknik gelişimi ve sürekli öğrenmeyi destekleyen ekip kültürü."
+   }
   },
   "linkedin:4491906480": {
    "t": 1795239133.716941,
