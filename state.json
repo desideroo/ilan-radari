@@ -19754,6 +19754,15 @@
    "score": null,
    "msg": null,
    "why": "alan dışı meslek"
+  },
+  "linkedin:4495473025": {
+   "t": 1796486510.5563374,
+   "title": "Senior DevOps Engineer",
+   "company": "INTERTECH",
+   "url": "https://www.linkedin.com/jobs/view/4495473025/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -21867,17 +21876,18 @@
   "df04fba228869fa6": "linkedin:4496174092",
   "487d2aff2b3618e2": "linkedin:4497515054",
   "22627cc5d9568565": "linkedin:4495492489",
-  "df79257b91062833": "linkedin:4496168441"
+  "df79257b91062833": "linkedin:4496168441",
+  "1904798e859bb837": "linkedin:4495473025"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796485562.9038436,
+   "last_run": 1796486510.555655,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796485562.903845,
+   "last_ok": 1796486510.5556562,
    "alerted": false,
    "ctx": {
-    "cursor": 16
+    "cursor": 2
    }
   },
   "kariyernet": {
@@ -21909,10 +21919,10 @@
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796479293.1171234,
+   "last_run": 1796486513.7072346,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796479293.117125,
+   "last_ok": 1796486513.7072358,
    "alerted": false,
    "ctx": {}
   }
