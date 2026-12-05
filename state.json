@@ -21632,13 +21632,15 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796459513.673246,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1796460395.6903443,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=yaz%C4%B1l%C4%B1m+geli%C5%9Ftirici&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
    "last_ok": 1796459513.6732473,
    "alerted": false,
    "ctx": {
-    "cursor": 4
+    "cursor": 10,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
@@ -21896,23 +21898,6 @@
     "min_years": 0,
     "work_mode": "remote"
    }
-  },
-  "linkedin:4491844422": {
-   "t": 1795250788.7822251,
-   "source": "linkedin",
-   "title": "Albaraka Ödeme Kuruluşu A.Ş. (Monera) – Sistem Operasyon Mühendisi (IT Ops / DevOps)",
-   "company": "Albaraka Türk",
-   "location": "Ümraniye",
-   "work_mode": "",
-   "posted": "2026-11-18",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Uzman",
-   "track_from": "title",
-   "llm": {},
-   "description": "Albaraka Ödeme Kuruluşu A.Ş., 6493 sayılı Ödeme Ve Menkul Kıymet Mutabakat Sistemleri, Ödeme Hizmetleri Ve Elektronik Para Kuruluşları Hakkında Kanun’a uyumlu olarak 28 Eylül 2023 tarihi itibarı ile Türkiye Cumhuriyeti Merkez Bankası lisanslı ödeme kuruluşudur.\nÖdemeye aracılık etmek, pazaryerleri ve işletmeler için ödeme platformu sunmak, TCMB tarafından sunulan ödeme yöntemlerinin tamamını desteklemek, bireysel kullanıcılara cüzdan ve ödeme araçları sunmak gibi çeşitli konularda hizmetler ve çözümler üretir.\nAlbaraka Ödeme Kuruluşu A.Ş. (Monera) için\nSistem Operasyon Mühendisi (IT Ops / DevO"
   },
   "linkedin:4490871471": {
    "t": 1795257993.3989527,
