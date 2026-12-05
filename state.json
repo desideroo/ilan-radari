@@ -19706,6 +19706,34 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4492387653": {
+   "t": 1796482920.7415993,
+   "title": "Quality Control Manager",
+   "company": "ManpowerGroup Türkiye",
+   "url": "https://www.linkedin.com/jobs/view/4492387653/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4496174092": {
+   "t": 1796482942.2483132,
+   "title": "Industrial IoT / Field Application Engineer",
+   "company": "ROTIOT",
+   "url": "https://www.linkedin.com/jobs/view/4496174092/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4497515054": {
+   "t": 1796482944.3782756,
+   "title": "Ürün Kalite Mühendisi",
+   "company": "Volta Motor",
+   "url": "https://www.linkedin.com/jobs/view/4497515054/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "alan dışı meslek"
   }
  },
  "dedupe": {
@@ -21814,29 +21842,32 @@
   "a8992d961d009da9": "linkedin:4497737149",
   "b633a06307c97d66": "linkedin:4495792393",
   "da4ad7bbe502eb06": "linkedin:4488944744",
-  "9b61dfd2fac068f9": "linkedin:4498816631"
+  "9b61dfd2fac068f9": "linkedin:4498816631",
+  "0ff3ac50fced34a8": "linkedin:4492387653",
+  "df04fba228869fa6": "linkedin:4496174092",
+  "487d2aff2b3618e2": "linkedin:4497515054"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796481958.5645928,
+   "last_run": 1796482920.7407415,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796481958.5645947,
+   "last_ok": 1796482920.7407432,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 18
    }
   },
   "kariyernet": {
-   "last_run": 1796480265.1435015,
+   "last_run": 1796482986.6564972,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796480265.1435037,
+   "last_ok": 1796482986.6564987,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
@@ -31430,6 +31461,23 @@
    "track_from": "description",
    "llm": {},
    "description": "How about building your career at one of the world’s largest food companies?\nCome work at\nMBRF\n, a company present in the lives of thousands of families around the world. From the simplest moments to the most special ones, we nourish life through quality, innovation, and the people who make everything happen.\nWhat will you be doing at Banvit MBRF?\nMonitor and analyze production KPIs in the Chicken Slaughterhouse, identify performance gaps and highlight key deviations to Production Supervisors\nTrack daily yield, efficiency and productivity results, maintain accurate data in the CIEX Performance"
+  },
+  "linkedin:4497515054": {
+   "t": 1796482944.378309,
+   "source": "linkedin",
+   "title": "Ürün Kalite Mühendisi",
+   "company": "Volta Motor",
+   "location": "Cumayeri",
+   "work_mode": "",
+   "posted": "2026-12-04",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "alan dışı meslek",
+   "warnings": [],
+   "seniority": "Uzman",
+   "track_from": "title",
+   "llm": {},
+   "description": "Adını ilk elektro kimyasal pili icat eden İtalyan fizikçi Alessandro Giuseppe Antonio Anastasio Volta'dan alan, Volta Motor dinamik kadrosuyla ekonomik, çevreci ve kaliteli ulaşımın adı olmak için kurulmuştur.\nÜrettiği ürünler çok kısa zamanda tüketicisi tarafından sevilmiş ve Türkiye’nin en çok satılan elektrikli araç markası haline gelmiştir.\nAmacımız, toplumsal açıdan herkesin ortak sorunu olan ulaşımı güvenli, ekonomik ve keyifli hale getirmektir.\nElektrikli araçlar üretiminde öncü, çok uluslu, sektörde Türkiye'nin ihracat lideri olan firmamızın\nDüzce\nlokasyonunda görevlendirilmek üzere\nÜr"
   }
  },
  "pending": {}
