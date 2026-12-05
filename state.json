@@ -19519,6 +19519,25 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4497117466": {
+   "t": 1796457730.651598,
+   "title": "Partner Enquiry Analyst",
+   "company": "Hepsiburada",
+   "url": "https://www.linkedin.com/jobs/view/4497117466/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4497296883": {
+   "t": 1796457733.264817,
+   "title": "Operations Strategy and Business Intelligence Professionals",
+   "company": "Trendyol Group",
+   "url": "https://www.linkedin.com/jobs/view/4497296883/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -21607,52 +21626,54 @@
   "5c17d0287a3b75bc": "linkedin:4497670322",
   "274f979935e42073": "linkedin:4496155576",
   "40ae022a00538518": "linkedin:4498117329",
-  "105a2c13941cc295": "linkedin:4495774932"
+  "105a2c13941cc295": "linkedin:4495774932",
+  "de37e58a3cf7930a": "linkedin:4497117466",
+  "75be1f68f4c558a9": "linkedin:4497296883"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796456807.71108,
+   "last_run": 1796457728.3778384,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796456807.7110815,
+   "last_ok": 1796457728.37784,
    "alerted": false,
    "ctx": {
-    "cursor": 6
+    "cursor": 12
    }
   },
   "kariyernet": {
-   "last_run": 1796455929.7674139,
+   "last_run": 1796457774.5764604,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796455929.767416,
+   "last_ok": 1796457774.576462,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1796454144.4165015,
+   "last_run": 1796457779.771179,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796454144.4165037,
+   "last_ok": 1796457779.7711809,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796454149.3858187,
+   "last_run": 1796457786.968321,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796454149.3858194,
+   "last_ok": 1796457786.9683223,
    "alerted": false,
    "ctx": {}
   },
   "youthall": {
-   "last_run": 1796450558.9951544,
+   "last_run": 1796457790.6568813,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796450558.995156,
+   "last_ok": 1796457790.656883,
    "alerted": false,
    "ctx": {}
   }
@@ -21845,7 +21866,7 @@
    "saved": 0,
    "irrelevant": 0,
    "rej_exp": 1,
-   "rej_remote": 1
+   "rej_remote": 2
   }
  },
  "details": {
@@ -31223,6 +31244,23 @@
    "track_from": "title",
    "llm": {},
    "description": "-"
+  },
+  "linkedin:4497296883": {
+   "t": 1796457733.2648695,
+   "source": "linkedin",
+   "title": "Operations Strategy and Business Intelligence Professionals",
+   "company": "Trendyol Group",
+   "location": "Çayırova",
+   "work_mode": "",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "title",
+   "llm": {},
+   "description": "About the Team\nAt Trendyol Operations, we optimize systems, enhance efficiency, and harness technology to deliver seamless e-commerce experiences. From robotics to automation, we leverage cutting-edge solutions to meet the needs of millions. We work cross-functionally with teams across the business, turning ambitious goals into reality through data, speed, and teamwork. In a culture that values ownership, impact, and inclusivity, we grow together — as individuals and as a team.\nAbout the Role\nYou will work across operations teams to drive strategic priorities, lead impactful projects, and impr"
   }
  },
  "pending": {}
