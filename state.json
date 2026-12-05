@@ -19557,6 +19557,16 @@
    "status": "skip",
    "score": null,
    "msg": null
+  },
+  "linkedin:4495417659": {
+   "t": 1796472968.6637511,
+   "title": "Data Analyst",
+   "company": "Digital TV",
+   "url": "https://www.linkedin.com/jobs/view/4495417659/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
   }
  },
  "dedupe": {
@@ -21649,19 +21659,18 @@
   "de37e58a3cf7930a": "linkedin:4497117466",
   "75be1f68f4c558a9": "linkedin:4497296883",
   "c2f3f1659b202b74": "linkedin:4498502646",
-  "c5793d89bef17a25": "linkedin:4495193534"
+  "c5793d89bef17a25": "linkedin:4495193534",
+  "f48d3af5a73e7ae4": "linkedin:4495417659"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796472093.6318161,
-   "fails": 3,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Karaman%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
-   "last_ok": 1796469408.7245665,
-   "alerted": true,
+   "last_run": 1796472965.5407305,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796472966.9764206,
+   "alerted": false,
    "ctx": {
-    "cursor": 12,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 18
    }
   },
   "kariyernet": {
@@ -21889,7 +21898,7 @@
    "saved": 0,
    "irrelevant": 0,
    "rej_exp": 1,
-   "rej_remote": 3
+   "rej_remote": 4
   }
  },
  "details": {
@@ -31250,6 +31259,23 @@
    "track_from": "description",
    "llm": {},
    "description": "QUALITY CONTROL ENGINEER\nOur corporate client is a foreign-owned company operating in the textile sector. We are looking for a Quality Control Engineer to join the Quality Control department at its factory in Çorlu.\nRequirements\nBachelor's degree in Textile Engineering\nAt least 3 years of experience in production quality / quality control in the textile industry\nKnowledge of fabric quality control processes, testing methods and customer quality expectations\nExperience in identifying quality problems in production, root cause analysis and problem solving\nProficient in problem-solving and improv"
+  },
+  "linkedin:4495417659": {
+   "t": 1796472968.6637862,
+   "source": "linkedin",
+   "title": "Data Analyst",
+   "company": "Digital TV",
+   "location": "İstanbul",
+   "work_mode": "",
+   "posted": "2026-12-02",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "Data AnalystJob Overview\nWe are seeking a detail-oriented and analytical Data Analyst to support business operations through data collection, interpretation, and reporting. The successful candidate will organize and examine information from different sources, identify meaningful trends, and provide insights that help teams make informed business decisions.\nThis role is suitable for someone with strong analytical thinking, good numerical skills, and the ability to turn complex information into clear and useful findings.\nKey Responsibilities\nCollect, organize, and analyze data from various busin"
   }
  },
  "pending": {}
