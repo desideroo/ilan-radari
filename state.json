@@ -19567,6 +19567,71 @@
    "score": null,
    "msg": null,
    "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4497741022": {
+   "t": 1796473922.612858,
+   "title": "Pre-Sales Sales Engineer - Optical Networks, Middle East, Africa and Europe",
+   "company": "Telence Solutions",
+   "url": "https://www.linkedin.com/jobs/view/4497741022/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4487865549": {
+   "t": 1796473922.6130764,
+   "title": "Senior Site Reliability / Gitops Engineer",
+   "company": "Canonical",
+   "url": "https://www.linkedin.com/jobs/view/4487865549/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4496123871": {
+   "t": 1796473922.613343,
+   "title": "Ar-Ge Yöneticisi",
+   "company": "Farmasi",
+   "url": "https://www.linkedin.com/jobs/view/4496123871/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4486232647": {
+   "t": 1796473922.6136065,
+   "title": "Kıdemli Gıda Satın Alma Uzmanı",
+   "company": "Domino's Türkiye",
+   "url": "https://www.linkedin.com/jobs/view/4486232647/",
+   "status": "skip",
+   "score": null,
+   "msg": null
+  },
+  "linkedin:4485810780": {
+   "t": 1796473924.575456,
+   "title": "Sistem Destek Uzman Yardımcısı",
+   "company": "Gelecek Varlık Yönetimi A.Ş.",
+   "url": "https://www.linkedin.com/jobs/view/4485810780/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4495449984": {
+   "t": 1796473927.2277167,
+   "title": "Customer Supply Chain Executive",
+   "company": "Evyap",
+   "url": "https://www.linkedin.com/jobs/view/4495449984/",
+   "status": "skip",
+   "score": null,
+   "msg": null,
+   "why": "uzaktan doğrulanamadı"
+  },
+  "linkedin:4497543110": {
+   "t": 1796473929.297082,
+   "title": "Junior Accountant",
+   "company": "ECCO",
+   "url": "https://www.linkedin.com/jobs/view/4497543110/",
+   "status": "skip",
+   "score": null,
+   "msg": null
   }
  },
  "dedupe": {
@@ -21660,29 +21725,36 @@
   "75be1f68f4c558a9": "linkedin:4497296883",
   "c2f3f1659b202b74": "linkedin:4498502646",
   "c5793d89bef17a25": "linkedin:4495193534",
-  "f48d3af5a73e7ae4": "linkedin:4495417659"
+  "f48d3af5a73e7ae4": "linkedin:4495417659",
+  "9121339d44e52e10": "linkedin:4497741022",
+  "6fde82aa33aa4611": "linkedin:4487865549",
+  "cdc8d79d46fd3d90": "linkedin:4496123871",
+  "d5a436565829061f": "linkedin:4486232647",
+  "321114ce7a01f27a": "linkedin:4485810780",
+  "5e94ea82b60e3f7f": "linkedin:4495449984",
+  "c2c70106c1b25534": "linkedin:4497543110"
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796472965.5407305,
+   "last_run": 1796473922.612572,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796472966.9764206,
+   "last_ok": 1796473922.6125731,
    "alerted": false,
    "ctx": {
-    "cursor": 18
+    "cursor": 4
    }
   },
   "kariyernet": {
-   "last_run": 1796472136.9167745,
+   "last_run": 1796473970.098601,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796472136.9167764,
+   "last_ok": 1796473970.0986032,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
@@ -21898,7 +21970,7 @@
    "saved": 0,
    "irrelevant": 0,
    "rej_exp": 1,
-   "rej_remote": 4
+   "rej_remote": 6
   }
  },
  "details": {
@@ -31276,6 +31348,40 @@
    "track_from": "title",
    "llm": {},
    "description": "Data AnalystJob Overview\nWe are seeking a detail-oriented and analytical Data Analyst to support business operations through data collection, interpretation, and reporting. The successful candidate will organize and examine information from different sources, identify meaningful trends, and provide insights that help teams make informed business decisions.\nThis role is suitable for someone with strong analytical thinking, good numerical skills, and the ability to turn complex information into clear and useful findings.\nKey Responsibilities\nCollect, organize, and analyze data from various busin"
+  },
+  "linkedin:4485810780": {
+   "t": 1796473924.5754936,
+   "source": "linkedin",
+   "title": "Sistem Destek Uzman Yardımcısı",
+   "company": "Gelecek Varlık Yönetimi A.Ş.",
+   "location": "Kağıthane",
+   "work_mode": "",
+   "posted": "2026-12-03",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Başlangıç Seviye",
+   "track_from": "title",
+   "llm": {},
+   "description": "Biz Kimiz?\nBiz, toplumları ve bireyleri finansal özgürlükleriyle buluşturmayı amaçlayan, odağında önce insanın olduğu kültürümüzle, çalışanlarımızın yaşamına katma değer katmayı önceliklendiren bir takımız.\nBiz, ülkemizin önde gelen itibarlı gruplarından Fiba Grubu’nun bir parçası olarak 2005 yılından beri sektörünün lideri bir finans şirketiyiz.\nPozisyon Adı\nSistem Destek Uzman Yardımcısı\n“Gelecek” Takım Arkadaşımız Nasıl Olmalı\nTercihen bilgisayar, elektronik veya ilgili teknik bölümlerden en az ön lisans mezunu,\nBenzer bir pozisyonda en az 1 yıl tecrübeli veya yetiştirilmek üzere tecrübesiz"
+  },
+  "linkedin:4495449984": {
+   "t": 1796473927.227748,
+   "source": "linkedin",
+   "title": "Customer Supply Chain Executive",
+   "company": "Evyap",
+   "location": "Tuzla",
+   "work_mode": "",
+   "posted": "2026-12-03",
+   "tracks": [],
+   "rule_score": 0,
+   "reject": "uzaktan doğrulanamadı",
+   "warnings": [],
+   "seniority": "Orta-Üst Düzey Yönetici",
+   "track_from": "description",
+   "llm": {},
+   "description": "Discover Your Potential and Grow with Evyap\nWith more than 3,000 employees and exports to over 100 countries, EVYAP’s success story began in a small workshop in Erzurum in 1927. Today, our trusted brands, including Duru, Arko Nem, Emotion, Blade, Activex, Evy Baby, and Fax, are loved by millions of consumers around the world.\nWith production facilities in Türkiye, Egypt, and the world’s largest oleochemicals plant in Malaysia, we continue to create value through innovation, sustainability, and a commitment to excellence. Most importantly, we believe our success comes from our people and the un"
   }
  },
  "pending": {}
