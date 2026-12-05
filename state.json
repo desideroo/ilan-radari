@@ -21591,27 +21591,27 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796444218.7766695,
-   "fails": 3,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=yaz%C4%B1l%C4%B1m+geli%C5%9Ftirici&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
+   "last_run": 1796445091.683736,
+   "fails": 4,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=.NET&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
    "last_ok": 1796441481.5250263,
    "alerted": true,
    "ctx": {
-    "cursor": 8,
+    "cursor": 14,
     "first_run": false,
     "all_keywords": false
    }
   },
   "kariyernet": {
-   "last_run": 1796443342.1729898,
+   "last_run": 1796445134.8204925,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796443342.1729918,
+   "last_ok": 1796445134.8204947,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 4,
-    "cur_remote": 0
+    "cur_konya": 8,
+    "cur_remote": 4
    }
   },
   "elemannet": {
