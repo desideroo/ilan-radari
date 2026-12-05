@@ -21632,8 +21632,8 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796467575.9715714,
-   "fails": 1,
+   "last_run": 1796468494.6581,
+   "fails": 2,
    "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Karaman%2C+T%C3%BCrkiye&f_TPR=r86400&sortBy=DD&start=0 -> HTTP 429",
    "last_ok": 1796466674.8776543,
    "alerted": false,
@@ -21644,30 +21644,30 @@
    }
   },
   "kariyernet": {
-   "last_run": 1796466715.9251158,
+   "last_run": 1796468536.0836782,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796466715.9251177,
+   "last_ok": 1796468536.0836806,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 8,
-    "cur_remote": 4
+    "cur_konya": 0,
+    "cur_remote": 8
    }
   },
   "elemannet": {
-   "last_run": 1796464964.3647223,
+   "last_run": 1796468540.9198115,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796464964.3647246,
+   "last_ok": 1796468540.9198146,
    "alerted": false,
    "ctx": {}
   },
   "isbul": {
-   "last_run": 1796464969.0351186,
+   "last_run": 1796468545.2194562,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796464969.03512,
+   "last_ok": 1796468545.2194579,
    "alerted": false,
    "ctx": {}
   },
@@ -21898,40 +21898,6 @@
     "min_years": 0,
     "work_mode": "remote"
    }
-  },
-  "linkedin:4490871471": {
-   "t": 1795257993.3989527,
-   "source": "linkedin",
-   "title": "Satınalma Uzmanı Yardımcısı",
-   "company": "Opticovision Mühendislik A.Ş",
-   "location": "Adapazarı",
-   "work_mode": "",
-   "posted": "2026-11-20",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "Orta-Üst Düzey Yönetici",
-   "track_from": "title",
-   "llm": {},
-   "description": "Satın Alma Uzman Yardımcısı (Assistant Buyer) — 2 kişi\nOPTICOVISION Mühendislik A.Ş. olarak, bir otomotiv ana sanayi projesinde seri üretim parçalarının satın alma süreçlerine destek verecek iki Satın Alma Uzman Yardımcısı arıyoruz. Göreve başlayacak kişiler, satın alma ekibiyle ofiste çalışacak, tedarikçi tekliflerini analiz edecek ve fiyat, onay ve sistem kayıtlarını takip edecek. Tedarikçiyle ticari görüşmeleri sorumlu satın alma uzmanı yürütecek. Satın Alma Uzman Yardımcıları görüşme öncesinde gerekli analizleri hazırlayacak, görüşme sonuçlarını kayda alacak ve açık aksiyonları takip edece"
-  },
-  "kariyernet:4602059": {
-   "t": 1795258942.4140756,
-   "source": "kariyernet",
-   "title": "Ziraat Mühendisi",
-   "company": "AVESA TARIM GIDA VE HAYVANCILIK LTD. ŞTİ.",
-   "location": "Konya",
-   "work_mode": "Uzaktan / Remote",
-   "posted": "Bugün",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "alan dışı meslek",
-   "warnings": [],
-   "seniority": "",
-   "track_from": "title",
-   "llm": {},
-   "description": "Aday Kriterleri: Tecrübe: 2 - 25 yıl arası; Eğitim Seviyesi: Üniversite(Mezun); Askerlik Durumu: Yapıldı; Ehliyet: B sınıfı\n\nŞirketimizin tohum satış - pazarlama alanında aktif rol alabilecek ;\nZiraat Mühendisliği Fakültesi mezunu (Tercihen Tarla Bitkileri, Bitki Koruma Bölümleri),\nTercihen Tarla Bitkileri (Bölgeye göre  Buğday, Arpa ,Yem Bitkileri , Mısır ve Ayçiçeği) üretimi, yetiştiriciliği ve\ntohum satış\nı\nkonusunda en az 2 yıl tecrübeli,\nVeri analizi, raporlama, sosyal medya kullanımı ve sunum tekniklerine hakim,\nÜretici arazilerinde, pazarlama ve teknik destek sağlama faaliyetleri göster"
   },
   "kariyernet:4602073": {
    "t": 1795266134.3071449,
