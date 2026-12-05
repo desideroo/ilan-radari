@@ -21632,27 +21632,25 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796458599.5829725,
-   "fails": 1,
-   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=machine+learning&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
-   "last_ok": 1796457728.37784,
+   "last_run": 1796459513.673246,
+   "fails": 0,
+   "last_error": "",
+   "last_ok": 1796459513.6732473,
    "alerted": false,
    "ctx": {
-    "cursor": 18,
-    "first_run": false,
-    "all_keywords": false
+    "cursor": 4
    }
   },
   "kariyernet": {
-   "last_run": 1796457774.5764604,
+   "last_run": 1796459556.1889973,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796457774.576462,
+   "last_ok": 1796459556.1889987,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
