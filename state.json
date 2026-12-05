@@ -21591,25 +21591,27 @@
  },
  "sources": {
   "linkedin": {
-   "last_run": 1796447830.5724711,
-   "fails": 0,
-   "last_error": "",
+   "last_run": 1796448727.608811,
+   "fails": 1,
+   "last_error": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=machine+learning&location=T%C3%BCrkiye&f_TPR=r259200&sortBy=DD&start=0&f_WT=2 -> HTTP 429",
    "last_ok": 1796447830.5724726,
    "alerted": false,
    "ctx": {
-    "cursor": 12
+    "cursor": 18,
+    "first_run": false,
+    "all_keywords": false
    }
   },
   "kariyernet": {
-   "last_run": 1796446967.597557,
+   "last_run": 1796448770.4885235,
    "fails": 0,
    "last_error": "",
-   "last_ok": 1796446967.597559,
+   "last_ok": 1796448770.4885254,
    "alerted": false,
    "ctx": {
     "cursor": 4,
-    "cur_konya": 0,
-    "cur_remote": 8
+    "cur_konya": 4,
+    "cur_remote": 0
    }
   },
   "elemannet": {
@@ -21855,23 +21857,6 @@
     "min_years": 0,
     "work_mode": "remote"
    }
-  },
-  "linkedin:4491906480": {
-   "t": 1795239133.716941,
-   "source": "linkedin",
-   "title": "Teknik Destek Uzmanı",
-   "company": "Veri Yazilim Proje Danismanlık Hiz. San. ve Tic. A.S.",
-   "location": "Bornova",
-   "work_mode": "",
-   "posted": "2026-11-20",
-   "tracks": [],
-   "rule_score": 0,
-   "reject": "uzaktan doğrulanamadı",
-   "warnings": [],
-   "seniority": "Başlangıç Seviye",
-   "track_from": "title",
-   "llm": {},
-   "description": "TEKNİK DESTEK UZMANI\nKERZZ Hakkında\nKERZZ olarak, köklü teknoloji deneyimimizi yenilikçi çözümlerle birleştirerek işletmelerin dijital dönüşümüne katkı sağlıyoruz.\nBaşta restoran, kafe ve otel işletmeleri olmak üzere konuk ağırlama ve hizmet sektörüne yönelik geliştirdiğimiz web tabanlı ve bulut tabanlı uygulamalar, POS sistemleri, mobil çözümler, entegrasyon teknolojileri ve yapay zekâ destekli analiz platformlarıyla işletmelerin operasyonel süreçlerini dijitalleştiriyoruz.\nSipariş ve satış yönetiminden stok ve maliyet kontrolüne, ödeme sistemlerinden merkezi raporlamaya kadar farklı iş süreç"
   },
   "linkedin:4492549933": {
    "t": 1795240897.4663436,
